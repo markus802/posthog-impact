@@ -9,3 +9,4 @@ transcripts/
 .timer_v2_start
 data/cache_reviews/
 data/reviews_extra.json
+data_reviews.log
