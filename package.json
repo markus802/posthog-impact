@@ -4,8 +4,11 @@
   "type": "module",
   "scripts": {
     "fetch": "tsx pipeline/fetch.ts",
+    "fetch:reviews": "tsx pipeline/fetch-reviews.ts",
     "shortlist": "tsx pipeline/analyze.ts shortlist",
+    "initiatives": "tsx pipeline/analyze.ts initiatives-input",
     "score": "tsx pipeline/score.ts",
+    "score:initiatives": "tsx pipeline/score.ts --initiatives",
     "build:data": "tsx pipeline/analyze.ts build",
     "build:site": "esbuild site/src/app.ts --bundle --minify --target=es2020 --outfile=site/app.js",
     "build": "npm run build:data && npm run build:site",

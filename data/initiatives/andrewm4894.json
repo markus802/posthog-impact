@@ -1,0 +1,8 @@
+[
+{"name":"Autoresearch ML pipeline product","prs":[88739,88740,88741,88792,88793,88794,88795,89133,89135,89140,89141,89142,89143,89145,89146,89148,89149,89153,86283,89154,89155,89156,101569,101571,101572,101573,101575,115793,119301],"outcome":"Users can define, train, score and validate prediction models via agent-run pipelines, with API, MCP and UI.","reach":3,"significance":4,"difficulty":4},
+{"name":"Signals scouts expansion","prs":[80378,85963,92115,95623,94969,99142,102192,103554,111518,115636,133529,129233,91298,96171],"outcome":"Scouts proactively watch traffic, anomalies, PRs and unused features, DM Slack members, and suggest per-project scouts.","reach":3,"significance":3,"difficulty":3},
+{"name":"Inbox ranking and report experience","prs":[91316,91321,101685,95104,95631,95895,96343,115135,116357,121075,121160,122851,129081,133505,139387,141431,136332,109546,120323],"outcome":"Inbox ranking is trained on better data, reports track check failures, and Datadog signals feed the inbox.","reach":3,"significance":3,"difficulty":3},
+{"name":"Task agent summaries and skills","prs":[94330,95970,107564,108983,125376,91411,130927],"outcome":"Cloud agents keep running summaries and tags, list skills, and link reports in PRs; users get a personal top-N skill.","reach":2,"significance":3,"difficulty":2},
+{"name":"Dashboard and insight polish","prs":[132042,136506,140312,135397,131464],"outcome":"Dashboards and SQL insights get clearer hover, grouping, copy-link and row-limit warnings.","reach":4,"significance":2,"difficulty":1},
+{"name":"MCP and API reliability fixes","prs":[92045,88660,91589,122747,129500],"outcome":"Fixed MCP scope handling, DEBUG 500s, and desktop task and source form bugs.","reach":2,"significance":1,"difficulty":2}
+]

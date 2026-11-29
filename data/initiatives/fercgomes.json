@@ -1,0 +1,7 @@
+[
+{"name":"Cloud-run setup wizard backend and APIs","prs":[85921,91819,91820,91821,91822,89523,97062,97063,98026,98295,98481,102978,129095,129038,130252,130343,132892,133664,136358,138172,107030,122800,107784,104690],"outcome":"Users can run the setup wizard as managed cloud runs that publish PRs, with storage, admission control, tracing and resilient retries.","reach":3,"significance":4,"difficulty":3},
+{"name":"Wizard runs integrated into onboarding UI","prs":[98678,126498,126499,126579,126677,123627,129132,97741],"outcome":"Wizard run state appears in onboarding, sidebar and Today menu, replacing legacy sync widgets with a cleaner frontend.","reach":3,"significance":3,"difficulty":2},
+{"name":"Onboarding flow polish and fixes","prs":[104068,122699,129152,129190,129168,129219,129252],"outcome":"Onboarding looks refreshed and no longer traps users on skipped steps or lands them on odd pages.","reach":3,"significance":2,"difficulty":1},
+{"name":"Signup and admin-permission edge-case fixes","prs":[130604,130923,131217,131733,132932,138170,138192,141404,141407,141422,141406,137380],"outcome":"Signup, invite and admin-only setup flows handle errors and non-admin users correctly instead of failing confusingly.","reach":3,"significance":2,"difficulty":1},
+{"name":"Navigation, command palette and Quill UI refresh","prs":[124231,125726,99542,89159,94447,99479],"outcome":"Command palette merges shortcuts and search, navigation code is modular, and toolbar and empty states are refreshed.","reach":3,"significance":2,"difficulty":2}
+]

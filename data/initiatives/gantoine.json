@@ -1,0 +1,7 @@
+[
+{"name":"Faster, more reliable monorepo CI","prs":[94179,95098,96633,96847,95137,110140,110187,110192,117151,118589,122407,138217,121579,123370,130899,135007,138780,141091,141090,141089,134604],"outcome":"Merge queue runs only impacted lanes, builds are shared across shards, and flaky infra steps retry, saving engineer wait time.","reach":4,"significance":3,"difficulty":3},
+{"name":"Per-worktree devboxes and hogli tooling","prs":[100166,122355,122352,122357,122350,126383,129381,130225,131118,132038,133078,133606,137190,138000,130286,132214],"outcome":"Engineers and agents get isolated worktree devboxes, verification commands and telemetry for local development.","reach":3,"significance":3,"difficulty":2},
+{"name":"Automated PR review with review-hog and stamphog","prs":[117301,119856,122204,124327,129388,134591,135669,137198,138784,121220,125413,125439,136511,139086],"outcome":"PRs get automated agent reviews and gated approvals with sandbox egress limits, cadence control and outcome signals.","reach":3,"significance":3,"difficulty":3},
+{"name":"Engineering analytics on merge queue health","prs":[118575,118586,120181,124755,123368,136523,132037],"outcome":"Leaders can see reverts, kickouts, flaky tests and agent spend per PR in engineering analytics.","reach":2,"significance":2,"difficulty":2},
+{"name":"Signed webhooks with hidden credentials","prs":[90307,96545],"outcome":"Webhook destinations sign payloads with Standard Webhooks and hide credential headers from viewers.","reach":3,"significance":3,"difficulty":3}
+]

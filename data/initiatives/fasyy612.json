@@ -1,0 +1,7 @@
+[
+{"name":"Replay recording fidelity fixes","prs":[92248,93203,94256,98197],"outcome":"Recordings play correctly despite device clock skew, iOS scaling, mutation bursts and translator popups.","reach":4,"significance":4,"difficulty":4},
+{"name":"Replay vision observations and search","prs":[94248,95751,99719,101802,105036,103747,116052,126319,127410,128180,134994,111843,127291,92786,91706],"outcome":"Faster, safer observation pages with semantic search, viewed tracking and AI tool access to stats.","reach":3,"significance":3,"difficulty":3},
+{"name":"What-to-watch feed and collections","prs":[113267,116939,117610,118650,119440,124743,125153,107713,107641,109016,110599],"outcome":"Replay users get a curated what-to-watch feed with experiments, collections and filter templates.","reach":3,"significance":3,"difficulty":2},
+{"name":"Redesigned replay player layout","prs":[121920,123943,126194,132323,133032,134132,134150,132273,130868,136398,135109,137644,110175,110715,110936],"outcome":"Replay gets a new resizable watch panel layout with unified tabs and first-time tutorials.","reach":3,"significance":3,"difficulty":2},
+{"name":"Quill migration of replay UI","prs":[127714,127778,127794,127817,128200,128293,128326,128741,128465,128966,129094,129007,129422,128150],"outcome":"Replay list, filters, watch panel and observations move to Quill components.","reach":3,"significance":2,"difficulty":2}
+]

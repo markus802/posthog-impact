@@ -1,4 +1,4 @@
-# PR impact rubric (used by score.py and by the rating agents)
+# PR impact rubric v2 (used by score.ts and by the rating agents)
 
 Rate each merged PR 1–5 on **how much it matters to PostHog's users or engineering org**, NOT on size.
 Judge from the title, description excerpt, product area and file paths.
@@ -18,4 +18,11 @@ Rules:
   established pattern) is rated on its own merit but capped at tier 3 unless it introduces something new.
 - When unsure between two tiers, pick the lower one.
 
-Output per PR: `{"number": <int>, "tier": <1-5>, "reason": "<= 15 words, concrete: what it changed and why it matters"}`
+Also tag each PR with exactly one `kind`:
+- `feature`: new or extended user-facing capability
+- `fix`: corrects user-visible or data behaviour
+- `health`: makes the system more reliable or maintainable for the long term (tests, flaky fixes, perf, observability, incident/data-integrity fixes, removing dead code, migrating off legacy systems)
+- `enablement`: makes OTHER engineers faster (dev tooling, CI, shared libraries/abstractions, codegen, docs for engineers, agent/automation infra used by the team)
+- `chore`: everything else (bumps, config, copy, trivial changes)
+
+Output per PR: `{"number": <int>, "tier": <1-5>, "kind": "<feature|fix|health|enablement|chore>", "reason": "<= 15 words, concrete: what it changed and why it matters"}`

@@ -1,5 +1,8 @@
 /**
- * LLM-as-judge: rate each PR batch in data/batches/ against pipeline/rubric.md.
+ * LLM-as-judge.
+ *   default:        rate each PR batch in data/batches/ against pipeline/rubric.md -> data/ratings/
+ *   --initiatives:  group each engineer's rated PRs into initiatives (pipeline/initiatives.md)
+ *                   from data/initiative_inputs/ -> data/initiatives/<login>.json
  *
  * Requires ANTHROPIC_API_KEY (env or .env). Writes data/ratings/<batch>.json, skipping batches already rated.
  * In the original run these files were produced by Claude Code subagents using the same rubric + output format.
@@ -10,7 +13,7 @@ import Anthropic from "@anthropic-ai/sdk";
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import type { BatchPR, Rating } from "./types.ts";
+import type { BatchPR, RatingV2 as Rating } from "./types.ts";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const BATCHES = join(ROOT, "data", "batches");
@@ -57,12 +60,49 @@ async function rate(file: string) {
   console.log(`${file}: ${rows.length} rated`);
 }
 
-async function main() {
-  const files = readdirSync(BATCHES).filter((f) => f.endsWith(".json")).sort();
+const INIT_IN = join(ROOT, "data", "initiative_inputs");
+const INIT_DIR = join(ROOT, "data", "initiatives");
+const INIT_RUBRIC = readFileSync(join(ROOT, "pipeline", "initiatives.md"), "utf8");
+
+async function synthesize(login: string, prs: unknown[]) {
+  const out = join(INIT_DIR, `${login}.json`);
+  if (existsSync(out)) return;
+  const msg = await client.beta.messages.create({
+    model: MODEL,
+    max_tokens: 16000,
+    output_config: { effort: "medium" },
+    betas: ["server-side-fallback-2026-07-01"],
+    fallbacks: "default",
+    system: `${INIT_RUBRIC}\n\nReturn ONLY the JSON array.`,
+    messages: [{ role: "user", content: JSON.stringify({ engineer: login, prs }) }],
+  });
+  if (msg.stop_reason === "refusal") throw new Error(`${login}: refused`);
+  const text = msg.content.flatMap((b) => (b.type === "text" ? [b.text] : [])).join("");
+  const match = text.match(/\[[\s\S]*\]/);
+  if (!match) throw new Error(`${login}: no JSON array in response`);
+  mkdirSync(INIT_DIR, { recursive: true });
+  writeFileSync(out, JSON.stringify(JSON.parse(match[0]))); // PR ownership is validated in analyze.ts build
+  console.log(`${login}: initiatives written`);
+}
+
+async function runPool(tasks: (() => Promise<void>)[]) {
   let next = 0;
   await Promise.all(Array.from({ length: CONCURRENCY }, async () => {
-    while (next < files.length) await rate(files[next++]);
+    while (next < tasks.length) await tasks[next++]();
   }));
+}
+
+async function main() {
+  if (process.argv.includes("--initiatives")) {
+    const tasks: (() => Promise<void>)[] = [];
+    for (const f of readdirSync(INIT_IN).filter((f) => f.endsWith(".json")).sort()) {
+      const group: Record<string, unknown[]> = JSON.parse(readFileSync(join(INIT_IN, f), "utf8"));
+      for (const [login, prs] of Object.entries(group)) tasks.push(() => synthesize(login, prs));
+    }
+    return runPool(tasks);
+  }
+  const files = readdirSync(BATCHES).filter((f) => f.endsWith(".json")).sort();
+  return runPool(files.map((f) => () => rate(f)));
 }
 
 main().catch((e) => { console.error(e); process.exit(1); });

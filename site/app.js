@@ -1,73 +1,82 @@
-"use strict";(()=>{var u={1:"Trivial",2:"Small",3:"Meaningful",4:"Significant",5:"Foundational"},f={1:"typo, bump, flag flip, test/snapshot only",2:"minor fix or tweak, limited blast radius",3:"user-visible feature increment, customer-affecting fix",4:"new capability, major reliability/perf win, incident/data-correctness fix",5:"new product/system, architecture others build on"},v=["shipped","enablement","breadth"],m=[1,2,3,4,5],n,c,h,r=e=>document.getElementById(e),o=e=>String(e).replace(/[&<>"]/g,s=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[s]),$=e=>`var(--t${e})`,p=(e,s="")=>`<span class="tb" style="background:${$(e)};${e<3?"color:#333":""}"${s?` title="${s}"`:""}>${e}</span>`,g=e=>(e.tiers[4]??0)+(e.tiers[5]??0),w=e=>v.reduce((s,i)=>s+c[i]*e[`${i}_n`],0);async function y(){n=await(await fetch("data.json")).json(),c={...n.weights};for(let s of v){let i=r(`w_${s}`);i.value=String(Math.round(c[s]*100)),i.addEventListener("input",R)}let e=n.totals;r("sub").textContent=`${n.repo} \xB7 merged PRs ${n.from} \u2192 ${n.to} \xB7 ${e.prs.toLocaleString()} PRs analyzed (${e.bot_prs.toLocaleString()} bot PRs excluded) \xB7 ${e.authors} human authors`,r("foot").textContent=`${e.rated.toLocaleString()} PRs individually LLM-rated across the ${e.candidates} shortlisted engineers \xB7 data fetched ${n.fetchedAt.slice(0,16).replace("T"," ")} UTC`,document.addEventListener("click",s=>{let i=s.target.closest("[data-login]");i&&(h=i.dataset.login,b())}),r("openM").addEventListener("click",()=>r("m").classList.add("open")),r("m").addEventListener("click",s=>{(s.target===r("m")||s.target.id==="closeM")&&r("m").classList.remove("open")}),document.addEventListener("keydown",s=>{s.key==="Escape"&&r("m").classList.remove("open")}),b(),k()}function R(){let e=v.map(i=>Number(r(`w_${i}`).value)),s=e.reduce((i,l)=>i+l,0);v.forEach((i,l)=>c[i]=s?e[l]/s:1/3),b()}function P(e){let s=e.areas[0]?.[0]??"\u2014";return`${g(e)} significant PRs (of ${e.prs}), mostly in ${s} \xB7 ${e.reviews} reviews given (${e.substantive_reviews} substantive) \xB7 ${e.breadth} areas`}function b(){for(let t of v)r(`v_${t}`).textContent=`${Math.round(c[t]*100)}%`;let e=n.people.map(t=>({...t,s:w(t)})).sort((t,a)=>a.s-t.s),s=e.slice(0,5);(!h||!e.some(t=>t.login===h))&&(h=s[0].login);let i=[...n.people].sort((t,a)=>a.score-t.score).slice(0,5).map(t=>t.login).join(),l=v.map(t=>Math.round(n.weights[t]*100)).join(" / ");r("wnote").textContent=s.map(t=>t.login).join()===i?`Drag to test how robust the ranking is. Default weights: ${l}.`:`Ranking changed vs. default weights (${l}).`,r("list").innerHTML=s.map((t,a)=>`
-    <div class="row ${t.login===h?"sel":""}" data-login="${o(t.login)}">
-      <div class="rank">${a+1}</div>
-      <img src="https://github.com/${o(t.login)}.png?size=68" alt="" loading="lazy">
-      <div>
-        <div class="name">${o(t.login)}</div>
-        <div class="why">${o(P(t))}</div>
-        <div class="bar" title="Contribution of each pillar to the score">
-          <span style="width:${c.shipped*t.shipped_n}%;background:var(--ship)"></span>
-          <span style="width:${c.enablement*t.enablement_n}%;background:var(--enable)"></span>
-          <span style="width:${c.breadth*t.breadth_n}%;background:var(--breadth)"></span>
-        </div>
+"use strict";(()=>{var c=["outcomes","hard","multiplier","health"],b={outcomes:"Outcomes",hard:"Hard problems",multiplier:"Multiplier",health:"Health"},y={1:"Trivial",2:"Small",3:"Meaningful",4:"Significant",5:"Foundational"},d,u,h,r=e=>document.getElementById(e),a=e=>String(e).replace(/[&<>"]/g,s=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[s]),p=e=>`<span class="tb" style="background:var(--t${e});${e<3?"color:#333":""}" title="${y[e]}">${e}</span>`,k=e=>c.reduce((s,n)=>s+u[n]*e.lenses[n],0),R=e=>e===null?"n/a":e<1?`${Math.round(e*60)}m`:`${e.toFixed(1)}h`;function L(){return d.people.map(e=>({...e,s:k(e),r:0})).sort((e,s)=>s.s-e.s).map((e,s)=>({...e,r:s+1}))}async function P(){d=await(await fetch("data.json")).json(),u={...d.weights};for(let s of c){let n=r(`w_${s}`);n.value=String(Math.round(u[s]*100)),n.addEventListener("input",_)}let e=d.totals;r("sub").textContent=`${d.repo} \xB7 merged PRs ${d.from} \u2192 ${d.to} \xB7 ${e.prs.toLocaleString()} PRs (${e.bot_prs.toLocaleString()} bot PRs excluded) \xB7 ${e.authors} human authors \xB7 ${e.candidates} shortlisted, ${e.rated.toLocaleString()} PRs LLM-judged, ${e.initiatives} initiatives`,r("foot").textContent=`Data fetched ${d.fetchedAt.slice(0,16).replace("T"," ")} UTC \xB7 scores are relative to the ${e.candidates} shortlisted engineers (best = 100)`,document.addEventListener("click",s=>{let n=s.target.closest("[data-login]");n&&!s.target.closest("a, summary")&&(h=n.dataset.login,$())}),r("openM").addEventListener("click",()=>r("m").classList.add("open")),r("m").addEventListener("click",s=>{(s.target===r("m")||s.target.id==="closeM")&&r("m").classList.remove("open")}),document.addEventListener("keydown",s=>{s.key==="Escape"&&r("m").classList.remove("open")}),$(),E()}function _(){let e=c.map(n=>Number(r(`w_${n}`).value)),s=e.reduce((n,t)=>n+t,0);c.forEach((n,t)=>u[n]=s?e[t]/s:.25),$()}function M(e){let s=o=>[...e].sort((v,w)=>w.lenses[o]-v.lenses[o])[0],n=s("outcomes"),t=s("hard"),i=s("multiplier"),l=s("health"),m=e.filter(o=>o.overlooked).sort((o,v)=>o.r-v.r)[0],g=[...t.initiatives].sort((o,v)=>v.difficulty-o.difficulty)[0],f=[{c:"outcomes",q:"Who is delivering meaningful business and product outcomes?",p:n,v:n.lenses.outcomes,ev:n.initiatives[0]?`${n.initiatives[0].name}`:""},{c:"multiplier",q:"Who is making other engineers more effective?",p:i,v:i.lenses.multiplier,ev:`${i.reviews} reviews for ${i.authors_helped} teammates \xB7 ${i.enablement_prs} enablement PRs`},{c:"hard",q:"Who is solving difficult or strategically important problems?",p:t,v:t.lenses.hard,ev:g?`${g.name} (difficulty ${g.difficulty}/5)`:""},{c:"health",q:"Who is improving long-term health and reliability?",p:l,v:l.lenses.health,ev:`${l.health_prs} health PRs \xB7 active ${l.weeks_active}/${d.weeks} weeks`},{c:"star",q:"Who contributes in ways conventional metrics overlook?",p:m,v:null,ev:m?.overlooked??"none flagged"}];r("qs").innerHTML=f.map(o=>o.p?`
+    <div class="q" style="--c:var(--${o.c})" data-login="${a(o.p.login)}">
+      <div class="qq">${a(o.q)}</div>
+      <div class="who">${a(o.p.login)}${o.v!==null?`<span>${o.v.toFixed(0)}</span>`:`<span>#${o.p.r} value</span>`}</div>
+      <div class="ev" title="${a(o.ev)}">${a(o.ev)}</div>
+    </div>`:"").join("")}function H(e){let s=e.initiatives[0];return`${s?s.name:"no initiatives"} \xB7 ${e.reviews} reviews for ${e.authors_helped} people \xB7 ${e.health_prs} health PRs`}function $(){for(let t of c)r(`v_${t}`).textContent=`${Math.round(u[t]*100)}%`;let e=L();(!h||!e.some(t=>t.login===h))&&(h=e[0].login),M(e);let s=[...d.people].sort((t,i)=>i.score-t.score).slice(0,5).map(t=>t.login).join(),n=c.map(t=>Math.round(d.weights[t]*100)).join("/");r("wnote").textContent=e.slice(0,5).map(t=>t.login).join()===s?`default ${n}`:`top 5 changed vs default ${n}`,r("list").innerHTML=e.slice(0,5).map(t=>`
+    <div class="row ${t.login===h?"sel":""}" data-login="${a(t.login)}">
+      <div class="rank">${t.r}</div>
+      <img src="https://github.com/${a(t.login)}.png?size=60" alt="" loading="lazy">
+      <div style="min-width:0">
+        <div class="name">${a(t.login)}${t.overlooked?`<span class="star" title="${a(t.overlooked)}">\u2605 overlooked by counts</span>`:""}</div>
+        <div class="why">${a(H(t))}</div>
+        <div class="bar" title="Weighted contribution of each lens">${c.map(i=>`<span style="width:${u[i]*t.lenses[i]}%;background:var(--${i})"></span>`).join("")}</div>
       </div>
       <div class="score">${t.s.toFixed(0)}<small>/ 100</small></div>
     </div>`).join(""),r("table").innerHTML=`<table class="cmp"><thead><tr><th>#</th><th>All ${e.length} shortlisted</th>
-    <th style="color:var(--ship)">Shipped</th><th style="color:var(--enable)">Enable</th><th style="color:var(--breadth)">Breadth</th>
-    <th>T4+ PRs</th><th>PRs</th><th>Score</th></tr></thead><tbody>${e.map((t,a)=>`
-    <tr data-login="${o(t.login)}" class="${a<5?"top5":""} ${a===5?"cut":""} ${t.login===h?"sel":""}">
-      <td>${a+1}</td><td>${o(t.login)}</td><td>${t.shipped_n.toFixed(0)}</td><td>${t.enablement_n.toFixed(0)}</td>
-      <td>${t.breadth_n.toFixed(0)}</td><td>${g(t)}</td><td>${t.prs.toLocaleString()}</td><td>${t.s.toFixed(1)}</td></tr>`).join("")}
-    </tbody></table>`;let d=e.findIndex(t=>t.login===h);L(e[d],d+1)}function L(e,s){let i=m.reduce((t,a)=>t+(e.tiers[a]??0),0)||1,l=[...m].reverse().map(t=>{let a=e.tiers[t]??0;return a?`<span style="width:${100*a/i}%;background:${$(t)};${t<3?"color:#333":""}" title="Tier ${t} ${u[t]}: ${a} PRs">${a/i>.06?`T${t}: ${a}`:""}</span>`:""}).join(""),d=`https://github.com/PostHog/posthog/pulls?q=is%3Apr+is%3Amerged+author%3A${encodeURIComponent(e.login)}`;r("detail").innerHTML=`
-    <h2>#${s} ${o(e.login)}: the evidence <a href="${d}" target="_blank" rel="noopener" style="font-weight:400;text-transform:none;letter-spacing:0">all PRs on GitHub \u2197</a></h2>
-    <div class="dhead">
-      <div class="stat"><div class="k" style="color:var(--ship)">Shipped</div><div class="v">${e.shipped_n.toFixed(0)}</div>
-        <div class="e">${e.major_pts.toFixed(0)} pts from tier 3+ \xB7 ${e.prs} PRs total</div></div>
-      <div class="stat"><div class="k" style="color:var(--enable)">Enablement</div><div class="v">${e.enablement_n.toFixed(0)}</div>
-        <div class="e">${e.reviews} reviews, ${e.substantive_reviews} substantive${e.bot_pr_reviews?` \xB7 ${e.bot_pr_reviews} on AI-agent PRs`:""}</div></div>
-      <div class="stat"><div class="k" style="color:var(--breadth)">Breadth</div><div class="v">${e.breadth_n.toFixed(0)}</div>
-        <div class="e">${e.breadth} areas with a tier 3+ PR</div></div>
-      <div class="stat"><div class="k">Significant PRs</div><div class="v">${g(e)}</div>
-        <div class="e">tier 4\u20135 by rubric${e.tiers.reverted?` \xB7 ${e.tiers.reverted} reverted`:""}</div></div>
+    ${c.map(t=>`<th style="color:var(--${t})">${t==="hard"?"Hard":b[t]}</th>`).join("")}
+    <th title="Rank by raw PR count">PRs (rank)</th><th title="Value rank vs PR-count rank">\u0394</th><th>Score</th></tr></thead><tbody>${e.map((t,i)=>{let l=t.count_rank-t.r;return`<tr data-login="${a(t.login)}" class="${i===5?"cut":""} ${t.login===h?"sel":""}">
+      <td>${t.r}</td><td>${a(t.login)}${t.overlooked?` <span class="star" title="${a(t.overlooked)}">\u2605</span>`:""}</td>
+      ${c.map(m=>`<td>${t.lenses[m].toFixed(0)}</td>`).join("")}
+      <td>${t.prs.toLocaleString()} (#${t.count_rank})</td><td class="${l>0?"up":l<0?"down":""}">${l>0?"\u25B2"+l:l<0?"\u25BC"+-l:"\xB7"}</td>
+      <td><b>${t.s.toFixed(1)}</b></td></tr>`}).join("")}</tbody></table>`,T(e.find(t=>t.login===h))}function T(e){let s=`https://github.com/PostHog/posthog/pulls?q=is%3Apr+is%3Amerged+author%3A${encodeURIComponent(e.login)}`,n=(i,l)=>`<div class="stat" style="--c:var(--${i})"><div class="k">${b[i]}</div><div class="v">${e.lenses[i].toFixed(0)}</div><div class="e">${l}</div></div>`,t=e.initiatives.filter(i=>i.difficulty>=3).length;r("detail").innerHTML=`
+    <h2>#${e.r} ${a(e.login)}: the evidence <a href="${s}" target="_blank" rel="noopener" style="font-weight:400;text-transform:none;letter-spacing:0">all ${e.prs.toLocaleString()} PRs on GitHub \u2197</a></h2>
+    <div class="lenses">
+      ${n("outcomes",`${e.initiatives.length} initiatives, \u03A3 reach\xD7significance ${e.sub.outcomes_raw.toFixed(0)}`)}
+      ${n("hard",`${t} initiative${t===1?"":"s"} rated difficulty \u22653`)}
+      ${n("multiplier",`${e.reviews} reviews \xB7 ${e.authors_helped} people \xB7 ${e.review_comments} inline comments \xB7 unblocks in ${R(e.median_unblock_h)} \xB7 ${e.enablement_prs} enablement PRs`)}
+      ${n("health",`${e.health_prs} health PRs \xB7 active ${e.weeks_active}/${d.weeks} weeks${e.reverted?` \xB7 ${e.reverted} reverted`:""}`)}
     </div>
-    <div class="sec">PR mix by impact tier (${e.prs-e.unrated} LLM-rated, ${e.unrated} heuristic)</div>
-    <div class="tiers">${l}</div>
-    <div class="chips">${e.areas.map(([t,a])=>`<span class="chip" title="${a} shipped points">${o(t)} \xB7 ${a}</span>`).join("")}</div>
+    ${e.overlooked?`<div class="flag">\u2605 Overlooked by conventional metrics: ${a(e.overlooked)}</div>`:""}
+    ${e.top_author_share>=.5?`<div class="flag" style="background:#f3f2ee;color:#555">${Math.round(e.top_author_share*100)}% of their reviews are on ${a(e.top_author)}'s PRs; review credit has diminishing returns per author.</div>`:""}
     <div class="scroll">
-      <div class="sec">Highest-impact PRs shipped (LLM's reason)</div>
-      <table>${e.top_prs.slice(0,8).map(t=>`<tr>
-        <td>${p(t.tier,u[t.tier])}</td>
-        <td class="prt"><a href="${o(t.u)}" target="_blank" rel="noopener">${o(t.t)}</a><div class="r">${o(t.why)}</div></td>
-        <td class="meta">#${t.n}<br>${t.d}</td></tr>`).join("")}</table>
-      <div class="sec" style="margin-top:6px">Most important reviews given</div>
-      <table>${e.top_reviews.slice(0,5).map(t=>`<tr>
-        <td>${p(t.tier)}</td>
-        <td class="prt"><a href="${o(t.u)}" target="_blank" rel="noopener">${o(t.t)}</a><div class="r">by ${o(t.author)}${t.subst?" \xB7 substantive review (changes requested or detailed comment)":""}</div></td>
-        <td class="meta">#${t.n}</td></tr>`).join("")}</table>
-    </div>`}function k(){let e=n.tier_points,s=n.weights,i=n.totals,l=Math.max(...n.people.map(d=>d.prs));r("mcard").innerHTML=`<button class="link x" id="closeM">Close</button>
-  <h3>What "impact" means here</h3>
-  <p>An impactful engineer <b>ships changes that matter to users or the org</b>, <b>makes teammates' important work better</b> through review,
-  and <b>isn't confined to one corner</b> of the codebase. Raw counts (lines, commits, PRs) are deliberately <i>not</i> the score:
-  one engineer here merged ${l.toLocaleString()} PRs in 90 days, mostly templated connector work.</p>
+      <div class="sec">Initiatives delivered (LLM-grouped from their PRs; expand to check)</div>
+      ${e.initiatives.map(i=>`
+        <div class="init">
+          <div class="top"><span class="nm">${a(i.name)}</span><span class="val" title="reach \xD7 significance${i.value<i.reach*i.significance?" (self-driving discount applied)":""}">${i.value}</span></div>
+          <div class="oc">${a(i.outcome)}</div>
+          <div class="chips">
+            <span class="chip r">reach ${i.reach}/5</span><span class="chip s">significance ${i.significance}/5</span><span class="chip d">difficulty ${i.difficulty}/5</span>
+            <details><summary>${i.prs.length} PR${i.prs.length===1?"":"s"} \u25B8</summary>
+              <ul>${i.links.map(l=>`<li><a href="${a(l.u)}" target="_blank" rel="noopener">#${l.n} ${a(l.t)}</a></li>`).join("")}${i.prs.length>i.links.length?`<li>+${i.prs.length-i.links.length} more</li>`:""}</ul>
+            </details>
+          </div>
+        </div>`).join("")}
+      <div class="sec">Highest-tier PRs</div>
+      <table class="list">${e.top_prs.slice(0,6).map(i=>`<tr>
+        <td>${p(i.tier)}</td>
+        <td class="prt"><a href="${a(i.u)}" target="_blank" rel="noopener">${a(i.t)}</a><span class="kind">${i.kind}${i.sd?" \xB7 self-driving":""}</span><div class="r">${a(i.why)}</div></td>
+        <td class="meta">#${i.n}<br>${i.d}</td></tr>`).join("")}</table>
+      <div class="sec">Most important reviews given</div>
+      <table class="list">${e.top_reviews.slice(0,4).map(i=>`<tr>
+        <td>${p(i.tier)}</td>
+        <td class="prt"><a href="${a(i.u)}" target="_blank" rel="noopener">${a(i.t)}</a><div class="r">by ${a(i.author)} \xB7 ${i.comments} inline comment${i.comments===1?"":"s"}</div></td>
+        <td class="meta">#${i.n}</td></tr>`).join("")}</table>
+    </div>`}function E(){let e=d.weights,s=d.totals,n=t=>`${Math.round(e[t]*100)}%`;r("mcard").innerHTML=`<button class="link x" id="closeM">Close</button>
+  <h3>The question</h3>
+  <p>Which engineers show the strongest evidence of <b>sustained value</b>, through their own work <i>and</i> by making others more effective?
+  PostHog's codebase is heavily AI-assisted: 96% of PR descriptions are templated and an AI agent authors ${s.bot_prs.toLocaleString()} PRs.
+  Output volume is cheap, so <b>nothing here counts lines, commits or PRs directly</b>. One engineer merged 3,377 PRs in 90 days.</p>
+  <h3>Five questions \u2192 four scored lenses + one callout</h3>
+  <table>
+    <tr><td><b style="color:var(--outcomes)">Outcomes</b> ${n("outcomes")}</td><td><i>Who delivers meaningful business and product outcomes?</i> An LLM groups each engineer's judged PRs into 3\u20136 <b>initiatives</b> and rates <b>reach</b> (internal team \u2192 all customers) and <b>significance</b> (polish \u2192 new product), 1\u20135 each. Score = \u03A3 reach \xD7 significance. Many PRs in one initiative add nothing extra.</td></tr>
+    <tr><td><b style="color:var(--hard)">Hard problems</b> ${n("hard")}</td><td><i>Who solves difficult or strategic problems?</i> The same pass rates <b>difficulty</b> 1\u20135 (templated work \u22642). Score = \u03A3 difficulty over initiatives rated \u22653.</td></tr>
+    <tr><td><b style="color:var(--multiplier)">Multiplier</b> ${n("multiplier")}</td><td><i>Who makes other engineers more effective?</i> 50% review value: tier points of each reviewed PR \xD7 (1 + inline comments/10, max 2\xD7), with <b>diminishing returns per author</b> (\u221A per author, then summed; approving one person's 1,000-PR stream \u2260 helping 70 people), and a comment-free approval of an AI-agent PR at 0.5\xD7. 20% distinct teammates helped. 20% own <b>enablement</b> PRs (dev tooling, CI, shared abstractions). 10% unblocking speed (median time from PR opened to their first review, teammates' PRs only).</td></tr>
+    <tr><td><b style="color:var(--health)">Health</b> ${n("health")}</td><td><i>Who improves long-term health and reliability?</i> 60% PRs the judge tagged <b>health</b> (tests, flaky fixes, perf, incident/data-integrity, cleanup, legacy migrations), tier-weighted. 40% <b>sustained</b>: weeks (of ${d.weeks}) with meaningful or health work. Reverted PRs reduce it.</td></tr>
+    <tr><td><b style="color:var(--star)">\u2605 Overlooked</b></td><td><i>Who contributes in ways conventional metrics overlook?</i> Not scored (that would double-count). It compares the <b>PR-count rank</b> with the <b>value rank</b> and flags anyone \u22658 places higher on value, or with Multiplier/Health \u226570 on below-median PR volume.</td></tr>
+  </table>
+  <p>Each lens is scaled 0\u2013100 against the best of the ${s.candidates} shortlisted engineers. Sustained value = weighted sum (sliders on the page).</p>
   <h3>Pipeline</h3>
   <ul>
-    <li><b>Data:</b> every merged PR in ${n.repo}, ${n.from} \u2192 ${n.to} (${i.prs.toLocaleString()} PRs), with files, reviews, linked issues. Bot authors (incl. PostHog's AI-agent account) are excluded as authors; humans still get credit for reviewing those PRs. AI review bots get no review credit.</li>
-    <li><b>Shortlist (cheap):</b> a heuristic tier for every PR (conventional-commit type, real-code churn excluding snapshots/lockfiles/migrations, linked issues; reverted PRs = 0) plus review credit picks the top ${i.candidates} candidates.</li>
-    <li><b>Judge (expensive):</b> ${i.rated.toLocaleString()} PRs (each candidate's 80 most substantial non-trivial ones) are rated 1\u20135 by an LLM against a fixed rubric using title, description, area and paths, each with a one-line reason you can check against the PR.</li>
+    <li>All ${s.prs.toLocaleString()} merged PRs (${d.from} \u2192 ${d.to}) plus every review's timestamp and inline-comment count, via GitHub GraphQL. Bot authors are excluded; AI review bots get no review credit.</li>
+    <li><b>Shortlist</b> of ${s.candidates}: the union of the top engineers by heuristic shipped work, by review credit, and by reliability-path PRs, so multipliers aren't filtered out by volume.</li>
+    <li><b>PR judge:</b> ${s.rated.toLocaleString()} PRs (each candidate's 80 most substantial) get a tier 1\u20135, a kind (feature, fix, health, enablement, chore) and a one-line reason. <b>Initiative judge:</b> groups them into ${s.initiatives} initiatives. Invented PR numbers are dropped automatically.</li>
+    <li><code>self-driving</code> (agent-generated) PRs credited to a human count at 0.5\xD7.</li>
   </ul>
-  <h3>Rubric \u2192 points (superlinear on purpose)</h3>
-  <table>${m.map(d=>`<tr><td>${p(d)}</td><td><b>${u[d]}</b>: ${f[d]}</td><td class="meta">${e[d]} pts</td></tr>`).join("")}</table>
-  <h3>Score (0\u2013100)</h3>
-  <p><code>Score = ${s.shipped*100}% \xD7 Shipped + ${s.enablement*100}% \xD7 Enablement + ${s.breadth*100}% \xD7 Breadth</code>, each pillar scaled 0\u2013100 against the best candidate:</p>
+  <h3>Limits: how to challenge this</h3>
   <ul>
-    <li><b>Shipped</b> = (<i>major</i> + ${n.small_k}\xB7log\u2082(1 + <i>small</i>)) / max, where <i>major</i> = \u03A3 points of own tier 3\u20135 PRs and <i>small</i> = \u03A3 points of tier 1\u20132 PRs. Small work counts with diminishing returns, so 1,000 tweaks can't outweigh a handful of significant changes.</li>
-    <li><b>Enablement</b> = \u221A(\u03A3 tier points of <i>others'</i> PRs they reviewed, \xD71.5 if substantive: changes requested or \u2265150-char review) / \u221A(max). The square root keeps one very prolific reviewer from flattening everyone else.</li>
-    <li><b>Breadth</b> = # product areas (dominant product directory, e.g. <code>products/surveys</code>, <code>rust/feature-flags</code>, <code>posthog/hogql</code>) where they shipped at least one tier 3+ PR / max.</li>
-  </ul>
-  <h3>Limits</h3>
-  <ul>
-    <li>Only what's on GitHub: incidents, design, mentoring, customer calls and non-code work are invisible.</li>
-    <li>The LLM sees PR text, not the diff, so a well-described PR may be rated higher than a terse one. Spot-check the reasons; every PR links to GitHub.</li>
-    <li>PRs beyond each candidate's 80 LLM-rated ones are capped at tier 2 (conservative: un-judged PRs can't earn big points). Engineers outside the top ${i.candidates} of the heuristic aren't scored.</li>
-    <li>Reviews of PostHog's AI-agent PRs count as enablement (a human has to vet them) and are shown separately.</li>
-  </ul>`}y().catch(e=>{r("sub").textContent=`Failed to load data: ${e}`});})();
+    <li>GitHub only: incidents, design, mentoring, hiring and customer work are invisible.</li>
+    <li>The judges read PR text, not diffs. Every initiative expands to its PRs, and every PR has the judge's reason: spot-check them.</li>
+    <li>LLM ratings are relative judgments with noise. Treat close scores (within about 3 points) as ties. Use the sliders to see whether a conclusion depends on the weighting.</li>
+    <li>Engineers outside the ${s.candidates}-person shortlist aren't scored. PRs beyond the 80 judged per person count only toward Health and Sustained, via their heuristic tier.</li>
+  </ul>`}P().catch(e=>{r("sub").textContent=`Failed to load data: ${e}`});})();

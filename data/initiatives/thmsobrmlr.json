@@ -1,0 +1,111 @@
+[
+ {
+  "name": "Insight series edited as query nodes",
+  "prs": [
+   115882,
+   115906,
+   115946,
+   116814,
+   116839,
+   120253,
+   120255,
+   124134,
+   126129,
+   126213,
+   126230,
+   126109,
+   127441,
+   120252
+  ],
+  "outcome": "Insights, experiments and settings share query-node series, removing legacy result fields and fixing labels.",
+  "reach": 4,
+  "significance": 3,
+  "difficulty": 4
+ },
+ {
+  "name": "Product facades for dashboards, actions and annotations",
+  "prs": [
+   128911,
+   128915,
+   128984,
+   128967,
+   140384,
+   141084,
+   141085,
+   141077,
+   141952,
+   142639,
+   142643,
+   126281,
+   140402,
+   140403
+  ],
+  "outcome": "Dashboards, actions and annotations sit behind facades with clear contracts, decoupling product backends.",
+  "reach": 3,
+  "significance": 3,
+  "difficulty": 4
+ },
+ {
+  "name": "Event definition metadata, deletion and usage tracking",
+  "prs": [
+   124809,
+   124810,
+   130958,
+   124827,
+   128730,
+   128731,
+   128940,
+   82610,
+   126189,
+   124719,
+   124718,
+   125303
+  ],
+  "outcome": "Event and property definitions gain owners, usage tracking, safe deletion and HogQL system tables.",
+  "reach": 3,
+  "significance": 3,
+  "difficulty": 3
+ },
+ {
+  "name": "Group property access control fixes",
+  "prs": [
+   130969,
+   131872
+  ],
+  "outcome": "Property-level access control now applies correctly to group properties.",
+  "reach": 3,
+  "significance": 3,
+  "difficulty": 3
+ },
+ {
+  "name": "Insight query integrity and filter fixes",
+  "prs": [
+   93110,
+   96074,
+   100796,
+   118393,
+   140785,
+   114532,
+   99493,
+   96310
+  ],
+  "outcome": "Insight writes require queries, legacy conversion is removed and cohort and breakdown filters behave correctly.",
+  "reach": 4,
+  "significance": 3,
+  "difficulty": 3
+ },
+ {
+  "name": "Dashboard widget and MCP group tooling",
+  "prs": [
+   120099,
+   120112,
+   120987,
+   138487,
+   141052
+  ],
+  "outcome": "MCP agents manage dashboard widgets and groups with leaner tool schemas.",
+  "reach": 2,
+  "significance": 2,
+  "difficulty": 2
+ }
+]

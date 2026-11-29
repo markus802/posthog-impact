@@ -1,0 +1,8 @@
+[
+{"name":"Quill chart library primitives","prs":[111237,115002,102069,121877,123134,123010,123011,96173,102077,129135,87870],"outcome":"Shared chart components (bar list, gauge, flame graph, heatmap) power insights, tracing and replay-vision.","reach":3,"significance":3,"difficulty":3},
+{"name":"Insight data quality checks","prs":[116808,116813,116818,118700,116843,119275,120060,120061,120884,121511,121973],"outcome":"Insights flag internal, bot and duplicate traffic and let users act on findings with suggested filters.","reach":3,"significance":3,"difficulty":3},
+{"name":"Explain-chart AI walkthroughs","prs":[122524,119219,119175,124615,125481,126106,129262,126365,130041,133168],"outcome":"Users and agents get AI explanations of trends, funnels and empty insights, savable and linkable.","reach":3,"significance":4,"difficulty":3},
+{"name":"Quill migration of insight editor and dashboards","prs":[122947,128742,129903,130218,131687,131670,131684,131681,131682,131685,131679,131676,131671,131686,132416,132443,132948,132628,133138,134323,134433,134348,134721,135301,135422,134816],"outcome":"Insight editor, toolbar, tables and dashboard cards move to the new Quill design system.","reach":4,"significance":3,"difficulty":2},
+{"name":"New insight chart types and options","prs":[96725,97672,98615,99929,101548,110551,115007,118334,119651,124099,124399,102753,99102,127497,126737,127638],"outcome":"SQL and product-analytics insights gain metric, horizontal bar and bar-list charts, a gallery and richer options.","reach":4,"significance":3,"difficulty":2},
+{"name":"Removed funnel correlation","prs":[116241],"outcome":"Retired the funnel correlation feature across product analytics, reducing maintenance surface.","reach":3,"significance":2,"difficulty":3}
+]

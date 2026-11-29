@@ -1,602 +1,122 @@
 [
- {
-  "number": 131385,
-  "tier": 4,
-  "reason": "New block-based email editor with in-place editing, variables, phone preview, behind flag"
- },
- {
-  "number": 119738,
-  "tier": 4,
-  "reason": "New graph-first tile canvas workflow editor makes audiences, timing and endpoints readable"
- },
- {
-  "number": 82343,
-  "tier": 4,
-  "reason": "Purpose-built broadcasts surface on workflows for one-time or scheduled emails to audiences"
- },
- {
-  "number": 122456,
-  "tier": 4,
-  "reason": "Imports Customer.io automations as draft workflows, removing manual rebuilds for migrating teams"
- },
- {
-  "number": 129380,
-  "tier": 3,
-  "reason": "Makes tile canvas the only editor, removing old flowchart editor and rating banner"
- },
- {
-  "number": 140113,
-  "tier": 3,
-  "reason": "Mailchimp import of audiences, templates and campaigns into Workflows; templated provider import"
- },
- {
-  "number": 101110,
-  "tier": 3,
-  "reason": "Prototypes moving push registration endpoint to Node to avoid saturation from invalid-token bursts"
- },
- {
-  "number": 122314,
-  "tier": 3,
-  "reason": "Reviewed staff replay of failed destination invocations after outages, avoiding duplicate sends"
- },
- {
-  "number": 130615,
-  "tier": 3,
-  "reason": "Resend automations import as draft workflows, mapping contact updates and segments to steps"
- },
- {
-  "number": 138109,
-  "tier": 3,
-  "reason": "Mailgun import of bounces, complaints, unsubscribes and lists; templated provider import"
- },
- {
-  "number": 127746,
-  "tier": 3,
-  "reason": "Transactional email log API for searching sends by recipient or message ID"
- },
- {
-  "number": 130612,
-  "tier": 3,
-  "reason": "Imports Resend suppressions and opt-outs so migrating teams don't mail bad addresses"
- },
- {
-  "number": 107879,
-  "tier": 3,
-  "reason": "Reads applied suggestion outcome per published version instead of mixed before/after readings"
- },
- {
-  "number": 116215,
-  "tier": 3,
-  "reason": "Experimental overview tab consolidating workflow health metrics behind a flag"
- },
- {
-  "number": 138092,
-  "tier": 3,
-  "reason": "Postmark suppression and stream import for migrating teams; templated provider import"
- },
- {
-  "number": 127744,
-  "tier": 3,
-  "reason": "New ClickHouse table keeps every transactional email status for 30-day timelines"
- },
- {
-  "number": 138090,
-  "tier": 3,
-  "reason": "SendGrid suppression and unsubscribe group import; templated provider import"
- },
- {
-  "number": 134033,
-  "tier": 3,
-  "reason": "Push message templates can be transactional, first layer of transactional push"
- },
- {
-  "number": 139949,
-  "tier": 2,
-  "reason": "Converts SendGrid handlebars to Liquid tag by tag instead of falling to plain text"
- },
- {
-  "number": 121798,
-  "tier": 3,
-  "reason": "Broadcasts can send push notifications instead of email with channel reach preview"
- },
- {
-  "number": 82953,
-  "tier": 3,
-  "reason": "Conversion counting works after runs finish, fixing missed conversions for no-delay workflows"
- },
- {
-  "number": 89643,
-  "tier": 3,
-  "reason": "Email sending health broken down per mailbox provider, exposing Gmail filtering hidden by pooled rates"
- },
- {
-  "number": 125623,
-  "tier": 3,
-  "reason": "Push device token CSV import UI with failure reasons for teams switching providers"
- },
- {
-  "number": 138490,
-  "tier": 3,
-  "reason": "Imports Resend contacts as people and cohort without duplicating existing persons"
- },
- {
-  "number": 116419,
-  "tier": 2,
-  "reason": "Applies changed team UTM defaults to existing email drafts after confirmation"
- },
- {
-  "number": 118211,
-  "tier": 2,
-  "reason": "Team-level default UTM tags for new workflow and broadcast emails, off by default"
- },
- {
-  "number": 137829,
-  "tier": 3,
-  "reason": "Endpoint loading recipient activity around workflow and broadcast emails"
- },
- {
-  "number": 107782,
-  "tier": 3,
-  "reason": "Start a new broadcast from a description using PostHog AI behind a flag"
- },
- {
-  "number": 141167,
-  "tier": 3,
-  "reason": "SendGrid contacts imported as people and list cohorts behind flag; templated import"
- },
- {
-  "number": 130597,
-  "tier": 2,
-  "reason": "Consolidates transactional email activity onto one collapsible rail, fixes loading and overflow glitches"
- },
- {
-  "number": 142356,
-  "tier": 3,
-  "reason": "Imports Customer.io people and topic opt-outs automatically instead of manual file uploads"
- },
- {
-  "number": 102419,
-  "tier": 2,
-  "reason": "Clarifies nested branch display in linear workflow editor"
- },
- {
-  "number": 132736,
-  "tier": 3,
-  "reason": "Customer.io segments import as realtime cohorts used by imported triggers and branches"
- },
- {
-  "number": 125968,
-  "tier": 4,
-  "reason": "Batch workflow audience resolved once per run, fixing partial sends on large person tables"
- },
- {
-  "number": 130613,
-  "tier": 2,
-  "reason": "Generalizes email import window with a provider picker beyond Customer.io"
- },
- {
-  "number": 91710,
-  "tier": 3,
-  "reason": "Workflow page shows pending suggestions so owners can judge and act on them"
- },
- {
-  "number": 141155,
-  "tier": 3,
-  "reason": "Mailchimp subscribers imported as people and cohorts; one-way, flagged; templated import"
- },
- {
-  "number": 142535,
-  "tier": 3,
-  "reason": "Staff command copies Unlayer-hosted email images into media library to avoid broken images"
- },
- {
-  "number": 114806,
-  "tier": 3,
-  "reason": "Backend for AI-drafted emails with template fallback for cross-product entry points"
- },
- {
-  "number": 93258,
-  "tier": 2,
-  "reason": "Accepts conversion window as duration string, preventing seconds-vs-minutes misconfiguration"
- },
- {
-  "number": 122458,
-  "tier": 3,
-  "reason": "UI for Customer.io file import and in-editor review of import notes"
- },
- {
-  "number": 129260,
-  "tier": 3,
-  "reason": "Per-send transactional email page with steps, failure reason, person and rendered email"
- },
- {
-  "number": 139852,
-  "tier": 2,
-  "reason": "Reputation page explains how daily email allowance grows"
- },
- {
-  "number": 129261,
-  "tier": 3,
-  "reason": "Shows what a person did before and after a transactional email, grouped by session"
- },
- {
-  "number": 91795,
-  "tier": 2,
-  "reason": "Per-workflow opt-in for suggestions, scoping what the producer reads"
- },
- {
-  "number": 131182,
-  "tier": 3,
-  "reason": "Mailgun template and sending domain import; templated provider import"
- },
- {
-  "number": 130558,
-  "tier": 2,
-  "reason": "Trend charts on transactional metrics tab showing when delivery worsened"
- },
- {
-  "number": 112717,
-  "tier": 2,
-  "reason": "Suggestion review shows field diff and rendered email comparison instead of raw HTML"
- },
- {
-  "number": 139950,
-  "tier": 2,
-  "reason": "Converts SendGrid helpers and Mailgun handlebars to Liquid in imports"
- },
- {
-  "number": 106786,
-  "tier": 3,
-  "reason": "Rebuilds broadcast detail page around key metrics with email preview and resend actions"
- },
- {
-  "number": 141315,
-  "tier": 3,
-  "reason": "Mailgun list members imported as people and cohorts; templated provider import"
- },
- {
-  "number": 108521,
-  "tier": 3,
-  "reason": "Upload a CSV list as broadcast audience without leaving the wizard"
- },
- {
-  "number": 137846,
-  "tier": 2,
-  "reason": "Activity tab in email viewer showing recipient events around sends"
- },
- {
-  "number": 111943,
-  "tier": 2,
-  "reason": "Turning on suggestions auto-enables the suggestions scout for the project"
- },
- {
-  "number": 104871,
-  "tier": 2,
-  "reason": "Removes deprecated conversion window_minutes field from API, matcher and builder"
- },
- {
-  "number": 114837,
-  "tier": 2,
-  "reason": "Entry-point email drafts use the project's email design"
- },
- {
-  "number": 108965,
-  "tier": 3,
-  "reason": "Management command scrubs historical plaintext destination secrets from logs and mappings"
- },
- {
-  "number": 110697,
-  "tier": 3,
-  "reason": "Automatic UTM tagging of email links for campaign attribution in web analytics"
- },
- {
-  "number": 127747,
-  "tier": 3,
-  "reason": "New transactional email Log tab to find sends over the last 30 days"
- },
- {
-  "number": 138126,
-  "tier": 2,
-  "reason": "Cleaner broadcast email header fields in redesigned UI behind flag"
- },
- {
-  "number": 119724,
-  "tier": 2,
-  "reason": "Shows premade workflow ideas instead of generating when a project has them"
- },
- {
-  "number": 131147,
-  "tier": 1,
-  "reason": "SMTP coming-soon tab that records interest"
- },
- {
-  "number": 139638,
-  "tier": 2,
-  "reason": "Shows when to expect self-driving workflow suggestions with a checklist"
- },
- {
-  "number": 127748,
-  "tier": 3,
-  "reason": "Transactional email metrics tab with rates per email and sending domain"
- },
- {
-  "number": 105627,
-  "tier": 3,
-  "reason": "Native Pinterest conversions destination supporting content fields and null-email persons; templated destination"
- },
- {
-  "number": 116298,
-  "tier": 3,
-  "reason": "Skips scheduled suggestions scout runs when nothing changed, saving sandbox and LLM cost"
- },
- {
-  "number": 130616,
-  "tier": 3,
-  "reason": "MCP tools and skill so agents can run email provider imports"
- },
- {
-  "number": 124197,
-  "tier": 2,
-  "reason": "Backend generating AI broadcast audience suggestions; not yet called"
- },
- {
-  "number": 130614,
-  "tier": 3,
-  "reason": "Resend template import and domain listing; templated provider import"
- },
- {
-  "number": 107795,
-  "tier": 2,
-  "reason": "Stores PostHog's own reading beside a suggestion's claimed numbers for verification"
- },
- {
-  "number": 114832,
-  "tier": 2,
-  "reason": "Fills entry-point emails with an AI draft in background"
- },
- {
-  "number": 142380,
-  "tier": 2,
-  "reason": "Section block for the new email editor behind flag"
- },
- {
-  "number": 114807,
-  "tier": 2,
-  "reason": "Entry-point broadcasts and workflows open pre-filled and ready to send"
- },
- {
-  "number": 125237,
-  "tier": 3,
-  "reason": "Push steps can skip storing sensitive notification content"
- },
- {
-  "number": 125012,
-  "tier": 3,
-  "reason": "New Show survey workflow step for in-app pop-ups behind flag"
- },
- {
-  "number": 101541,
-  "tier": 2,
-  "reason": "Beehiiv realtime destination, rebased community contribution; templated destination"
- },
- {
-  "number": 114835,
-  "tier": 2,
-  "reason": "Warns when a broadcast about the same record was already sent"
- },
- {
-  "number": 139552,
-  "tier": 3,
-  "reason": "Records workflow conversion goals in main database, reducing job database lookups"
- },
- {
-  "number": 133991,
-  "tier": 3,
-  "reason": "Broadcast overview shows who was reached and who is held by frequency cap"
- },
- {
-  "number": 130856,
-  "tier": 2,
-  "reason": "Adds filter, stats and link blocks to admin console tools"
- },
- {
-  "number": 132217,
-  "tier": 3,
-  "reason": "Routing tab to manage team-wide alert receivers and routes, behind flag"
- },
- {
-  "number": 133839,
-  "tier": 3,
-  "reason": "Traces alerts tab copying the logs alerts flow, behind flags"
- },
- {
-  "number": 98841,
-  "tier": 3,
-  "reason": "Badges trace spans with linked error tracking issues for failure debugging"
- },
- {
-  "number": 105591,
-  "tier": 4,
-  "reason": "Loki import engine in posthog-cli moves logs with sharding, checkpointing and dedup"
- },
- {
-  "number": 101094,
-  "tier": 3,
-  "reason": "Traces shows sessions and users behind the current span query"
- },
- {
-  "number": 101275,
-  "tier": 4,
-  "reason": "Platform runs real logs evaluation cycle on shared alert tables, proving platform viability"
- },
- {
-  "number": 92049,
-  "tier": 3,
-  "reason": "Metrics viewer gains multi-series charts and formulas like error rate"
- },
- {
-  "number": 138995,
-  "tier": 3,
-  "reason": "Stops writing legacy logs alert rows after final platform cutover"
- },
- {
-  "number": 118291,
-  "tier": 3,
-  "reason": "Edit platform-owned alerts through typed platform API"
- },
- {
-  "number": 130550,
-  "tier": 3,
-  "reason": "Central destinations API for platform alerts replacing per-kind endpoints"
- },
- {
-  "number": 120721,
-  "tier": 3,
-  "reason": "Insight alert edits and deletes write both rows after platform cutover, fixing stale copies"
- },
- {
-  "number": 133948,
-  "tier": 2,
-  "reason": "Platform alert API serves list details, history, snooze and reset"
- },
- {
-  "number": 107167,
-  "tier": 2,
-  "reason": "Adds ClickHouse table recording platform alert evaluation reasoning"
- },
- {
-  "number": 136803,
-  "tier": 3,
-  "reason": "Hands over firing groups to incident managers when edits move them, avoiding stuck incidents"
- },
- {
-  "number": 125046,
-  "tier": 3,
-  "reason": "Metrics alert source config lets platform create PromQL alerts"
- },
- {
-  "number": 112198,
-  "tier": 3,
-  "reason": "PagerDuty destination for logs alerts with trigger and resolve handling"
- },
- {
-  "number": 114284,
-  "tier": 3,
-  "reason": "Insight alerts on platform fire per breakdown value"
- },
- {
-  "number": 109673,
-  "tier": 2,
-  "reason": "Restores platform alerts read API inside the new sealed product"
- },
- {
-  "number": 109570,
-  "tier": 2,
-  "reason": "Compares platform verdicts against a source's own alert stack"
- },
- {
-  "number": 101964,
-  "tier": 4,
-  "reason": "Amazon Data Firehose intake lets CloudWatch logs flow into PostHog Logs"
- },
- {
-  "number": 134063,
-  "tier": 3,
-  "reason": "Alert routes can page PagerDuty receivers"
- },
- {
-  "number": 127917,
-  "tier": 2,
-  "reason": "Offers PagerDuty on platform-owned insight alerts form"
- },
- {
-  "number": 132166,
-  "tier": 2,
-  "reason": "Adds late chart to Slack message for platform insight firings"
- },
- {
-  "number": 130565,
-  "tier": 3,
-  "reason": "Evaluates traces alerts every minute so they actually fire"
- },
- {
-  "number": 134068,
-  "tier": 3,
-  "reason": "Adds incident.io as a routing receiver with firing and resolved dedup"
- },
- {
-  "number": 135114,
-  "tier": 2,
-  "reason": "Logs alert destinations listed and edited via platform rows"
- },
- {
-  "number": 118873,
-  "tier": 2,
-  "reason": "HogFunction delivery path for customized destinations, inert until enabled"
- },
- {
-  "number": 91080,
-  "tier": 1,
-  "reason": "Resizable columns in traces tables fix cramped service column"
- },
- {
-  "number": 133827,
-  "tier": 3,
-  "reason": "Create and edit native metrics alerts through a wizard in UI"
- },
- {
-  "number": 91873,
-  "tier": 2,
-  "reason": "Settings for session and person attribute keys in tracing"
- },
- {
-  "number": 120702,
-  "tier": 2,
-  "reason": "Recent sends table on logs alert destination page"
- },
- {
-  "number": 138446,
-  "tier": 2,
-  "reason": "Send test deliveries to destination rows and count them in lists"
- },
- {
-  "number": 125092,
-  "tier": 3,
-  "reason": "Metrics alerts evaluated each minute via Snuffle so they fire"
- },
- {
-  "number": 127922,
-  "tier": 2,
-  "reason": "Investigation agent can run on platform evaluations"
- },
- {
-  "number": 112163,
-  "tier": 2,
-  "reason": "Flagged platform alert list and detail pages with View alert links"
- },
- {
-  "number": 132353,
-  "tier": 2,
-  "reason": "Records enable, snooze and threshold history rows for platform-owned alerts"
- },
- {
-  "number": 94707,
-  "tier": 3,
-  "reason": "Logs viewer shows sessions and users behind current query"
- },
- {
-  "number": 123623,
-  "tier": 2,
-  "reason": "Generic hold lets a source delay platform alert delivery"
- },
- {
-  "number": 111204,
-  "tier": 3,
-  "reason": "Insight alerts evaluated on platform in parallel to validate non-logs sources"
- },
- {
-  "number": 134119,
-  "tier": 2,
-  "reason": "Insight API embeds native alerts lacking insight rows, restoring threshold lines"
- }
+{"number":126787,"tier":2,"kind":"health","reason":"Moves AI tool registration onto shell logic, reducing eager loading and layer-check violations"},
+{"number":122919,"tier":3,"kind":"health","reason":"Per-chunk minification keeps unchanged chunks cached, cutting redownloads after deploys for returning users"},
+{"number":107380,"tier":2,"kind":"feature","reason":"Desktop PR review gets searchable team skill picker with frequency ranking"},
+{"number":127342,"tier":2,"kind":"health","reason":"Keeps login and passkey logic off authenticated shell, saving 15 KiB per page"},
+{"number":117566,"tier":2,"kind":"feature","reason":"Task list API filters by multiple sources so desktop hidden-source filtering works server-side"},
+{"number":105249,"tier":3,"kind":"health","reason":"Removes 153 KiB of hog function code from every logged-in page's boot"},
+{"number":126622,"tier":3,"kind":"enablement","reason":"Tests now fail on per-row lazy loads in team-scoped queries, preventing N+1 regressions"},
+{"number":107437,"tier":2,"kind":"feature","reason":"Taxonomic filter suggests matching events on All tab with loading state"},
+{"number":104582,"tier":2,"kind":"health","reason":"Memoizes support ticket chat timeline to avoid rebuilding rows on unrelated state changes"},
+{"number":139836,"tier":3,"kind":"health","reason":"Visual review classifier writes each snapshot once, cutting CI-gating run-complete time from ~19s"},
+{"number":124073,"tier":2,"kind":"feature","reason":"Dashboard group menu can switch between sections and tabs display"},
+{"number":119225,"tier":2,"kind":"health","reason":"Behind a flag, renders app as update to avoid Preloader delay after code is ready"},
+{"number":106327,"tier":3,"kind":"health","reason":"Replay list combines multiple positive event filters into one scan behind a flag, cutting query cost"},
+{"number":110354,"tier":2,"kind":"health","reason":"Moves replay unwatched indicator and icons to own files so events tables stop loading rrweb"},
+{"number":94058,"tier":4,"kind":"health","reason":"Cuts authenticated-only code from boot path; login/signup preloaded 7.4 MiB JS, slowest pages"},
+{"number":96341,"tier":2,"kind":"feature","reason":"Desktop activity rows get options menu for archive and filing to spaces"},
+{"number":116561,"tier":2,"kind":"feature","reason":"Agent skill links errors to traces and logs via exact IDs"},
+{"number":95773,"tier":2,"kind":"feature","reason":"Visual review thumbnails shrink and before/after images open full-screen"},
+{"number":132275,"tier":2,"kind":"fix","reason":"Replay vision redirects self-hosted users to Cloud page since scanners never produce results"},
+{"number":109604,"tier":2,"kind":"feature","reason":"Today sidebar sessions and spaces show hover preview cards like desktop"},
+{"number":109611,"tier":2,"kind":"feature","reason":"Bulk pin, file and archive bar for multi-selected Today sidebar sessions"},
+{"number":109670,"tier":2,"kind":"feature","reason":"Today sidebar sessions get configurable detail line via appearance dialog"},
+{"number":109667,"tier":2,"kind":"feature","reason":"Right-click context menus on Today sidebar rows and feed cards"},
+{"number":109666,"tier":2,"kind":"feature","reason":"Moves Today sidebar row actions into hover cards, cleaning rows"},
+{"number":109349,"tier":2,"kind":"feature","reason":"Today sidebar marks unread sessions and shows desktop-style PR state chips"},
+{"number":109579,"tier":2,"kind":"feature","reason":"Today space rows show avatars of recently active people"},
+{"number":116128,"tier":4,"kind":"feature","reason":"Reworks Today home with highlights framework so projects without AI get actionable items"},
+{"number":105041,"tier":4,"kind":"feature","reason":"Canvases gain editable blocks library so people edit data, charts and titles without agent tasks"},
+{"number":95745,"tier":3,"kind":"feature","reason":"Redesigns desktop Settings agents surface with list, tabs, schedules and report outputs"},
+{"number":121113,"tier":3,"kind":"health","reason":"Task chat loads latest turns first, cutting long-history wait from tens of seconds"},
+{"number":101021,"tier":3,"kind":"feature","reason":"Spaces get structured context page with agent-written goals, sources and watched objects"},
+{"number":95656,"tier":3,"kind":"feature","reason":"Desktop users can run cloud tasks on their own Claude subscription"},
+{"number":97543,"tier":3,"kind":"feature","reason":"Desktop users can run cloud Codex tasks on their ChatGPT plan"},
+{"number":132990,"tier":4,"kind":"feature","reason":"New Releases area groups flags, experiments and early access with calendar, list and release pages"},
+{"number":103476,"tier":3,"kind":"feature","reason":"Desktop unifies spaces, sessions and canvases into one Work column with shared filters"},
+{"number":111472,"tier":3,"kind":"feature","reason":"Today report page redesigned around impact, proposal and evidence with continue-in actions"},
+{"number":108899,"tier":3,"kind":"feature","reason":"Pi agent task sessions now work on web behind pi-acp flag"},
+{"number":111471,"tier":3,"kind":"feature","reason":"Backend endpoint builds Today report page so all clients get the same structure"},
+{"number":95792,"tier":3,"kind":"feature","reason":"Desktop client for private-by-invitation spaces with member lists"},
+{"number":96187,"tier":3,"kind":"feature","reason":"Task-run analysis records structured activities instead of free-text insight findings, making reports countable"},
+{"number":111473,"tier":2,"kind":"feature","reason":"Today reports mark key clauses and sourced numbers behind a flag"},
+{"number":103770,"tier":2,"kind":"feature","reason":"Desktop Loops page shows all loops and clarifies global scope"},
+{"number":90933,"tier":3,"kind":"feature","reason":"Desktop local Claude sessions can use user's own Claude subscription instead of credits"},
+{"number":95752,"tier":3,"kind":"feature","reason":"Backend for private spaces with member list and access checks"},
+{"number":102062,"tier":3,"kind":"feature","reason":"Desktop browser tabs can tile side by side or in a grid"},
+{"number":135654,"tier":3,"kind":"feature","reason":"Releases link surveys and insights with access checks and rollout bars"},
+{"number":91228,"tier":2,"kind":"feature","reason":"Desktop saved searches become top-level route with search, filters and sort"},
+{"number":120526,"tier":2,"kind":"feature","reason":"Today home lets people pin and choose their own key numbers"},
+{"number":137310,"tier":3,"kind":"feature","reason":"Seven MCP tools let agents read and manage releases behind a flag"},
+{"number":119600,"tier":3,"kind":"feature","reason":"Command K ranks by relevance with typo tolerance and groups by type"},
+{"number":108909,"tier":3,"kind":"feature","reason":"Web settings connect ChatGPT plan and bill Codex runs to it"},
+{"number":106900,"tier":2,"kind":"feature","reason":"Canvas comments work without an agent task, with activity logging and notifications"},
+{"number":136623,"tier":2,"kind":"feature","reason":"Releases View all gets search, sort, owner filter and row actions like Analytics"},
+{"number":135891,"tier":2,"kind":"fix","reason":"Release pages fixed for narrow and mobile layouts plus review follow-ups"},
+{"number":133356,"tier":2,"kind":"feature","reason":"Releases link broadcasts and calendar shows flag rollout"},
+{"number":136367,"tier":2,"kind":"feature","reason":"Releases View all page lists all four types with analytics-style sidebar"},
+{"number":93987,"tier":2,"kind":"feature","reason":"Desktop flag page shows readable audience card and edit-in-task"},
+{"number":130748,"tier":3,"kind":"feature","reason":"PostHog AI composer suggests the next reply, accepted with Tab"},
+{"number":128037,"tier":2,"kind":"feature","reason":"Cmd+K finds settings levels, sections and individual settings"},
+{"number":137899,"tier":3,"kind":"feature","reason":"Releases get up to five metrics with goals and sparklines"},
+{"number":96361,"tier":2,"kind":"enablement","reason":"Desktop test builds can point to a custom PostHog instance"},
+{"number":96153,"tier":2,"kind":"feature","reason":"Desktop command menu merges search into one ranked list with clearer rows"},
+{"number":117313,"tier":2,"kind":"feature","reason":"Today pulse and home highlights surface routine insights"},
+{"number":116299,"tier":2,"kind":"feature","reason":"Web task chat can send artifact comments to the agent"},
+{"number":134492,"tier":2,"kind":"feature","reason":"Release calendar rebuilt as data table with expandable rollout tracks"},
+{"number":108550,"tier":3,"kind":"feature","reason":"Agents cite PostHog objects as plain markdown links rendered across Slack, web and GitHub"},
+{"number":105416,"tier":2,"kind":"feature","reason":"Desktop Work sidebar adds pinned section and VS Code style panes"},
+{"number":105420,"tier":3,"kind":"feature","reason":"Agent canvas edits made faster and safer for small changes"},
+{"number":120622,"tier":2,"kind":"feature","reason":"Repo and branch picker moved into web composer add menu"},
+{"number":105079,"tier":2,"kind":"feature","reason":"Work column reuses space list row enabling multi-select in Recent"},
+{"number":107453,"tier":2,"kind":"feature","reason":"Desktop comments can be added to agent chat with pinned screenshots"},
+{"number":120233,"tier":2,"kind":"feature","reason":"Web task composer gets cloud environment selector"},
+{"number":133439,"tier":3,"kind":"feature","reason":"Releases set up automatically and each new flag gets one"},
+{"number":129439,"tier":2,"kind":"fix","reason":"Restores Today pinned key numbers and insight search that were removed"},
+{"number":107392,"tier":2,"kind":"feature","reason":"Desktop comment threads grouped by source in lighter list"},
+{"number":131119,"tier":2,"kind":"feature","reason":"Today key numbers editor reworked for discoverability and keyboard use"},
+{"number":130678,"tier":2,"kind":"feature","reason":"Today key numbers can be ignored and restored"},
+{"number":97625,"tier":2,"kind":"feature","reason":"Desktop session startup standardized so starting an agent keeps conversation"},
+{"number":136272,"tier":2,"kind":"feature","reason":"Several releases can be merged into one"},
+{"number":139447,"tier":2,"kind":"feature","reason":"Rail hover cards list pinned and recent items"},
+{"number":131969,"tier":2,"kind":"feature","reason":"Clearer first-step empty states on Today home for new projects"},
+{"number":133008,"tier":2,"kind":"feature","reason":"Today home shows primary metric of person's running experiment"},
+{"number":110174,"tier":2,"kind":"feature","reason":"Space feed sessions selectable with row checkboxes for bulk actions"},
+{"number":100803,"tier":2,"kind":"feature","reason":"Task agent default run can use Pi harness"},
+{"number":96034,"tier":2,"kind":"fix","reason":"Splits model switch from session summary so users don't get stuck in dialog"},
+{"number":109247,"tier":2,"kind":"feature","reason":"Today Recent list gets search, filter, sort and grouping"},
+{"number":127831,"tier":2,"kind":"fix","reason":"Cmd+K uses one scorer across result types so unrelated accounts stop ranking first"},
+{"number":109193,"tier":2,"kind":"feature","reason":"Space sessions shown as cards with hand-off action"},
+{"number":110188,"tier":2,"kind":"feature","reason":"Spaces get Canvases tab and open canvases from feed"},
+{"number":128428,"tier":2,"kind":"feature","reason":"Cmd+K adds alert and ticket is: filters"},
+{"number":134493,"tier":2,"kind":"feature","reason":"Release page gets calendar card showing rollout history"},
+{"number":110830,"tier":2,"kind":"feature","reason":"Task artifact comment threads shown inline instead of side panel"},
+{"number":112563,"tier":3,"kind":"feature","reason":"Canvases can be made public or private after creation"},
+{"number":106919,"tier":2,"kind":"feature","reason":"Desktop enables canvas comments without an agent task"},
+{"number":109595,"tier":2,"kind":"feature","reason":"Space feed gets type toggle and filter menu"},
+{"number":119029,"tier":2,"kind":"feature","reason":"Pulse tile hover card shows details of what drove change"},
+{"number":134490,"tier":1,"kind":"chore","reason":"Release stage colours and rollout history building blocks, no user-facing change"},
+{"number":111487,"tier":2,"kind":"feature","reason":"Touch menus and select mode for phone Spaces pane"},
+{"number":109115,"tier":2,"kind":"health","reason":"Space page and settings rebuilt on Quill replacing LemonUI components"},
+{"number":128449,"tier":3,"kind":"feature","reason":"Org admins manage hoglake credentials to use catalog from Spark, DuckDB, Python"},
+{"number":130674,"tier":3,"kind":"feature","reason":"Members create own hoglake credentials scoped to their projects"},
+{"number":130337,"tier":2,"kind":"feature","reason":"Pushes member teams to hogtower so member credentials are scoped"},
+{"number":136232,"tier":2,"kind":"enablement","reason":"Jest shards chosen per shard rather than gating matrix on selector, shortening CI"},
+{"number":139882,"tier":2,"kind":"enablement","reason":"Frontend formatting checks run in one parallel block to shorten PR wait"},
+{"number":127960,"tier":2,"kind":"enablement","reason":"Storybook narrowed run sized from timing manifest instead of flat estimate"},
+{"number":138553,"tier":2,"kind":"enablement","reason":"Python type check split into own job, removing 169s from code-quality critical path"},
+{"number":126727,"tier":2,"kind":"enablement","reason":"Duplication lint scans only changed formats, cutting 5 minute median wait"},
+{"number":130688,"tier":2,"kind":"enablement","reason":"Frontend checks reuse cached base-branch build to shorten required check"},
+{"number":139360,"tier":2,"kind":"enablement","reason":"Markdown lint limited to changed files, saving about 80s per PR"},
+{"number":131450,"tier":2,"kind":"enablement","reason":"semgrep-devex passes run as parallel legs, shortening security job"},
+{"number":140180,"tier":1,"kind":"enablement","reason":"Python static checks moved to 4 vCPU runners"},
+{"number":136937,"tier":1,"kind":"enablement","reason":"E2E push debounce measured from run start instead of fixed hold"},
+{"number":134285,"tier":2,"kind":"enablement","reason":"Devex semgrep ERROR pass scans only changed files on PRs"},
+{"number":137747,"tier":1,"kind":"enablement","reason":"Overlaps Rust flags build with MCP migrations in CI"},
+{"number":126087,"tier":1,"kind":"enablement","reason":"Stops full-history checkout when gating nodejs suite"},
+{"number":126907,"tier":1,"kind":"enablement","reason":"Jest shards sized to six-minute wall"},
+{"number":133352,"tier":2,"kind":"enablement","reason":"Skips informational semgrep passes on PRs to shorten wait"},
+{"number":132392,"tier":1,"kind":"enablement","reason":"Storybook chromium shards raised from 28 to 40"},
+{"number":131292,"tier":2,"kind":"fix","reason":"Hoglake credential sections only show for hoglake catalogs"},
+{"number":126537,"tier":3,"kind":"fix","reason":"Disables multipath TCP on livestream listeners to avoid kernel use-after-free CVE"}
 ]

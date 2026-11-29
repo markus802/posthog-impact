@@ -1,0 +1,82 @@
+[
+ {
+  "name": "Faster frontend test CI via sharding",
+  "prs": [
+   126087,
+   126907,
+   127960,
+   132392,
+   136232,
+   130688,
+   139882
+  ],
+  "outcome": "Jest and Storybook shards are sized and selected smarter, with cached builds, shortening frontend CI waits for all engineers.",
+  "reach": 4,
+  "significance": 3,
+  "difficulty": 2
+ },
+ {
+  "name": "Faster lint, type and security CI checks",
+  "prs": [
+   126727,
+   133352,
+   134285,
+   139360,
+   131450,
+   140180,
+   138553
+  ],
+  "outcome": "Static, semgrep, markdown and type checks scan only changes and run in parallel, cutting PR wait time.",
+  "reach": 4,
+  "significance": 2,
+  "difficulty": 2
+ },
+ {
+  "name": "Faster e2e CI boot and debounce",
+  "prs": [
+   136081,
+   136937,
+   137747,
+   141811
+  ],
+  "outcome": "E2E runs start sooner by skipping system checks, overlapping builds and shortening the push debounce.",
+  "reach": 4,
+  "significance": 2,
+  "difficulty": 2
+ },
+ {
+  "name": "Hoglake credential management for orgs and members",
+  "prs": [
+   130337,
+   128449,
+   130674,
+   131292
+  ],
+  "outcome": "Org admins and members can create scoped hoglake credentials to use the catalog from Spark and other tools.",
+  "reach": 2,
+  "significance": 3,
+  "difficulty": 3
+ },
+ {
+  "name": "Managed warehouse and import reliability fixes",
+  "prs": [
+   92102,
+   95304,
+   123219
+  ],
+  "outcome": "Registration workers get enough memory, backfill retries idle-session reaps, and postgres sources report type for managed warehouses.",
+  "reach": 2,
+  "significance": 2,
+  "difficulty": 3
+ },
+ {
+  "name": "Disable multipath TCP in livestream (CVE)",
+  "prs": [
+   126537
+  ],
+  "outcome": "Livestream listeners no longer expose the multipath TCP kernel vulnerability.",
+  "reach": 3,
+  "significance": 3,
+  "difficulty": 2
+ }
+]

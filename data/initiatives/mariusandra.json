@@ -1,0 +1,8 @@
+[
+{"name":"Generated widgets for notebooks","prs":[91532,91533,91534,91535,94104,104323,104852],"outcome":"Notebooks can generate, catalog and run custom widgets, including on dashboards.","reach":3,"significance":3,"difficulty":3},
+{"name":"Notebook app builder and publishing","prs":[137289,138801,141081,142047,142894,142899,140517,136606],"outcome":"Users turn notebooks into versioned, shareable apps with inputs, and save SQL results as tables or cohorts.","reach":3,"significance":4,"difficulty":3},
+{"name":"Business intelligence worksheet explorer","prs":[108850,110995,111027,111172,111178,111994,112127,112131,112172,112173,112174,113191,113377,113455,115512,115546,115588,117112,117498,117499,117500,117501,117793,118626,123561,124717],"outcome":"A dedicated BI tool with pivots, calculated measures, period comparisons, drill-downs and saved worksheets.","reach":3,"significance":4,"difficulty":3},
+{"name":"Catalog-backed BI metrics","prs":[117985,117991,118000,113627,118338,124721,124960,124961,124962],"outcome":"BI worksheets start from trusted catalog metrics with snapshots, descriptions and source health.","reach":2,"significance":3,"difficulty":3},
+{"name":"Expanded charting, exports and dashboards","prs":[136566,123411,124918,136633,135334,135333,137158,135337,136601,136545,139593,139615],"outcome":"Insights gain axis, label and series options, PDF and image exports, and cross-filtering from chart results.","reach":4,"significance":3,"difficulty":2},
+{"name":"In-page Linux terminal","prs":[102878,105315,106313],"outcome":"Users get a persistent in-browser terminal with HogQL queries and PostHog AI connection.","reach":2,"significance":3,"difficulty":3}
+]

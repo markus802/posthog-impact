@@ -1,0 +1,103 @@
+[
+ {
+  "name": "Cut frontend boot weight and improve caching",
+  "prs": [
+   94058,
+   105249,
+   105531,
+   105821,
+   106341,
+   119225,
+   122919,
+   124338,
+   126311,
+   126787,
+   127342,
+   127333,
+   128226,
+   127336,
+   127262
+  ],
+  "outcome": "Authenticated-only code stays off the boot path, chunks stay cached across deploys, and app context loads in parallel.",
+  "reach": 5,
+  "significance": 4,
+  "difficulty": 4
+ },
+ {
+  "name": "Dashboard tile groups with tabs and bands",
+  "prs": [
+   116028,
+   116030,
+   117070,
+   117069,
+   123012,
+   123056,
+   123577,
+   123708,
+   124073,
+   114811
+  ],
+  "outcome": "Dashboards can group tiles into collapsible bands or tabs, lazy-load closed groups, and keep groups in templates.",
+  "reach": 3,
+  "significance": 3,
+  "difficulty": 3
+ },
+ {
+  "name": "Smarter taxonomic filter suggestions",
+  "prs": [
+   99815,
+   106531,
+   107219,
+   107437,
+   108646,
+   117758,
+   118563
+  ],
+  "outcome": "The filter picker suggests the right tab and matching events, with a pinnable category rail and simpler categories.",
+  "reach": 3,
+  "significance": 2,
+  "difficulty": 2
+ },
+ {
+  "name": "Proportion bar and Sankey chart components",
+  "prs": [
+   112763,
+   113527,
+   113528,
+   113856,
+   104591,
+   104631,
+   104832
+  ],
+  "outcome": "Quill gains proportion bar and Sankey charts used in trends, SQL, paths and MCP results.",
+  "reach": 3,
+  "significance": 3,
+  "difficulty": 2
+ },
+ {
+  "name": "MCP analytics harness naming and views",
+  "prs": [
+   124838,
+   125824,
+   125185,
+   114168,
+   122615
+  ],
+  "outcome": "Teams can name and icon their MCP harnesses and see them honored in HogQL and tool-quality charts.",
+  "reach": 2,
+  "significance": 2,
+  "difficulty": 2
+ },
+ {
+  "name": "Remove retired alpha products",
+  "prs": [
+   109605,
+   109618,
+   109614
+  ],
+  "outcome": "Code and scenes for retired user research, links and live debugger products are removed.",
+  "reach": 1,
+  "significance": 2,
+  "difficulty": 2
+ }
+]

@@ -1,0 +1,113 @@
+[
+ {
+  "name": "Built egress proxy and relay for sandboxes",
+  "prs": [
+   133518,
+   134697,
+   135471,
+   136339,
+   136518,
+   137154,
+   137838,
+   138673,
+   138736,
+   138945,
+   140271,
+   141124,
+   141285,
+   141322,
+   141391,
+   141897,
+   143463
+  ],
+  "outcome": "Cloud agent sandboxes get authenticated, certificate-managed egress with enrollment, canaries and health monitoring.",
+  "reach": 3,
+  "significance": 4,
+  "difficulty": 4
+ },
+ {
+  "name": "Scoped Git read access through egress",
+  "prs": [
+   142069,
+   142168,
+   142224,
+   142393,
+   142417,
+   143703
+  ],
+  "outcome": "Agents clone and read Git through execution-scoped grants served by the egress proxy, rolled out by cohort.",
+  "reach": 2,
+  "significance": 3,
+  "difficulty": 3
+ },
+ {
+  "name": "Sandbox compute billing settlement to gateway ledger",
+  "prs": [
+   127448,
+   130890,
+   129369,
+   136349,
+   142870,
+   128466
+  ],
+  "outcome": "Sandbox compute is settled strictly to the gateway ledger with wallet refusals parked and session caps.",
+  "reach": 3,
+  "significance": 3,
+  "difficulty": 3
+ },
+ {
+  "name": "Agent boot, stream and infra observability",
+  "prs": [
+   90811,
+   90812,
+   93168,
+   94383,
+   92253,
+   104326,
+   113743,
+   119547,
+   120942,
+   107622,
+   107623,
+   100247,
+   104330,
+   105076
+  ],
+  "outcome": "Faster cloud agent launch with boot-phase metrics, lighter stream mirroring and sandbox memory watchdog.",
+  "reach": 3,
+  "significance": 3,
+  "difficulty": 3
+ },
+ {
+  "name": "Custom sandbox images for autonomous runs",
+  "prs": [
+   134684,
+   134709,
+   134739,
+   134795,
+   134736
+  ],
+  "outcome": "Users can build custom images and use them for autonomous, scout and report runs.",
+  "reach": 2,
+  "significance": 3,
+  "difficulty": 2
+ },
+ {
+  "name": "Task run API and query performance",
+  "prs": [
+   122635,
+   122637,
+   130995,
+   132483,
+   132553,
+   124065,
+   116989,
+   95135,
+   112412
+  ],
+  "outcome": "Task runs query faster and persist state, with MCP-started and user-authorable tasks.",
+  "reach": 2,
+  "significance": 2,
+  "difficulty": 2
+ }
+]

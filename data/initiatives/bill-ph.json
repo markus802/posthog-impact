@@ -1,0 +1,4 @@
+[
+{"name":"HogQL on Trino from Query Editor","prs":[91719,94202,94456,95427,96231,97023,93745,93390,93743],"outcome":"Users can run HogQL on Trino from the Query Editor via a new compiler with correct grouping and syntax.","reach":3,"significance":4,"difficulty":4},
+{"name":"Managed warehouse locators and auditing","prs":[92080,102925],"outcome":"Managed warehouse tables resolve Trino locators and every warehouse lifecycle call is audited.","reach":2,"significance":3,"difficulty":3}
+]

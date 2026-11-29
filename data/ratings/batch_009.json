@@ -1,53 +1,722 @@
 [
-{"number":132806,"tier":3,"reason":"Notebook authors can lay out 2-4 configurable columns to compare charts beside text"},
-{"number":141081,"tier":4,"reason":"Published notebook apps now snapshot sources and input defaults, so readers see stable versions"},
-{"number":140517,"tier":3,"reason":"Notebook SQL results can be saved as warehouse tables or static cohorts"},
-{"number":111178,"tier":3,"reason":"BI data pane shows expandable linked tables and nested connections for browsing"},
-{"number":117501,"tier":3,"reason":"BI worksheets gain source preview, named filters, hierarchy navigation and scatter selection controls"},
-{"number":111027,"tier":3,"reason":"BI worksheets get compact category filters and range quick controls"},
-{"number":105435,"tier":3,"reason":"Terminal can run SQL insight files and follow project folders"},
-{"number":118000,"tier":3,"reason":"BI users open catalog metrics as SQL snapshots and propose worksheet queries for review"},
-{"number":137158,"tier":3,"reason":"Users can set custom width and height for PNG exports, embeds and subscriptions"},
-{"number":117793,"tier":3,"reason":"BI charts can split into nested dimension panes with shared scales and colors"},
-{"number":91532,"tier":4,"reason":"Signed artifact boundary isolates generated notebook widget JavaScript from ordinary Canvas APIs"},
-{"number":119648,"tier":2,"reason":"Removes retired rollout flags in data tools, keeping enabled behavior as default"},
-{"number":117498,"tier":3,"reason":"BI displays saved member aliases across charts and tables while preserving raw identities"},
-{"number":105333,"tier":2,"reason":"Terminal can run Doom in a floating framebuffer window, a novelty feature"},
-{"number":117500,"tier":3,"reason":"BI scatter charts get point and rectangle selection, zoom and reset"},
-{"number":103718,"tier":3,"reason":"Notebooks gain BTW side conversations with AI without altering the document"},
-{"number":106313,"tier":3,"reason":"Terminal gets hogql command with stdin piping and an interactive query prompt"},
-{"number":113627,"tier":3,"reason":"BI worksheet library suggests approved metrics and certified sources with catalog context"},
-{"number":112131,"tier":3,"reason":"BI users browse properties on related tables, including person properties"},
-{"number":104863,"tier":3,"reason":"Each user gets a public home folder in the project sidebar, created safely"},
-{"number":112173,"tier":3,"reason":"BI measure formatting and combined line-and-bar charts with dual axes"},
-{"number":104323,"tier":2,"reason":"Notebook widget generation shows beta label, AI credit notice and model selector"},
-{"number":118338,"tier":3,"reason":"BI worksheet drafts survive assistant refreshes; assistant sees unsaved draft"},
-{"number":142894,"tier":2,"reason":"Notebook app cards can be resized by dragging on the canvas"},
-{"number":111172,"tier":2,"reason":"BI worksheet gets grouped source picker and sidebar collapse behavior"},
-{"number":115546,"tier":3,"reason":"BI charts calculate per-series mean, median, min and max reference lines"},
-{"number":115512,"tier":3,"reason":"BI users define reusable worksheet-local HogQL calculated fields"},
-{"number":124962,"tier":2,"reason":"BI shows field descriptions on hover and data-quality check health"},
-{"number":91498,"tier":2,"reason":"Mermaid diagrams in notebooks stay rendered and editable inline with live preview"},
-{"number":142047,"tier":3,"reason":"Notebook apps gain multi-select dropdowns that filter queries with IN lists"},
-{"number":110995,"tier":3,"reason":"BI worksheets support named calculated measures such as ARPU"},
-{"number":117985,"tier":3,"reason":"Analysts can hand BI findings to scoped catalog review for relationships"},
-{"number":112127,"tier":3,"reason":"BI worksheets compare results against previous period or year without SQL"},
-{"number":106330,"tier":2,"reason":"Sidebar gets picker for configuring starred apps and clearer starring"},
-{"number":124717,"tier":2,"reason":"Conditional formatting now applies to BI pivot measures and totals"},
-{"number":124960,"tier":2,"reason":"BI copies of catalog metrics retain review status and drift warnings as unverified metadata"},
-{"number":135339,"tier":2,"reason":"SQL editor shows table and view definitions on hover"},
-{"number":136566,"tier":3,"reason":"Dashboards can export paginated PDF reports of up to 20 tiles"},
-{"number":135334,"tier":2,"reason":"SQL chart users can rename breakdown series labels independently of colors"},
-{"number":136606,"tier":3,"reason":"Notebooks can be downloaded as PNG images including charts and Python output"},
-{"number":136545,"tier":2,"reason":"Opt-in funnel conversion summary shown on dashboard tiles"},
-{"number":136601,"tier":2,"reason":"Single-series SQL bar charts can color bars by category"},
-{"number":135337,"tier":2,"reason":"SQL charts get custom value label text and background colors"},
-{"number":139593,"tier":2,"reason":"SQL line charts can show a trailing moving average line"},
-{"number":135333,"tier":2,"reason":"SQL heatmaps get configurable x-axis category ordering"},
-{"number":134389,"tier":2,"reason":"Dashboards get an in-context keyboard shortcut reference button"},
-{"number":117499,"tier":2,"reason":"BI source preview dialog and member alias editor with draft handling"},
-{"number":117991,"tier":2,"reason":"Worksheet schema persists catalog query snapshots; MCP tools accept BI worksheets"},
-{"number":124721,"tier":2,"reason":"Metric worksheets allow editing bound parameters without rewriting SQL"},
-{"number":142899,"tier":3,"reason":"Published notebook app links carry active tab and filters for recipients"},
-{"number":124961,"tier":2,"reason":"BI gets searchable paginated catalog metric picker on the starting screen"}
+{
+"number": 103001,
+"tier": 3,
+"kind": "feature",
+"reason": "Destinations grouped into tabs by kind, separating batch exports and notifications"
+},
+{
+"number": 133573,
+"tier": 4,
+"kind": "health",
+"reason": "Repeatedly crashing Kafka batch diverted to DLQ so CDP worker partition stops stalling"
+},
+{
+"number": 120419,
+"tier": 3,
+"kind": "feature",
+"reason": "Detects DNS host for email setup and fixes cached no-provider failures"
+},
+{
+"number": 124088,
+"tier": 3,
+"kind": "feature",
+"reason": "Four-step wizard for creating transactional emails"
+},
+{
+"number": 120456,
+"tier": 3,
+"kind": "feature",
+"reason": "Workflows can be tagged and filtered by tag"
+},
+{
+"number": 118503,
+"tier": 3,
+"kind": "feature",
+"reason": "Broadcast scheduling shows send calendar to avoid overlapping emails"
+},
+{
+"number": 119390,
+"tier": 3,
+"kind": "feature",
+"reason": "Offers converting one-email batch workflow into a broadcast"
+},
+{
+"number": 95168,
+"tier": 3,
+"kind": "feature",
+"reason": "Shows why workflow email paused and lets customers resume it"
+},
+{
+"number": 133711,
+"tier": 3,
+"kind": "health",
+"reason": "Functions with repeated quarantines escalated; disabled functions skipped"
+},
+{
+"number": 118494,
+"tier": 2,
+"kind": "feature",
+"reason": "Workflow sending rules readable and updatable over MCP"
+},
+{
+"number": 133672,
+"tier": 3,
+"kind": "health",
+"reason": "Invocation crashing dead letter worker is quarantined after 3 crashes"
+},
+{
+"number": 105251,
+"tier": 2,
+"kind": "health",
+"reason": "Shadow-mode error classification of CDP filter and input failures"
+},
+{
+"number": 89856,
+"tier": 3,
+"kind": "feature",
+"reason": "Per-team hourly/daily email caps enforced at send by tier"
+},
+{
+"number": 118493,
+"tier": 2,
+"kind": "feature",
+"reason": "MCP tool reports messaging setup status to agents"
+},
+{
+"number": 130817,
+"tier": 3,
+"kind": "health",
+"reason": "SES notifications queued through Kafka consumer so webhook events are not lost"
+},
+{
+"number": 121999,
+"tier": 2,
+"kind": "feature",
+"reason": "Email domain wizard last step suggests workflows from project events"
+},
+{
+"number": 89880,
+"tier": 3,
+"kind": "feature",
+"reason": "Workflow email pause reason banner with customer resume (earlier layer)"
+},
+{
+"number": 113835,
+"tier": 3,
+"kind": "feature",
+"reason": "Guided onboarding for messaging and automation behind flag"
+},
+{
+"number": 137894,
+"tier": 2,
+"kind": "health",
+"reason": "Abuse classifier gets exact rules and sandbox-escape question"
+},
+{
+"number": 130345,
+"tier": 3,
+"kind": "feature",
+"reason": "Confirm spam-complaint suppression removal and add bulk removal"
+},
+{
+"number": 123978,
+"tier": 3,
+"kind": "feature",
+"reason": "Transactional emails get their own section in nav"
+},
+{
+"number": 102918,
+"tier": 2,
+"kind": "feature",
+"reason": "Workflow search matches step names and email subjects"
+},
+{
+"number": 133498,
+"tier": 2,
+"kind": "health",
+"reason": "Counts crashed attempts of Kafka cyclotron batches in shadow mode"
+},
+{
+"number": 118415,
+"tier": 2,
+"kind": "feature",
+"reason": "Messaging settings tab and sending rules setup step"
+},
+{
+"number": 129767,
+"tier": 3,
+"kind": "health",
+"reason": "CDP skips parsing events no destination or workflow admits, saving work"
+},
+{
+"number": 120931,
+"tier": 2,
+"kind": "feature",
+"reason": "Email templates taggable; library filterable by tag"
+},
+{
+"number": 136852,
+"tier": 3,
+"kind": "feature",
+"reason": "PostHog AI can change destination input values with secrets redacted"
+},
+{
+"number": 105759,
+"tier": 2,
+"kind": "health",
+"reason": "Compiled bytecode stamped with runtime contract for error classification"
+},
+{
+"number": 123820,
+"tier": 2,
+"kind": "fix",
+"reason": "Workflow editor lists every schedule instead of only the first"
+},
+{
+"number": 130744,
+"tier": 2,
+"kind": "health",
+"reason": "Test runs record request origins for admin auditing"
+},
+{
+"number": 92406,
+"tier": 2,
+"kind": "feature",
+"reason": "Project admins emailed when email sending tier is lowered"
+},
+{
+"number": 125535,
+"tier": 3,
+"kind": "feature",
+"reason": "Agents can create email senders over MCP; fixes sender reset"
+},
+{
+"number": 106870,
+"tier": 2,
+"kind": "health",
+"reason": "Command stamps existing workflows without rewriting their matches"
+},
+{
+"number": 83800,
+"tier": 3,
+"kind": "feature",
+"reason": "Conditional branches can filter on cohort membership"
+},
+{
+"number": 97618,
+"tier": 3,
+"kind": "health",
+"reason": "Cap-denied emails parked until refill, ending 1s retry storms"
+},
+{
+"number": 89923,
+"tier": 3,
+"kind": "feature",
+"reason": "Each team gets an email sending tier with derived caps"
+},
+{
+"number": 140247,
+"tier": 2,
+"kind": "health",
+"reason": "Moderate abuse scores set aside for established accounts"
+},
+{
+"number": 102960,
+"tier": 3,
+"kind": "fix",
+"reason": "Notifies projects whose destination filters cannot compile and deliver nothing"
+},
+{
+"number": 96739,
+"tier": 3,
+"kind": "health",
+"reason": "Memory-bounded workflow blast radius query avoids OOM on huge person tables"
+},
+{
+"number": 115366,
+"tier": 1,
+"kind": "fix",
+"reason": "Test event section hidden for schedule, manual and batch triggers"
+},
+{
+"number": 124807,
+"tier": 2,
+"kind": "feature",
+"reason": "Transactional emails list gains search and tag filters"
+},
+{
+"number": 97705,
+"tier": 2,
+"kind": "health",
+"reason": "Reserved retry slots spread tier-cap-denied email wakeups"
+},
+{
+"number": 106482,
+"tier": 2,
+"kind": "health",
+"reason": "Backfills runtime stamp onto existing destinations"
+},
+{
+"number": 93974,
+"tier": 2,
+"kind": "feature",
+"reason": "Native Flatten Properties transformation replaces deprecated legacy plugin"
+},
+{
+"number": 101497,
+"tier": 2,
+"kind": "health",
+"reason": "Per-team egress proxy routing for CDP third-party requests"
+},
+{
+"number": 121086,
+"tier": 2,
+"kind": "feature",
+"reason": "Broadcasts taggable and filterable by tag"
+},
+{
+"number": 93960,
+"tier": 2,
+"kind": "feature",
+"reason": "Native User Agent Populator transformation replaces legacy plugin"
+},
+{
+"number": 120425,
+"tier": 2,
+"kind": "feature",
+"reason": "Email domain wizard opens from all setup entry points"
+},
+{
+"number": 107520,
+"tier": 3,
+"kind": "feature",
+"reason": "New PagerDuty destination template for paging from PostHog"
+},
+{
+"number": 130743,
+"tier": 2,
+"kind": "health",
+"reason": "Workflow tests with real requests recorded in activity log"
+},
+{
+"number": 120066,
+"tier": 1,
+"kind": "chore",
+"reason": "Tracks wizard steps seen and entry source for onboarding dashboard"
+},
+{
+"number": 135838,
+"tier": 2,
+"kind": "feature",
+"reason": "Activity log records who started and stopped batch runs"
+},
+{
+"number": 124633,
+"tier": 2,
+"kind": "feature",
+"reason": "Email template pickers get search and tag filters"
+},
+{
+"number": 93940,
+"tier": 2,
+"kind": "feature",
+"reason": "Native URL parameters to properties transformation replaces legacy plugin"
+},
+{
+"number": 114331,
+"tier": 2,
+"kind": "feature",
+"reason": "Broadcasts offered in onboarding with guided first broadcast"
+},
+{
+"number": 125379,
+"tier": 3,
+"kind": "feature",
+"reason": "Set several person properties in one request, also via MCP"
+},
+{
+"number": 93941,
+"tier": 2,
+"kind": "feature",
+"reason": "Native Taxonomy transformation fixes legacy malformed names"
+},
+{
+"number": 107525,
+"tier": 3,
+"kind": "feature",
+"reason": "PagerDuty added as error tracking alert destination"
+},
+{
+"number": 117752,
+"tier": 2,
+"kind": "feature",
+"reason": "Messaging wizard suggests workflows from project data"
+},
+{
+"number": 113356,
+"tier": 3,
+"kind": "health",
+"reason": "Absolute DNS lookups and negative cache stop bad hostnames saturating DNS"
+},
+{
+"number": 91466,
+"tier": 2,
+"kind": "feature",
+"reason": "Workflows list gains Type and Trigger filters"
+},
+{
+"number": 140813,
+"tier": 1,
+"kind": "chore",
+"reason": "Captures outcome events for email domain test send"
+},
+{
+"number": 140265,
+"tier": 2,
+"kind": "enablement",
+"reason": "Staff deactivate an organization from its page with security reason"
+},
+{
+"number": 132701,
+"tier": 2,
+"kind": "health",
+"reason": "SES notifications recorded concurrently with one flush per batch"
+},
+{
+"number": 92398,
+"tier": 2,
+"kind": "chore",
+"reason": "Removes created-after cutoff; tier enforcement applies to every team"
+},
+{
+"number": 132300,
+"tier": 3,
+"kind": "health",
+"reason": "Removes unused MCP registry product and its daily crawl"
+},
+{
+"number": 85710,
+"tier": 4,
+"kind": "feature",
+"reason": "New ranked MCP server registry built on MCP analytics signal"
+},
+{
+"number": 132964,
+"tier": 3,
+"kind": "health",
+"reason": "Stops duplicate metric writes to logs cluster, saving disk and load"
+},
+{
+"number": 134208,
+"tier": 3,
+"kind": "health",
+"reason": "Drops legacy metrics tables (~3.7 TB) from logs cluster"
+},
+{
+"number": 122790,
+"tier": 3,
+"kind": "feature",
+"reason": "Dashboard metrics table widget with one row per label value"
+},
+{
+"number": 138497,
+"tier": 3,
+"kind": "feature",
+"reason": "Long-range metrics tiles answered from precomputed hourly metrics"
+},
+{
+"number": 119975,
+"tier": 3,
+"kind": "feature",
+"reason": "apm-service-health summary tool; rejects malformed GET date ranges"
+},
+{
+"number": 112097,
+"tier": 3,
+"kind": "feature",
+"reason": "Canvas app widget type placeable on dashboards"
+},
+{
+"number": 119982,
+"tier": 3,
+"kind": "feature",
+"reason": "logs-context tool shows logs around a trace, log or run"
+},
+{
+"number": 119978,
+"tier": 3,
+"kind": "feature",
+"reason": "logs-group-by and service health compare for agents"
+},
+{
+"number": 139201,
+"tier": 3,
+"kind": "feature",
+"reason": "Dashboard-v2 streams batches of inline queries"
+},
+{
+"number": 133190,
+"tier": 3,
+"kind": "health",
+"reason": "Drops unused metrics4 tables from nearly full logs cluster"
+},
+{
+"number": 118842,
+"tier": 4,
+"kind": "feature",
+"reason": "New Application observability services list unifying traces, logs, metrics, errors"
+},
+{
+"number": 131313,
+"tier": 3,
+"kind": "feature",
+"reason": "Recording rules save a PromQL query as a metric"
+},
+{
+"number": 142503,
+"tier": 3,
+"kind": "feature",
+"reason": "Dashboards v2 boards stored as JSON documents"
+},
+{
+"number": 138441,
+"tier": 3,
+"kind": "feature",
+"reason": "One stream refreshes whole dashboard-v2 board"
+},
+{
+"number": 99323,
+"tier": 3,
+"kind": "feature",
+"reason": "Latency-over-time heatmap panel for metrics"
+},
+{
+"number": 140882,
+"tier": 3,
+"kind": "feature",
+"reason": "Query batch returns frames for every query language"
+},
+{
+"number": 138436,
+"tier": 3,
+"kind": "health",
+"reason": "Cached dashboard tiles read in one Valkey round trip"
+},
+{
+"number": 123546,
+"tier": 3,
+"kind": "feature",
+"reason": "Services and endpoints tabs in application observability"
+},
+{
+"number": 137841,
+"tier": 3,
+"kind": "feature",
+"reason": "Service page gains request, latency, endpoint and error sections"
+},
+{
+"number": 133928,
+"tier": 2,
+"kind": "feature",
+"reason": "Compact summary mode for apm-trace-get shrinks agent payloads"
+},
+{
+"number": 117380,
+"tier": 2,
+"kind": "feature",
+"reason": "Facet rail in metrics viewer"
+},
+{
+"number": 119972,
+"tier": 2,
+"kind": "feature",
+"reason": "Tracing MCP tools accept object date ranges; pattern diff first-seen"
+},
+{
+"number": 118837,
+"tier": 2,
+"kind": "feature",
+"reason": "Particle IoT warehouse source with event capture"
+},
+{
+"number": 126565,
+"tier": 3,
+"kind": "feature",
+"reason": "Usage tab shows ingestion volume per service across signals"
+},
+{
+"number": 137816,
+"tier": 3,
+"kind": "feature",
+"reason": "Endpoint time broken down by downstream service"
+},
+{
+"number": 138496,
+"tier": 3,
+"kind": "feature",
+"reason": "Scheduled job fills precomputed metric buckets"
+},
+{
+"number": 124458,
+"tier": 3,
+"kind": "feature",
+"reason": "Request, error, duration series derived from traces and logs at query time"
+},
+{
+"number": 112103,
+"tier": 3,
+"kind": "feature",
+"reason": "Canvas apps render inside dashboard tiles"
+},
+{
+"number": 137786,
+"tier": 3,
+"kind": "feature",
+"reason": "Deployments tab compares service versions to spot bad releases"
+},
+{
+"number": 139283,
+"tier": 2,
+"kind": "feature",
+"reason": "PromQL and LogQL targets run in dashboard-v2 query batch"
+},
+{
+"number": 99312,
+"tier": 3,
+"kind": "feature",
+"reason": "Stat, gauge, bar gauge and table metrics dashboard panels"
+},
+{
+"number": 133929,
+"tier": 2,
+"kind": "feature",
+"reason": "query-metrics instant and summary responses with viewer link"
+},
+{
+"number": 95309,
+"tier": 2,
+"kind": "feature",
+"reason": "MCP registry discovery reachable by agents and people"
+},
+{
+"number": 123559,
+"tier": 3,
+"kind": "feature",
+"reason": "Service map tab shows callers and dependencies"
+},
+{
+"number": 137800,
+"tier": 3,
+"kind": "feature",
+"reason": "Service page with health summary and scope selectors"
+},
+{
+"number": 99302,
+"tier": 3,
+"kind": "enablement",
+"reason": "Dashboard panel foundation: schema, reduce, units, thresholds"
+},
+{
+"number": 122465,
+"tier": 3,
+"kind": "fix",
+"reason": "Histogram percentiles more accurate across bucket layouts"
+},
+{
+"number": 138426,
+"tier": 2,
+"kind": "feature",
+"reason": "Cached tiles served as chart-ready frames"
+},
+{
+"number": 94626,
+"tier": 3,
+"kind": "feature",
+"reason": "Explore catalog makes metrics browsable"
+},
+{
+"number": 137779,
+"tier": 2,
+"kind": "feature",
+"reason": "Dependencies endpoint with inferred callees"
+},
+{
+"number": 114233,
+"tier": 2,
+"kind": "feature",
+"reason": "Canvas picker and settings modal for canvas tiles"
+},
+{
+"number": 138431,
+"tier": 2,
+"kind": "feature",
+"reason": "Service charts get legends; unlabelled errors grouped"
+},
+{
+"number": 115689,
+"tier": 3,
+"kind": "feature",
+"reason": "Annotations change feed of recent production changes"
+},
+{
+"number": 97528,
+"tier": 3,
+"kind": "feature",
+"reason": "Metrics agent pulls Google Cloud Monitoring metrics"
+},
+{
+"number": 94331,
+"tier": 3,
+"kind": "feature",
+"reason": "Span-based metrics reuse log metric-rules pipeline"
+},
+{
+"number": 137785,
+"tier": 3,
+"kind": "feature",
+"reason": "Dependencies tab with node-link diagram"
+},
+{
+"number": 133249,
+"tier": 2,
+"kind": "fix",
+"reason": "Log JSON patterns split by nested message field"
+},
+{
+"number": 142434,
+"tier": 2,
+"kind": "fix",
+"reason": "Trace queries in dashboard v2 batches pass tracing access check"
+},
+{
+"number": 134112,
+"tier": 3,
+"kind": "fix",
+"reason": "Log metric rule points summed per window, preventing dropped points"
+},
+{
+"number": 138433,
+"tier": 2,
+"kind": "fix",
+"reason": "Service latency chart drawn from real percentiles"
+},
+{
+"number": 142090,
+"tier": 3,
+"kind": "feature",
+"reason": "Several query targets in one dashboard-v2 chart with legend"
+},
+{
+"number": 135724,
+"tier": 2,
+"kind": "feature",
+"reason": "Recurring automated intents split from MCP analytics clustering"
+},
+{
+"number": 133237,
+"tier": 2,
+"kind": "feature",
+"reason": "metric-names-list gains prefix/regex matching and first_seen"
+}
 ]

@@ -1,0 +1,120 @@
+[
+ {
+  "name": "Built hog, an agent-first CLI",
+  "prs": [
+   124430,
+   124474,
+   124526,
+   124568,
+   124570,
+   124575,
+   124577,
+   124581,
+   125523,
+   125525,
+   127796,
+   127818,
+   132861,
+   132862,
+   133124,
+   133844,
+   134790,
+   134792,
+   134743,
+   134715,
+   141417,
+   139689,
+   139709,
+   139719,
+   139738,
+   139752,
+   132817
+  ],
+  "outcome": "Engineers and agents get one installable CLI for queries, error-tracking uploads, endpoints, MCP and skills, with fast Rust workers.",
+  "reach": 3,
+  "significance": 4,
+  "difficulty": 3
+ },
+ {
+  "name": "OAuth device grant and workload identity",
+  "prs": [
+   127809,
+   127811,
+   127777,
+   128859,
+   127779,
+   127781,
+   127785,
+   130502,
+   130680,
+   130681,
+   135216
+  ],
+  "outcome": "CLIs log in without browsers and CI jobs swap OIDC tokens for short-lived tokens, replacing long-lived API keys.",
+  "reach": 4,
+  "significance": 4,
+  "difficulty": 4
+ },
+ {
+  "name": "Provisioning partner review and EMA registration",
+  "prs": [
+   133912,
+   136543,
+   137167,
+   141309,
+   141438
+  ],
+  "outcome": "Self-registered partners now need staff review, with admin pages to approve or decline, and approved clients can register issuers.",
+  "reach": 2,
+  "significance": 3,
+  "difficulty": 3
+ },
+ {
+  "name": "Toolbar features in the extension side panel",
+  "prs": [
+   121468,
+   121476,
+   121480
+  ],
+  "outcome": "Heatmap, action editing, flag overrides, events and vitals now work in the browser extension side panel.",
+  "reach": 3,
+  "significance": 3,
+  "difficulty": 2
+ },
+ {
+  "name": "Simple sidebar and products navigation overhaul",
+  "prs": [
+   106342,
+   107266,
+   108057,
+   117250,
+   117252,
+   92965,
+   90608,
+   90610,
+   95410
+  ],
+  "outcome": "The simple sidebar is the only navigation, products are starred directly, and empty states and homepage suggestions are consistent.",
+  "reach": 4,
+  "significance": 3,
+  "difficulty": 2
+ },
+ {
+  "name": "Email-first auth and agent-aware onboarding",
+  "prs": [
+   122817,
+   122862,
+   125933,
+   118246,
+   115756,
+   118853,
+   132946,
+   142527,
+   101343
+  ],
+  "outcome": "Login and signup start with email on one AuthScene, and onboarding and Wizard let agents get from signup to events.",
+  "reach": 4,
+  "significance": 3,
+  "difficulty": 2
+ }
+]

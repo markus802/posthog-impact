@@ -1,54 +1,60 @@
-# Who drove impact at PostHog? (last 90 days)
+# Who creates sustained value at PostHog? (last 90 days)
 
 **Dashboard:** https://markus802.github.io/posthog-impact/
 
-A one-page dashboard for a busy engineering leader: the top 5 most impactful engineers in `PostHog/posthog`, **why** they rank there, and the evidence (every PR links to GitHub and has the LLM's one-line reason).
+A one-page dashboard for a busy engineering leader: the top 5 engineers by sustained value in `PostHog/posthog`, answers to five questions about *how* they create it, and the evidence behind every number (initiatives expand to their PRs; every PR links to GitHub with the judge's reason).
 
-## What "impact" means here
+## The question
 
-Impact = **shipping work that matters** + **making teammates' important work better** + **owning more than one corner of the product**.
+**Which engineers show the strongest evidence of creating sustained value for PostHog, through their own technical work *and* by making others more effective?**
 
-Counts (lines, commits, PRs) are deliberately not the score. In this window one engineer merged 3,377 PRs, mostly templated data-warehouse connectors. A count-based metric would just measure throughput.
+PostHog's codebase is heavily AI-assisted: 96% of PR descriptions are templated, an AI agent authors 2,702 PRs, and one engineer merged 3,377 PRs in 90 days. Output volume is cheap, so **nothing counts lines, commits or PRs directly**. Five questions map onto four scored lenses and one callout:
 
-| Pillar | Weight | How it's computed |
+| Question | Lens (weight) | How it's measured |
 |---|---|---|
-| **Shipped** | 60% | Each PR gets a 1–5 tier from an LLM judge against a fixed [rubric](pipeline/rubric.md) (title, description, area, paths; *not* size). Tier points are superlinear (0.25 / 1 / 3 / 8 / 15). `major + 5·log₂(1 + small)`: tier 3+ work counts fully, tier 1–2 work has diminishing returns. |
-| **Enablement** | 25% | Reviews on *other people's* merged PRs, weighted by that PR's tier, ×1.5 when substantive (changes requested or a ≥150-char review). Square root so one very prolific reviewer doesn't flatten everyone else. AI review bots are excluded. |
-| **Breadth** | 15% | Number of product areas (dominant product directory, e.g. `products/surveys`, `rust/feature-flags`) where they shipped at least one tier 3+ PR. |
+| Who delivers meaningful business and product outcomes? | **Outcomes** (30%) | An LLM groups each engineer's judged PRs into 3–6 **initiatives** and rates reach × significance (1–5 each). Volume inside an initiative adds nothing. |
+| Who solves difficult or strategic problems? | **Hard problems** (20%) | The same pass rates difficulty 1–5 (templated work ≤2). Σ difficulty over initiatives rated ≥3. |
+| Who makes other engineers more effective? | **Multiplier** (25%) | Review value (reviewed PR's tier × inline-comment depth, **√ per author** so approving one person's 1,000-PR stream ≠ helping 70 people, comment-free AI-agent approvals at 0.5×), distinct teammates helped, own enablement PRs (tooling, CI, shared abstractions), unblocking speed. |
+| Who improves long-term health and reliability? | **Health** (25%) | PRs tagged `health` (tests, flaky fixes, perf, incident/data fixes, cleanup, legacy migrations) + sustained activity (weeks of 13 with meaningful work) − reverts. |
+| Who contributes in ways conventional metrics overlook? | **★ callout** (not scored) | PR-count rank vs value rank; flags people ≥8 places higher on value, or strong Multiplier/Health on below-median volume. |
 
-Each pillar is scaled 0–100 against the best candidate. The weight sliders on the page let you check how robust the ranking is.
+Each lens is scaled 0–100 against the best of 30 shortlisted engineers. The sliders re-weight live.
 
 ## Pipeline (TypeScript)
 
 ```
-GitHub GraphQL ──► fetch.ts ──► raw_prs.json (21,940 merged PRs, 92 days)
+GitHub GraphQL ──► fetch.ts ─────────► raw_prs.json (21,940 merged PRs, 92 days)
+               └─► fetch-reviews.ts ─► reviews_extra.json (review timestamps + inline comment counts)
                                     │
-                     analyze.ts shortlist   cheap heuristic tier on ALL PRs → top 15 candidates
-                                    │       → each candidate's 80 most substantial PRs → batches
+     analyze.ts shortlist      3 pools (shipped / reviews / reliability paths) → 30 candidates
+                                    │   → each candidate's 80 most substantial PRs → batches
+     LLM judge (rubric.md)     2,185 PRs → tier + kind + reason        → data/ratings/
+     analyze.ts initiatives-input → LLM (initiatives.md) → 168 initiatives → data/initiatives/
+                                    │   (PR numbers validated against authorship)
+     analyze.ts build          4 lenses + overlooked callout → site/data.json
                                     ▼
-                     LLM judge (rubric.md)  1,131 PRs → tier + reason → data/ratings/*.json
-                                    │
-                     analyze.ts build       tiers + reviews + areas → site/data.json
-                                    ▼
-                     site/ (static HTML + app.ts bundled by esbuild); no API calls at view time
+     site/ (static HTML + app.ts bundled by esbuild); no API calls at view time
 ```
 
-This is a **funnel**: an LLM judge on all ~20k PRs doesn't fit the time box, so a cheap heuristic picks the shortlist and the expensive judge runs only where it changes the answer.
+Two funnels keep the LLM where it changes the answer: a cheap heuristic picks the shortlist, the PR judge tags each PR, and an initiative judge turns PRs into the projects a leader would actually describe.
 
 ```bash
 npm install
 npm run fetch        # needs `gh auth login`
+npm run fetch:reviews
 npm run shortlist
 npm run score        # needs ANTHROPIC_API_KEY (env or .env)
+npm run initiatives && npm run score:initiatives
 npm run build        # data + site
 npm run serve
 ```
 
-In the original run the ratings were produced by Claude Code subagents using the same rubric and output format. `score.ts` reproduces that step with the Anthropic API.
+In the original run, ratings and initiatives were produced by Claude Code subagents using the same rubrics and output formats. `score.ts` reproduces both steps with the Anthropic API.
 
 ## Known limits
 
-- GitHub only: incidents, design, mentoring and customer work are invisible.
-- The judge sees PR text, not diffs. Well-described PRs can be rated higher than terse ones. Spot-check the reasons.
-- PRs beyond each candidate's 80 LLM-rated ones are capped at tier 2 (conservative). Engineers outside the heuristic top 15 aren't scored.
-- PostHog's AI-agent account (`posthog`) is excluded as an author. Humans who review its PRs get enablement credit (shown separately).
+- GitHub only: incidents, design, mentoring, hiring and customer work are invisible.
+- The judges read PR text, not diffs. Every initiative expands to its PRs and every PR has the judge's reason. Spot-check them.
+- LLM ratings are noisy relative judgments: treat scores within about 3 points as ties, and use the sliders to test whether a conclusion depends on the weights.
+- Only the 30 shortlisted engineers are scored. PRs beyond each one's 80 judged PRs count only toward Health and Sustained, via their heuristic tier.
+- `self-driving` (agent-generated) PRs credited to humans count at 0.5×.

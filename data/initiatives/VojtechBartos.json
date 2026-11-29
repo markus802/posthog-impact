@@ -1,0 +1,8 @@
+[
+{"name":"Slack app onboarding and settings","prs":[124196,128128,129885,129935,129944,129948,130916,138099,103003,140283,140307,140324,142163,142156,142152],"outcome":"People get a unified Slack onboarding flow and web settings to control personal and channel behavior of the Slack agent.","reach":3,"significance":3,"difficulty":2},
+{"name":"Conversational Slack agent experience","prs":[108250,114598,121142,116807,118344,108369,102781,108468,133530,141348,122519,138646,140309,122538,113359,118353,116994,116815,118349,104264,106485],"outcome":"Slack users get streamed progress, suggested replies, project detection, unfurled charts and thread forking when working with the agent.","reach":3,"significance":3,"difficulty":2},
+{"name":"Central model config for tasks and Slack","prs":[70683,84110,96731,93153,97222,102320,98354,98291,98293,140260],"outcome":"Task and Slack runs share one model catalog and team/user defaults, with cost shown in pickers.","reach":3,"significance":3,"difficulty":3},
+{"name":"Launched Today morning briefing and report triage","prs":[109155,110221,110214,110657,110655,110661,110650,113287,135324,142120],"outcome":"Users get an LLM-written personal briefing over ranked reports and can resolve or dismiss them in place.","reach":3,"significance":4,"difficulty":3},
+{"name":"Daily Slack work focus digest","prs":[132012,138653,140277,142686],"outcome":"People receive a daily agent-written work focus in Slack summarizing what moved in shared channels.","reach":3,"significance":3,"difficulty":3},
+{"name":"PostHog AI composer commands and attachments","prs":[105792,106227,107452],"outcome":"PostHog AI chat supports slash commands, file attachments and message actions.","reach":3,"significance":2,"difficulty":2}
+]

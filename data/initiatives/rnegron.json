@@ -1,0 +1,111 @@
+[
+ {
+  "name": "Engineering analytics CI explorer and Depot data",
+  "prs": [
+   106074,
+   106114,
+   106073,
+   106828,
+   109297,
+   111949,
+   111946,
+   111948,
+   117901,
+   111976,
+   111995,
+   111982,
+   109280
+  ],
+  "outcome": "Engineers can explore CI runs, jobs, timelines and cache outcomes sourced from Depot CI.",
+  "reach": 2,
+  "significance": 3,
+  "difficulty": 3
+ },
+ {
+  "name": "Engineering analytics performance and correctness",
+  "prs": [
+   109164,
+   109165,
+   109251,
+   109348,
+   110283,
+   110365,
+   109310,
+   102949,
+   103883,
+   89197,
+   129745,
+   132243,
+   129263
+  ],
+  "outcome": "Engineering analytics pages load faster and report accurate pass rates and red time.",
+  "reach": 2,
+  "significance": 2,
+  "difficulty": 3
+ },
+ {
+  "name": "Test ownership and flaky test reporting",
+  "prs": [
+   92559,
+   92561,
+   92562,
+   91758,
+   104801,
+   131908,
+   111972,
+   113971,
+   127463
+  ],
+  "outcome": "Teams see test ownership, quarantine debt and weekly flaky reports; CI fails on unowned tests.",
+  "reach": 2,
+  "significance": 3,
+  "difficulty": 3
+ },
+ {
+  "name": "Managed incremental views for CI data",
+  "prs": [
+   118655,
+   118656,
+   127415,
+   118657,
+   121466
+  ],
+  "outcome": "CI runs and jobs are stored as incremental managed views, with memory-bounded key checks.",
+  "reach": 2,
+  "significance": 3,
+  "difficulty": 4
+ },
+ {
+  "name": "Faster CI and publishing frontend assets before deploy",
+  "prs": [
+   94192,
+   94686,
+   123447,
+   105886,
+   107914,
+   124169,
+   122755
+  ],
+  "outcome": "CI runs faster and frontend assets publish before deploy dispatch, shortening delivery.",
+  "reach": 4,
+  "significance": 3,
+  "difficulty": 3
+ },
+ {
+  "name": "Devbox and stamphog developer tooling",
+  "prs": [
+   117735,
+   117737,
+   124829,
+   129556,
+   132067,
+   132068,
+   132069,
+   132203
+  ],
+  "outcome": "Devboxes start and scale more smoothly and stamphog reviews handle policy-named bots.",
+  "reach": 2,
+  "significance": 2,
+  "difficulty": 3
+ }
+]

@@ -1,0 +1,46 @@
+[
+ {
+  "name": "Hogtower managed-warehouse adapter",
+  "prs": [
+   112911,
+   113811
+  ],
+  "outcome": "Django can manage warehouses through Hogtower instead of duckgres, with clean errors for unsupported routes.",
+  "reach": 2,
+  "significance": 3,
+  "difficulty": 3
+ },
+ {
+  "name": "Direct Trino queries through managed warehouses",
+  "prs": [
+   92265,
+   118461,
+   119573
+  ],
+  "outcome": "Managed and EU-hosted Trino endpoints work as direct sources via tenant hostnames, past the proxy.",
+  "reach": 2,
+  "significance": 3,
+  "difficulty": 3
+ },
+ {
+  "name": "Tighten SSRF guard for warehouse hosts",
+  "prs": [
+   122358
+  ],
+  "outcome": "Narrowed the managed-warehouse host exemption so arbitrary .postwh.com hosts can no longer bypass SSRF protection.",
+  "reach": 3,
+  "significance": 3,
+  "difficulty": 3
+ },
+ {
+  "name": "Opt-in direct gigahog API and OAuth",
+  "prs": [
+   139649,
+   140329
+  ],
+  "outcome": "Warehouse imports can opt into direct HTTPS and OAuth requests to the gigahog catalog.",
+  "reach": 1,
+  "significance": 1,
+  "difficulty": 1
+ }
+]

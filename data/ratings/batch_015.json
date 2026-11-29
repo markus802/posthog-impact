@@ -1,0 +1,722 @@
+[
+{
+"number": 132012,
+"tier": 3,
+"kind": "feature",
+"reason": "Slack app sends a daily work focus DM at 9:00 local behind a flag"
+},
+{
+"number": 142686,
+"tier": 3,
+"kind": "feature",
+"reason": "Runs daily Slack work focus as an agent with Slack MCP behind a flag"
+},
+{
+"number": 140324,
+"tier": 3,
+"kind": "feature",
+"reason": "Adds per-channel Slack settings that override personal project, repo and mode choices"
+},
+{
+"number": 140309,
+"tier": 2,
+"kind": "feature",
+"reason": "Slack app reacts to unhappy answers with sentiment classification, optional private GIF"
+},
+{
+"number": 98293,
+"tier": 2,
+"kind": "health",
+"reason": "Retires Slack-local model pin store; run preferences resolve from central config"
+},
+{
+"number": 142120,
+"tier": 3,
+"kind": "feature",
+"reason": "New Business metrics scout explains revenue or order drops by segment in Inbox reports"
+},
+{
+"number": 116807,
+"tier": 2,
+"kind": "feature",
+"reason": "Slack agent answers get up to three one-click reply buttons"
+},
+{
+"number": 105792,
+"tier": 3,
+"kind": "feature",
+"reason": "Adds slash command menu to PostHog AI runner composer, surfacing agent skills and /compact"
+},
+{
+"number": 129944,
+"tier": 2,
+"kind": "feature",
+"reason": "Slack app DMs up to three suggested first tasks drawn from recent messages"
+},
+{
+"number": 101454,
+"tier": 3,
+"kind": "enablement",
+"reason": "Generates object-tag kind registry from one Python source, fixing drift across five copies"
+},
+{
+"number": 102781,
+"tier": 3,
+"kind": "feature",
+"reason": "Slack mention first message can name its project, fixing wrong-project answers in multi-project workspaces"
+},
+{
+"number": 140307,
+"tier": 3,
+"kind": "feature",
+"reason": "Adds personal Slack settings page to web project settings behind a flag"
+},
+{
+"number": 102320,
+"tier": 2,
+"kind": "feature",
+"reason": "Shows model cost multipliers in run pickers from single shared source"
+},
+{
+"number": 110221,
+"tier": 3,
+"kind": "feature",
+"reason": "Today briefing written in one LLM call over top reports, replacing slow sandbox agent"
+},
+{
+"number": 113359,
+"tier": 2,
+"kind": "feature",
+"reason": "Adds Jev model router that auto-picks model for new Slack tasks behind flag"
+},
+{
+"number": 116815,
+"tier": 2,
+"kind": "feature",
+"reason": "Insight link unfurls in Slack show chart image via Temporal workflow after ack"
+},
+{
+"number": 140260,
+"tier": 2,
+"kind": "feature",
+"reason": "PostHog AI switches run model when prompt names one, matching Slack behavior"
+},
+{
+"number": 142152,
+"tier": 3,
+"kind": "feature",
+"reason": "Admin switch keeps PostHog out of Slack Connect channels; settings become tabbed page"
+},
+{
+"number": 121142,
+"tier": 3,
+"kind": "feature",
+"reason": "Thread creators choose who may join their Slack threads and steer tasks"
+},
+{
+"number": 130916,
+"tier": 2,
+"kind": "feature",
+"reason": "Linking Slack also connects Slack MCP, avoiding a second consent screen"
+},
+{
+"number": 118349,
+"tier": 2,
+"kind": "feature",
+"reason": "Task artifact links unfurl in Slack as file cards"
+},
+{
+"number": 123274,
+"tier": 2,
+"kind": "feature",
+"reason": "Invites frustrated Slack users to a 30-minute interview after thumbs-down"
+},
+{
+"number": 103638,
+"tier": 1,
+"kind": "chore",
+"reason": "Mention-form commands reply with /posthog spelling instead of running"
+},
+{
+"number": 135324,
+"tier": 2,
+"kind": "feature",
+"reason": "Inbox Slack reports get Mark resolved, Dismiss and Remove me buttons"
+},
+{
+"number": 113287,
+"tier": 2,
+"kind": "feature",
+"reason": "Today hover card lets a person step off a report's reviewers"
+},
+{
+"number": 129948,
+"tier": 2,
+"kind": "feature",
+"reason": "Offers to connect a named tool before a Slack task runs"
+},
+{
+"number": 97232,
+"tier": 2,
+"kind": "feature",
+"reason": "Renders agent answers as Markdown in Slack behind flag, preserving headings and tables"
+},
+{
+"number": 94169,
+"tier": 3,
+"kind": "fix",
+"reason": "Repo selection agent now reads team routing rules that previously had no effect"
+},
+{
+"number": 129981,
+"tier": 2,
+"kind": "health",
+"reason": "Records last client of latest person turn on tasks for future notifications"
+},
+{
+"number": 93147,
+"tier": 2,
+"kind": "feature",
+"reason": "Thumbs reactions on Slack agent replies record turn feedback like buttons"
+},
+{
+"number": 133530,
+"tier": 2,
+"kind": "feature",
+"reason": "Jev decides whether a mention needs code before cloning a repo, speeding first reply"
+},
+{
+"number": 113409,
+"tier": 2,
+"kind": "health",
+"reason": "Instruments Slack app installs, replies, identity and onboarding events for activation analytics"
+},
+{
+"number": 110650,
+"tier": 2,
+"kind": "feature",
+"reason": "Today sidebar can load more reports in place"
+},
+{
+"number": 110655,
+"tier": 2,
+"kind": "feature",
+"reason": "Resolve and dismiss reports from Today hover card and report page"
+},
+{
+"number": 96731,
+"tier": 3,
+"kind": "fix",
+"reason": "Moves model feature gating into catalog so web composer stops offering flagged models users cannot run"
+},
+{
+"number": 98127,
+"tier": 2,
+"kind": "health",
+"reason": "Captures usage events across Slack bot surfaces for feature-usage analytics"
+},
+{
+"number": 104264,
+"tier": 2,
+"kind": "feature",
+"reason": "Slack follow-up invites appear on report surfaces only where bot can answer"
+},
+{
+"number": 107452,
+"tier": 2,
+"kind": "feature",
+"reason": "PostHog AI chat shows message time and copy action under messages"
+},
+{
+"number": 93153,
+"tier": 3,
+"kind": "enablement",
+"reason": "Single-sources task model catalog, removing three drifting tables across server and desktop"
+},
+{
+"number": 108369,
+"tier": 2,
+"kind": "feature",
+"reason": "Slack project picker buttons let a mention run against chosen project without retyping"
+},
+{
+"number": 92540,
+"tier": 2,
+"kind": "feature",
+"reason": "Thumbs up/down feedback buttons under Slack agent answers, with reason modal"
+},
+{
+"number": 97222,
+"tier": 2,
+"kind": "feature",
+"reason": "MCP exposes task run default preferences and available models"
+},
+{
+"number": 138646,
+"tier": 2,
+"kind": "feature",
+"reason": "Warns Slack user when personal GitHub connection cannot open the repository"
+},
+{
+"number": 118353,
+"tier": 2,
+"kind": "health",
+"reason": "Runs independent pre-task Slack mention steps in parallel, cutting about 2s startup"
+},
+{
+"number": 110657,
+"tier": 3,
+"kind": "fix",
+"reason": "Today briefing ranks all of a person's reports instead of only newest five per relation"
+},
+{
+"number": 122230,
+"tier": 2,
+"kind": "feature",
+"reason": "Adds skill letting Slack agent transcribe audio attachments locally"
+},
+{
+"number": 142690,
+"tier": 2,
+"kind": "feature",
+"reason": "Slack bot reads channel topic, purpose and owner groups behind flag"
+},
+{
+"number": 116994,
+"tier": 2,
+"kind": "feature",
+"reason": "Unsaved ad hoc insight links unfurl in Slack with chart behind flag"
+},
+{
+"number": 118344,
+"tier": 2,
+"kind": "feature",
+"reason": "Slack reply suggestion labels use question context, avoiding number-only buttons"
+},
+{
+"number": 140277,
+"tier": 2,
+"kind": "feature",
+"reason": "Work focus skips offers from messages already handed to other agents"
+},
+{
+"number": 142156,
+"tier": 2,
+"kind": "feature",
+"reason": "ChatGPT apps switch for Slack tasks, off by default, protecting plan owners"
+},
+{
+"number": 98291,
+"tier": 2,
+"kind": "health",
+"reason": "Data migration moves Slack model pins into central tasks config"
+},
+{
+"number": 142163,
+"tier": 2,
+"kind": "feature",
+"reason": "Slack settings page gets App Home link, reconnect banner, and channel limit"
+},
+{
+"number": 108468,
+"tier": 2,
+"kind": "feature",
+"reason": "Bare @PostHog mention gets immediate example reply without starting a sandbox run"
+},
+{
+"number": 122519,
+"tier": 2,
+"kind": "feature",
+"reason": "Slack accepts all attachment file types, fixing failures that worked in Desktop"
+},
+{
+"number": 98354,
+"tier": 2,
+"kind": "health",
+"reason": "App Home model picker writes central tasks config instead of overriding Slack-local pin"
+},
+{
+"number": 96353,
+"tier": 2,
+"kind": "feature",
+"reason": "Slack feedback carries rated turn's trace id so ratings link to traces"
+},
+{
+"number": 106485,
+"tier": 1,
+"kind": "chore",
+"reason": "Link unfurls end with line inviting an @PostHog follow-up"
+},
+{
+"number": 110661,
+"tier": 2,
+"kind": "feature",
+"reason": "Report page ask composer opens PostHog AI with report context"
+},
+{
+"number": 120341,
+"tier": 2,
+"kind": "feature",
+"reason": "Desktop share link bridge page adds Open in browser button"
+},
+{
+"number": 86457,
+"tier": 2,
+"kind": "feature",
+"reason": "Slack commands reply privately; help moves to /posthog"
+},
+{
+"number": 129935,
+"tier": 2,
+"kind": "feature",
+"reason": "Slack link asks for search scopes enabling work focus, behind flag"
+},
+{
+"number": 129885,
+"tier": 2,
+"kind": "feature",
+"reason": "Adds channel welcome step to Slack onboarding for admins"
+},
+{
+"number": 92204,
+"tier": 2,
+"kind": "enablement",
+"reason": "Slack thread debug page links queue workflow and admin pages for stuck mentions"
+},
+{
+"number": 138099,
+"tier": 2,
+"kind": "feature",
+"reason": "Shows Link again prompt when Slack link lacks message search scope"
+},
+{
+"number": 136633,
+"tier": 3,
+"kind": "feature",
+"reason": "Trends series can be assigned to shared left and right Y axes"
+},
+{
+"number": 139615,
+"tier": 3,
+"kind": "feature",
+"reason": "SQL editor results can be saved as static cohort, from community contribution"
+},
+{
+"number": 94104,
+"tier": 3,
+"kind": "feature",
+"reason": "Notebook widget catalog: publish generated widgets as reusable shared versions with demo data"
+},
+{
+"number": 137289,
+"tier": 3,
+"kind": "feature",
+"reason": "Adds notebook app builder for interactive apps from results and inputs behind flag"
+},
+{
+"number": 102878,
+"tier": 3,
+"kind": "feature",
+"reason": "Adds persistent in-page Linux terminal for exploring project objects, behind flag"
+},
+{
+"number": 91533,
+"tier": 2,
+"kind": "feature",
+"reason": "Backend for notebook generated widgets: jobs, immutable versions, bounded execution"
+},
+{
+"number": 108813,
+"tier": 2,
+"kind": "feature",
+"reason": "Jupyter-style notebook mode with In[n] prompts and keyboard shortcuts behind flag"
+},
+{
+"number": 91535,
+"tier": 2,
+"kind": "feature",
+"reason": "Exposes generated widgets in notebook markdown, final layer of widget stack"
+},
+{
+"number": 104852,
+"tier": 3,
+"kind": "feature",
+"reason": "Notebook widgets can be added to dashboards with results surviving kernel shutdown"
+},
+{
+"number": 108850,
+"tier": 3,
+"kind": "feature",
+"reason": "BI mode in SQL editor gets desktop-BI worksheet layout"
+},
+{
+"number": 138801,
+"tier": 2,
+"kind": "feature",
+"reason": "Notebook app widgets refresh on source runs and reflect AI edits"
+},
+{
+"number": 113191,
+"tier": 3,
+"kind": "feature",
+"reason": "BI worksheet library, edit history, and result filters"
+},
+{
+"number": 123411,
+"tier": 3,
+"kind": "feature",
+"reason": "Universal context menu for exploring clicked dashboard results"
+},
+{
+"number": 124918,
+"tier": 3,
+"kind": "feature",
+"reason": "Dashboard regular insights can be filtered by selected chart results"
+},
+{
+"number": 108065,
+"tier": 2,
+"kind": "feature",
+"reason": "Experiments with Jev chart autodetection for SQL Auto mode"
+},
+{
+"number": 112172,
+"tier": 3,
+"kind": "feature",
+"reason": "BI worksheets gain table calculations: running totals, percentages, moving averages, ranks, top-N"
+},
+{
+"number": 106730,
+"tier": 2,
+"kind": "feature",
+"reason": "Jev suggests starred apps; saving no longer blocks on each toggle"
+},
+{
+"number": 123561,
+"tier": 2,
+"kind": "feature",
+"reason": "Selected dashboard results filter related BI worksheets"
+},
+{
+"number": 113377,
+"tier": 3,
+"kind": "feature",
+"reason": "BI worksheets gain hierarchical pivots and time-series comparisons"
+},
+{
+"number": 113476,
+"tier": 1,
+"kind": "chore",
+"reason": "Adds multiplayer Doom deathmatch over WebRTC to browser terminal"
+},
+{
+"number": 118626,
+"tier": 2,
+"kind": "feature",
+"reason": "BI worksheet editing and chart customization improvements, fewer repeated delays"
+},
+{
+"number": 104714,
+"tier": 2,
+"kind": "feature",
+"reason": "Gates separate Apps and Files navigation behind simple-sidepanel flag"
+},
+{
+"number": 111994,
+"tier": 3,
+"kind": "feature",
+"reason": "Splits Business Intelligence into its own product and scene from SQL editor"
+},
+{
+"number": 91534,
+"tier": 2,
+"kind": "feature",
+"reason": "Browser runtime with trust gate and data bridge for generated notebook widgets"
+},
+{
+"number": 113455,
+"tier": 2,
+"kind": "feature",
+"reason": "BI comparisons across more breakdowns, worksheet-local groups and bins"
+},
+{
+"number": 117112,
+"tier": 2,
+"kind": "feature",
+"reason": "Persists BI exploration definitions preserving raw member identities"
+},
+{
+"number": 112174,
+"tier": 2,
+"kind": "feature",
+"reason": "BI result drill-down and one-switch previous-period comparison"
+},
+{
+"number": 115588,
+"tier": 2,
+"kind": "feature",
+"reason": "BI reusable hierarchies and next-level drill-down"
+},
+{
+"number": 105315,
+"tier": 2,
+"kind": "feature",
+"reason": "Connects browser terminal's pi harness to PostHog AI via session"
+},
+{
+"number": 132806,
+"tier": 2,
+"kind": "feature",
+"reason": "Prototype 2-4 column text and chart layouts in notebooks"
+},
+{
+"number": 141081,
+"tier": 3,
+"kind": "fix",
+"reason": "Published notebook apps version sources and defaults so edits don't change what readers see"
+},
+{
+"number": 140517,
+"tier": 3,
+"kind": "feature",
+"reason": "Notebook SQL results can be saved as warehouse tables and cohorts"
+},
+{
+"number": 111178,
+"tier": 2,
+"kind": "feature",
+"reason": "BI source picker browses nested connected fields"
+},
+{
+"number": 117501,
+"tier": 2,
+"kind": "feature",
+"reason": "BI worksheet source inspection, named filters, hierarchy navigation, scatter selection"
+},
+{
+"number": 111027,
+"tier": 2,
+"kind": "feature",
+"reason": "Compact worksheet filters and ranges for BI"
+},
+{
+"number": 105435,
+"tier": 1,
+"kind": "chore",
+"reason": "Terminal runs SQL files and follows project folders"
+},
+{
+"number": 118000,
+"tier": 2,
+"kind": "feature",
+"reason": "Explore catalog metric snapshots in BI and propose worksheet metrics for review"
+},
+{
+"number": 137158,
+"tier": 2,
+"kind": "feature",
+"reason": "Configurable width and height for PNG exports, embeds, subscription images"
+},
+{
+"number": 117793,
+"tier": 2,
+"kind": "feature",
+"reason": "BI charts split into nested dimension panes"
+},
+{
+"number": 91532,
+"tier": 2,
+"kind": "health",
+"reason": "Adds notebook artifact boundary isolating generated widget source from Canvas API"
+},
+{
+"number": 119648,
+"tier": 1,
+"kind": "chore",
+"reason": "Retires completed Data Tools rollout flags, enabling behavior by default"
+},
+{
+"number": 117498,
+"tier": 2,
+"kind": "feature",
+"reason": "BI preserves member identity when showing aliases"
+},
+{
+"number": 105333,
+"tier": 1,
+"kind": "chore",
+"reason": "Doom runs in floating framebuffer window in terminal"
+},
+{
+"number": 117500,
+"tier": 2,
+"kind": "feature",
+"reason": "Interactive BI scatter selection and zoom controls"
+},
+{
+"number": 103718,
+"tier": 2,
+"kind": "feature",
+"reason": "Adds BTW side conversations to notebooks without inserting into document"
+},
+{
+"number": 106313,
+"tier": 2,
+"kind": "feature",
+"reason": "Terminal hogql query command and interactive prompt"
+},
+{
+"number": 113627,
+"tier": 2,
+"kind": "feature",
+"reason": "BI shows catalog starters and source context in worksheet library"
+},
+{
+"number": 112131,
+"tier": 2,
+"kind": "feature",
+"reason": "BI browses property keys on related tables"
+},
+{
+"number": 104863,
+"tier": 2,
+"kind": "feature",
+"reason": "Gives each user public project home folder in navigation"
+},
+{
+"number": 112173,
+"tier": 2,
+"kind": "feature",
+"reason": "BI measure formatting and mixed line-bar charts"
+},
+{
+"number": 104323,
+"tier": 2,
+"kind": "feature",
+"reason": "Shows widget beta labeling, pricing and generation costs in notebooks"
+},
+{
+"number": 118338,
+"tier": 3,
+"kind": "fix",
+"reason": "BI keeps local worksheet drafts during assistant updates, preventing lost edits"
+},
+{
+"number": 142894,
+"tier": 1,
+"kind": "feature",
+"reason": "Notebook app cards resizable by dragging bottom edge"
+},
+{
+"number": 111172,
+"tier": 2,
+"kind": "feature",
+"reason": "Grouped BI source picker separate from SQL sidebar"
+},
+{
+"number": 115546,
+"tier": 2,
+"kind": "feature",
+"reason": "BI reference lines computed per chart group"
+}
+]

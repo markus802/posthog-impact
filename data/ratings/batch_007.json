@@ -1,602 +1,122 @@
 [
-{
-"number": 112103,
-"tier": 3,
-"reason": "Canvas apps render as dashboard tiles with per-viewer permissions"
-},
-{
-"number": 137786,
-"tier": 3,
-"reason": "APM Deployments tab compares service.version error and latency effects"
-},
-{
-"number": 139283,
-"tier": 3,
-"reason": "Dashboard v2 query batch runs PromQL and LogQL panels beside insights"
-},
-{
-"number": 99312,
-"tier": 3,
-"reason": "Adds stat, gauge, bar gauge and table panels to metrics dashboards"
-},
-{
-"number": 133929,
-"tier": 3,
-"reason": "Instant and summary PromQL responses shrink agent payloads from 62KB to 1KB"
-},
-{
-"number": 95309,
-"tier": 3,
-"reason": "MCP registry discovery tool and UI make the index reachable to agents"
-},
-{
-"number": 123559,
-"tier": 3,
-"reason": "New Service Map tab shows caller/callee relationships in application observability"
-},
-{
-"number": 137800,
-"tier": 3,
-"reason": "Service page with health summary consolidates triage into one view"
-},
-{
-"number": 99302,
-"tier": 3,
-"reason": "Shared schema, reduce, units and thresholds foundation for metrics panels"
-},
-{
-"number": 122465,
-"tier": 3,
-"reason": "More accurate histogram percentiles across differing bucket layouts"
-},
-{
-"number": 138426,
-"tier": 3,
-"reason": "Dashboard v2 serves cached tiles as compact chart-ready frames"
-},
-{
-"number": 94626,
-"tier": 3,
-"reason": "Explore catalog makes collected metrics browsable instead of a flat dropdown"
-},
-{
-"number": 137779,
-"tier": 3,
-"reason": "APM dependencies endpoint infers databases, queues and third-party callees"
-},
-{
-"number": 114233,
-"tier": 2,
-"reason": "Canvas picker and settings modal for canvas app tiles"
-},
-{
-"number": 138431,
-"tier": 2,
-"reason": "Adds chart legends, groups unlabelled errors, adds service page sections"
-},
-{
-"number": 115689,
-"tier": 3,
-"reason": "Change feed answers what changed before an incident in one call"
-},
-{
-"number": 97528,
-"tier": 3,
-"reason": "Metrics agent pulls Google Cloud Monitoring metrics via container or Helm"
-},
-{
-"number": 94331,
-"tier": 3,
-"reason": "Span-based metrics reuse the log metric-rules pipeline"
-},
-{
-"number": 137785,
-"tier": 3,
-"reason": "Dependencies tab draws node-link diagram of service callers and callees"
-},
-{
-"number": 133249,
-"tier": 3,
-"reason": "Splits Rust tracing JSON logs into meaningful patterns by message field"
-},
-{
-"number": 142434,
-"tier": 3,
-"reason": "Fixes trace tiles failing for tracing viewers in dashboards v2"
-},
-{
-"number": 134112,
-"tier": 3,
-"reason": "Sums metric-rule points per window so busy rules stop silently dropping points"
-},
-{
-"number": 138433,
-"tier": 3,
-"reason": "Service latency chart uses real percentiles, matching the summary"
-},
-{
-"number": 142090,
-"tier": 3,
-"reason": "V2 charts can plot several targets on one chart with legend"
-},
-{
-"number": 135724,
-"tier": 2,
-"reason": "Moves recurring automated intents out of MCP analytics clusters"
-},
-{
-"number": 133237,
-"tier": 2,
-"reason": "Adds prefix/regex search and histogram folding to metric-names-list for agents"
-},
-{
-"number": 124936,
-"tier": 3,
-"reason": "Connect Grafana modal with scoped key and usage tracking for Prometheus API"
-},
-{
-"number": 142505,
-"tier": 3,
-"reason": "Dashboard v2 boards keep numbered version history with restore"
-},
-{
-"number": 137767,
-"tier": 3,
-"reason": "Metrics table shows unit, tags and series count per metric"
-},
-{
-"number": 100280,
-"tier": 3,
-"reason": "Cuts per-record logs transformation latency, benchmarked on ingestion path"
-},
-{
-"number": 126558,
-"tier": 3,
-"reason": "Built-in default span and log metrics for allowlisted teams"
-},
-{
-"number": 136677,
-"tier": 3,
-"reason": "Mobile logs exploration with compact cards behind a flag"
-},
-{
-"number": 125021,
-"tier": 3,
-"reason": "query-metrics accepts raw PromQL so alert-triage agents can use it"
-},
-{
-"number": 137778,
-"tier": 3,
-"reason": "count_rate and count_increase enable request and error rate from histograms"
-},
-{
-"number": 129619,
-"tier": 2,
-"reason": "Counts queries per metric to find unused metrics"
-},
-{
-"number": 137804,
-"tier": 2,
-"reason": "Alert on this row menu for APM services and endpoints"
-},
-{
-"number": 132899,
-"tier": 2,
-"reason": "Metrics table widget groups by up to three labels with units"
-},
-{
-"number": 135741,
-"tier": 2,
-"reason": "UI ranks MCP intent clusters and shows recurring automations"
-},
-{
-"number": 137781,
-"tier": 3,
-"reason": "Create tracing alerts from operation rows with prefilled presets"
-},
-{
-"number": 114207,
-"tier": 2,
-"reason": "Scalar metric panels can show average or other summaries"
-},
-{
-"number": 138429,
-"tier": 3,
-"reason": "Refreshes only newest slice of metrics tiles, cutting recompute"
-},
-{
-"number": 138219,
-"tier": 3,
-"reason": "Reads a dashboard's cached tiles in one request to speed painting"
-},
-{
-"number": 137783,
-"tier": 3,
-"reason": "Save a derived span query as a lasting metric"
-},
-{
-"number": 142437,
-"tier": 2,
-"reason": "Frames more trends and funnel insight kinds in v2 batches"
-},
-{
-"number": 135084,
-"tier": 2,
-"reason": "Shadow mode for unknown tokens in capture-logs ahead of 401s"
-},
-{
-"number": 126595,
-"tier": 3,
-"reason": "Span drop rules added to sampling API behind flag"
-},
-{
-"number": 138169,
-"tier": 3,
-"reason": "Dashboards load and refresh only on-screen tiles, saving queries"
-},
-{
-"number": 138495,
-"tier": 2,
-"reason": "Storage and definitions for precomputed metric aggregates, layer one"
-},
-{
-"number": 142439,
-"tier": 2,
-"reason": "Adds tracing and metering spans per dashboard v2 batch target"
-},
-{
-"number": 102390,
-"tier": 3,
-"reason": "Exposes metric series labels to HogQL via lazy join"
-},
-{
-"number": 136762,
-"tier": 2,
-"reason": "Slack metric alerts lead with value and trend chart"
-},
-{
-"number": 94510,
-"tier": 2,
-"reason": "Metronome usage syncs per day and hour"
-},
-{
-"number": 105912,
-"tier": 4,
-"reason": "Removes legacy CDC lane, consolidating Postgres CDC on buffered ingress"
-},
-{
-"number": 91006,
-"tier": 3,
-"reason": "Buffered CDC ingress now serves cdc_only and both table modes"
-},
-{
-"number": 128450,
-"tier": 3,
-"reason": "Deltalite history_upsert writes SCD2 history in one commit"
-},
-{
-"number": 118213,
-"tier": 3,
-"reason": "AWS DocumentDB source with Amazon CA bundle for TLS"
-},
-{
-"number": 125126,
-"tier": 4,
-"reason": "History tables for incremental syncs, a team goal capability"
-},
-{
-"number": 137233,
-"tier": 3,
-"reason": "Deltalite late-row insertion and order guard for webhook history"
-},
-{
-"number": 113880,
-"tier": 2,
-"reason": "New Chess.com warehouse source"
-},
-{
-"number": 116589,
-"tier": 4,
-"reason": "Deterministic column masking lets sensitive columns sync joinable but unreadable"
-},
-{
-"number": 123667,
-"tier": 2,
-"reason": "Thirteen more AWS sources gain IAM role auth"
-},
-{
-"number": 122887,
-"tier": 3,
-"reason": "Fivetran migration page and agent exposure with key kept from agent"
-},
-{
-"number": 118121,
-"tier": 2,
-"reason": "New Amazon CloudWatch warehouse source"
-},
-{
-"number": 122883,
-"tier": 3,
-"reason": "Warehouse migrations API with secret handling for Fivetran key"
-},
-{
-"number": 130448,
-"tier": 2,
-"reason": "Offer copying table access rules to history tables"
-},
-{
-"number": 122884,
-"tier": 3,
-"reason": "Create PostHog source from a Fivetran migration plan item"
-},
-{
-"number": 118143,
-"tier": 2,
-"reason": "New AWS Cost and Usage Report source"
-},
-{
-"number": 118158,
-"tier": 2,
-"reason": "New Azure Log Analytics source"
-},
-{
-"number": 123551,
-"tier": 2,
-"reason": "Renames history tables _history with _ph_valid columns"
-},
-{
-"number": 106146,
-"tier": 3,
-"reason": "Scheduled full refresh removes source-deleted rows from incremental tables"
-},
-{
-"number": 118198,
-"tier": 2,
-"reason": "New AWS Athena source"
-},
-{
-"number": 123666,
-"tier": 3,
-"reason": "IAM role auth for AWS warehouse sources, avoiding long-lived keys"
-},
-{
-"number": 105139,
-"tier": 3,
-"reason": "CDC snapshots run through buffer, enabling legacy lane removal"
-},
-{
-"number": 109374,
-"tier": 2,
-"reason": "New Grafana IRM source"
-},
-{
-"number": 101691,
-"tier": 2,
-"reason": "Makes large Metronome usage syncs finish by reducing request count"
-},
-{
-"number": 118183,
-"tier": 2,
-"reason": "New LiteLLM source"
-},
-{
-"number": 118170,
-"tier": 2,
-"reason": "New Channel.io source"
-},
-{
-"number": 134008,
-"tier": 2,
-"reason": "Table picker shows rule defaults immediately, model picks arrive later"
-},
-{
-"number": 126033,
-"tier": 2,
-"reason": "Prefills destination connect page from migration item"
-},
-{
-"number": 88745,
-"tier": 3,
-"reason": "Stripe balance-transaction sync reads parent from warehouse, avoiding 45k requests"
-},
-{
-"number": 118148,
-"tier": 2,
-"reason": "New Naver Ads source"
-},
-{
-"number": 128586,
-"tier": 2,
-"reason": "Accepts Fivetran reads uploaded by agent so key stays local"
-},
-{
-"number": 122876,
-"tier": 2,
-"reason": "Read-only Fivetran client builds secret-free snapshot"
-},
-{
-"number": 130435,
-"tier": 2,
-"reason": "Lets users delete CDC history tables"
-},
-{
-"number": 118196,
-"tier": 2,
-"reason": "New Everflow source"
-},
-{
-"number": 118144,
-"tier": 2,
-"reason": "New Cloudflare D1 source"
-},
-{
-"number": 118141,
-"tier": 2,
-"reason": "New Blueshift source"
-},
-{
-"number": 132731,
-"tier": 3,
-"reason": "Decision model picks incremental fields when column names are ambiguous"
-},
-{
-"number": 118185,
-"tier": 2,
-"reason": "New Scarf source"
-},
-{
-"number": 86729,
-"tier": 3,
-"reason": "Zero-row syncs complete early, skipping extraction on most runs"
-},
-{
-"number": 120595,
-"tier": 3,
-"reason": "Workers ride out shutdown so long syncs stop failing from restarts"
-},
-{
-"number": 118169,
-"tier": 2,
-"reason": "New Plane source"
-},
-{
-"number": 123716,
-"tier": 2,
-"reason": "AWS cost and organization sources gain IAM role auth"
-},
-{
-"number": 123717,
-"tier": 2,
-"reason": "CloudWatch, Athena, CloudTrail, SES, DynamoDB gain IAM role auth"
-},
-{
-"number": 137270,
-"tier": 2,
-"reason": "Shared webhook event columns prepare webhook table history"
-},
-{
-"number": 118177,
-"tier": 2,
-"reason": "New Listmonk source"
-},
-{
-"number": 122880,
-"tier": 2,
-"reason": "Stores Fivetran migrations and crawls them in Temporal"
-},
-{
-"number": 138750,
-"tier": 3,
-"reason": "Records egress bytes per destination for billing"
-},
-{
-"number": 118233,
-"tier": 2,
-"reason": "New TrafficStars source"
-},
-{
-"number": 118231,
-"tier": 2,
-"reason": "New Unity Ads source"
-},
-{
-"number": 116576,
-"tier": 3,
-"reason": "Database sources can verify TLS certificates, closing wrong-server risk"
-},
-{
-"number": 118162,
-"tier": 2,
-"reason": "New Megaphone source"
-},
-{
-"number": 123729,
-"tier": 2,
-"reason": "Amazon S3 source gains IAM role auth"
-},
-{
-"number": 118150,
-"tier": 2,
-"reason": "New Livestorm source"
-},
-{
-"number": 134584,
-"tier": 3,
-"reason": "Unsynced tables on synced SQL sources queryable live"
-},
-{
-"number": 140692,
-"tier": 2,
-"reason": "Emits CDC lag and buffer backlog metrics every run"
-},
-{
-"number": 120420,
-"tier": 3,
-"reason": "Parallel updated_at windows speed large Shopify order first syncs"
-},
-{
-"number": 99509,
-"tier": 2,
-"reason": "Bulk-set sync method across many tables"
-},
-{
-"number": 114010,
-"tier": 3,
-"reason": "Created_at filter limits Shopify first syncs to recent data"
-},
-{
-"number": 116593,
-"tier": 2,
-"reason": "Activity log entries for access rules, tables and joins"
-},
-{
-"number": 142235,
-"tier": 3,
-"reason": "Skips empty CDC consumer ticks, cutting per-table load cost"
-},
-{
-"number": 113777,
-"tier": 2,
-"reason": "New Steam source"
-},
-{
-"number": 104738,
-"tier": 2,
-"reason": "New Postgres CDC sources start on buffered ingress"
-},
-{
-"number": 135527,
-"tier": 2,
-"reason": "Smaller packed model calls give large databases more field picks"
-},
-{
-"number": 108746,
-"tier": 3,
-"reason": "Dashboard insights warn when reading stale warehouse tables"
-},
-{
-"number": 125078,
-"tier": 2,
-"reason": "Flags sensitive warehouse columns by name and type"
-},
-{
-"number": 140710,
-"tier": 2,
-"reason": "Records last_checked_at so quiet tables don't look stale"
-},
-{
-"number": 100594,
-"tier": 1,
-"reason": "Records MongoDB server version for source"
-},
-{
-"number": 109171,
-"tier": 2,
-"reason": "Choose time of day for scheduled full refreshes"
-},
-{
-"number": 131172,
-"tier": 2,
-"reason": "Ranks incremental field candidates for database sources"
-}
+{"number":101541,"tier":2,"kind":"feature","reason":"Beehiiv realtime CDP destination following existing template pattern"},
+{"number":114835,"tier":3,"kind":"feature","reason":"Warns when a broadcast about the same record was already sent"},
+{"number":139552,"tier":3,"kind":"health","reason":"Records workflow conversion goals in main database so matcher stops loading job database"},
+{"number":133991,"tier":3,"kind":"feature","reason":"Broadcast runs show who was reached, held by frequency cap, or still waiting"},
+{"number":130856,"tier":2,"kind":"enablement","reason":"Filter, stats and link blocks for staff admin console tools"},
+{"number":132217,"tier":3,"kind":"feature","reason":"UI to manage team-wide alert receivers and routes, flagged"},
+{"number":133839,"tier":3,"kind":"feature","reason":"Traces alerts tab built on the logs alerts flow"},
+{"number":98841,"tier":3,"kind":"feature","reason":"Tracing span rows badged with errors their trace hit, linking to Error Tracking"},
+{"number":105591,"tier":4,"kind":"feature","reason":"CLI Loki import engine with checkpointing for migrating logs to PostHog"},
+{"number":101094,"tier":3,"kind":"feature","reason":"Traces shows sessions and users behind the current span query"},
+{"number":101275,"tier":3,"kind":"enablement","reason":"Runs a real logs evaluation cycle on shared alerts platform tables"},
+{"number":92049,"tier":4,"kind":"feature","reason":"Metrics viewer gains multi-series charts and formulas like error rate"},
+{"number":138995,"tier":3,"kind":"health","reason":"Stops writing legacy logs alert rows, unblocking deletion of legacy tables"},
+{"number":118291,"tier":3,"kind":"feature","reason":"Edit platform-owned alerts through platform API with typed source config"},
+{"number":130550,"tier":3,"kind":"feature","reason":"Generic destinations CRUD on platform alert API replacing per-kind endpoints"},
+{"number":120721,"tier":3,"kind":"health","reason":"Insight alert edits and deletes write both platform and insight rows"},
+{"number":133948,"tier":3,"kind":"feature","reason":"Platform alert API serves list history, snooze and reset"},
+{"number":107167,"tier":3,"kind":"health","reason":"New ClickHouse table recording what alerts platform measured and decided"},
+{"number":136803,"tier":3,"kind":"fix","reason":"Moving incident managers during an edit now triggers and resolves PagerDuty incidents"},
+{"number":125046,"tier":3,"kind":"feature","reason":"Platform API can create metrics alerts from PromQL plus condition"},
+{"number":112198,"tier":3,"kind":"feature","reason":"PagerDuty as a logs alert destination with guaranteed resolves"},
+{"number":114284,"tier":3,"kind":"feature","reason":"Insight alerts with breakdowns fire per breakdown value"},
+{"number":109673,"tier":3,"kind":"health","reason":"Restores platform read API in the platform's own sealed product"},
+{"number":109570,"tier":3,"kind":"health","reason":"Comparison logic diffing platform verdicts against a source's own alert stack"},
+{"number":101964,"tier":4,"kind":"feature","reason":"Amazon Data Firehose intake lets CloudWatch logs reach PostHog Logs"},
+{"number":134063,"tier":3,"kind":"feature","reason":"Alert routes can open and resolve PagerDuty incidents"},
+{"number":127917,"tier":2,"kind":"feature","reason":"Insight alert form offers PagerDuty when platform owns alert"},
+{"number":132166,"tier":2,"kind":"fix","reason":"Late-rendered chart added to Slack message after platform insight firing"},
+{"number":130565,"tier":3,"kind":"feature","reason":"Traces alerts are now actually evaluated every minute and can fire"},
+{"number":134068,"tier":3,"kind":"feature","reason":"incident.io as routing receiver with firing and resolved dedup"},
+{"number":135114,"tier":3,"kind":"health","reason":"Logs alert destinations listed and added through platform rows"},
+{"number":118873,"tier":3,"kind":"health","reason":"HogFunction delivery path lets customized destinations move to alerts platform"},
+{"number":91080,"tier":2,"kind":"feature","reason":"Resizable columns in traces, spans and operations tables"},
+{"number":133827,"tier":3,"kind":"feature","reason":"Metrics alerts tab with create and edit wizard for PromQL alerts"},
+{"number":91873,"tier":3,"kind":"feature","reason":"Configurable session and person attribute keys for tracing pivots"},
+{"number":120702,"tier":2,"kind":"feature","reason":"Recent sends table on logs alert destination detail page"},
+{"number":138446,"tier":2,"kind":"fix","reason":"Test delivery and counts work for insight destinations stored as rows"},
+{"number":125092,"tier":3,"kind":"feature","reason":"Metrics alerts evaluated per minute via Snuffle PromQL queries"},
+{"number":127922,"tier":3,"kind":"feature","reason":"Investigation agent can run on a platform evaluation"},
+{"number":112163,"tier":3,"kind":"feature","reason":"Flagged list and detail pages for platform alerts, enabling View alert links"},
+{"number":132353,"tier":3,"kind":"feature","reason":"Records enable, snooze, reset and threshold changes as platform history rows"},
+{"number":94707,"tier":3,"kind":"feature","reason":"Logs viewer shows sessions and users behind the current query"},
+{"number":123623,"tier":3,"kind":"health","reason":"Generic delivery hold lets sources release notifications after investigation verdicts"},
+{"number":111204,"tier":3,"kind":"health","reason":"Evaluates insight alerts on platform in parallel to prove non-logs sources"},
+{"number":134119,"tier":2,"kind":"feature","reason":"Insight API embeds native insight alerts lacking an insight row"},
+{"number":135117,"tier":2,"kind":"health","reason":"Insight destination routes write platform rows, no visible change yet"},
+{"number":139318,"tier":3,"kind":"health","reason":"Copies legacy alert history into platform history before deleting legacy tables"},
+{"number":119997,"tier":3,"kind":"feature","reason":"Group by control on logs alert form for per-service or severity alerts"},
+{"number":105603,"tier":3,"kind":"feature","reason":"Native alert delivery package with Slack transport and threaded resolves"},
+{"number":135140,"tier":3,"kind":"fix","reason":"system.alerts tables include platform-only alerts and current state for moved alerts"},
+{"number":114283,"tier":3,"kind":"feature","reason":"Logs alerts fire and resolve per service and severity"},
+{"number":135128,"tier":2,"kind":"health","reason":"Insight destinations listed, added and removed through alert API with rows"},
+{"number":127782,"tier":3,"kind":"fix","reason":"Metrics4 chain writes partition checkpoint so vanished series resolve instead of holding an hour"},
+{"number":122275,"tier":3,"kind":"feature","reason":"Alert page shows groups, overflow and per-group snooze"},
+{"number":125218,"tier":2,"kind":"health","reason":"Warehouse sync alert destinations stored as platform rows"},
+{"number":103180,"tier":3,"kind":"fix","reason":"Snoozed alerts keep evaluating and recording outcomes instead of freezing state"},
+{"number":105526,"tier":3,"kind":"feature","reason":"Configurable span table columns in Tracing"},
+{"number":132095,"tier":3,"kind":"fix","reason":"Platform insight firings without investigation send inbox signals again"},
+{"number":119988,"tier":2,"kind":"feature","reason":"Logs alert API accepts grouping field"},
+{"number":131529,"tier":3,"kind":"feature","reason":"Notifies alert creator in-app and by email when a destination refuses sends"},
+{"number":120013,"tier":3,"kind":"feature","reason":"Create logs alerts through platform API, enabling Terraform"},
+{"number":133210,"tier":2,"kind":"fix","reason":"Insight alerts with no insight row can be edited and snoozed"},
+{"number":91888,"tier":3,"kind":"feature","reason":"Metrics tab in trace drawer shows metrics recorded during the trace"},
+{"number":116684,"tier":2,"kind":"health","reason":"Classifies destinations native delivery cannot take over, with reasons"},
+{"number":127907,"tier":2,"kind":"feature","reason":"Platform insight firings carry investigation verdict and notebook link"},
+{"number":110397,"tier":2,"kind":"health","reason":"Delivery reads announcement from recorded history, no user impact yet"},
+{"number":112111,"tier":4,"kind":"fix","reason":"Logs ingestion drops expired and unflagged backfilled rows that would be billed and counted"},
+{"number":118309,"tier":2,"kind":"health","reason":"Writes both rows of a platform-owned logs alert so edits stick"},
+{"number":113661,"tier":3,"kind":"feature","reason":"Billing alerts evaluated on the shared alerts platform"},
+{"number":135909,"tier":2,"kind":"health","reason":"Rebuilds HogFunctions for row-only destinations on rollback"},
+{"number":114282,"tier":3,"kind":"feature","reason":"Platform alert configurations can group their instances"},
+{"number":118317,"tier":2,"kind":"fix","reason":"Closes incident when an edit ends a platform-owned firing"},
+{"number":109679,"tier":2,"kind":"health","reason":"Drives platform-vs-legacy comparison across a window and reports divergences"},
+{"number":120636,"tier":3,"kind":"health","reason":"Per-team commands hand insight alerts to the platform and back"},
+{"number":120703,"tier":2,"kind":"feature","reason":"Moved insight alert shows state and checks from platform"},
+{"number":113006,"tier":3,"kind":"feature","reason":"Native PagerDuty delivery of incident open and resolve edges"},
+{"number":112138,"tier":2,"kind":"feature","reason":"Native delivery of platform alerts to generic webhooks"},
+{"number":114798,"tier":2,"kind":"fix","reason":"Platform logs checks evaluate against the alert's current settings"},
+{"number":131304,"tier":2,"kind":"health","reason":"Logs API serves platform-only logs alerts with no logs row"},
+{"number":134982,"tier":2,"kind":"health","reason":"Reports drift between platform-owned alert rows and their copies"},
+{"number":95432,"tier":2,"kind":"feature","reason":"Badges log rows whose session hit errors"},
+{"number":119944,"tier":3,"kind":"feature","reason":"Emits $alert_transition event for each announced alert transition"},
+{"number":132324,"tier":2,"kind":"feature","reason":"Investigation agent runs for insight alerts with no insight row"},
+{"number":135911,"tier":2,"kind":"feature","reason":"Customize and reset a logs alert destination's message"},
+{"number":104857,"tier":3,"kind":"health","reason":"Records every alert check as ClickHouse history row"},
+{"number":96890,"tier":4,"kind":"feature","reason":"Data modeling gets health, runs and graph tabs on models page"},
+{"number":99788,"tier":2,"kind":"feature","reason":"Polishes model detail page and materialization controls"},
+{"number":121708,"tier":3,"kind":"feature","reason":"Materialization usage tab for data models"},
+{"number":128082,"tier":3,"kind":"feature","reason":"Views can pin refresh cadence below consumer demand"},
+{"number":139448,"tier":3,"kind":"feature","reason":"Endpoints scenes moved to quill with usage tab and matview cadence"},
+{"number":113446,"tier":3,"kind":"enablement","reason":"Foundation for executing data quality question checks"},
+{"number":122683,"tier":2,"kind":"feature","reason":"Engine filters on model usage"},
+{"number":103775,"tier":3,"kind":"feature","reason":"Shows sync health and data quality for table nodes in lineage"},
+{"number":123087,"tier":3,"kind":"feature","reason":"Model status and Trino job details on model page"},
+{"number":99999,"tier":2,"kind":"chore","reason":"Ship It, a playful game about landing a pull request"},
+{"number":108610,"tier":2,"kind":"feature","reason":"Preview SQL decisions for HogQL Jev"},
+{"number":123032,"tier":3,"kind":"feature","reason":"SQL editor save target chooser"},
+{"number":97594,"tier":3,"kind":"feature","reason":"Materialized view failure emails now include the error"},
+{"number":108501,"tier":2,"kind":"feature","reason":"Lineage search result navigator"},
+{"number":122241,"tier":3,"kind":"feature","reason":"Edit a view's query in the model page SQL editor"},
+{"number":113990,"tier":3,"kind":"health","reason":"Incremental models run incrementally in the Trino shadow"},
+{"number":131826,"tier":2,"kind":"fix","reason":"Validates materialization settings at save to fail fast on bad keys"},
+{"number":122262,"tier":2,"kind":"feature","reason":"Saved view rename flow"},
+{"number":122251,"tier":2,"kind":"feature","reason":"Search by materialization status"},
+{"number":132028,"tier":3,"kind":"feature","reason":"Confirms breaking view column removals before saving"},
+{"number":139541,"tier":1,"kind":"chore","reason":"Easter-egg cheat code claim in billing UI"},
+{"number":122264,"tier":2,"kind":"feature","reason":"Shows how far an interrupted person property run got"},
+{"number":132466,"tier":2,"kind":"feature","reason":"Progress logs for warehouse person property runs"},
+{"number":122298,"tier":3,"kind":"feature","reason":"Run related materialized views together"},
+{"number":131755,"tier":2,"kind":"feature","reason":"Data quality severity explanations, running state and history describers"},
+{"number":113331,"tier":2,"kind":"feature","reason":"Resolves authored models under the models namespace in HogQL"},
+{"number":124913,"tier":3,"kind":"feature","reason":"Run a model on Trino from saved query run endpoint"},
+{"number":137219,"tier":1,"kind":"feature","reason":"Materialized view badge and sliding long names in SQL editor"},
+{"number":110915,"tier":2,"kind":"feature","reason":"Endpoint lineage tab and metric scene polish"},
+{"number":125028,"tier":1,"kind":"feature","reason":"Sort model usage by columns"},
+{"number":111961,"tier":2,"kind":"enablement","reason":"Reserves the models namespace root for authored models"},
+{"number":124450,"tier":2,"kind":"enablement","reason":"Clear node suspensions in Django admin"},
+{"number":111175,"tier":2,"kind":"feature","reason":"Highlight lineage on click and node menu"},
+{"number":132312,"tier":2,"kind":"health","reason":"Times each phase of person-property runs for observability"},
+{"number":108509,"tier":1,"kind":"feature","reason":"Lineage graph loading skeleton"}
 ]

@@ -1,0 +1,115 @@
+[
+ {
+  "name": "Today home, reports and sidebar",
+  "prs": [
+   111471,
+   111472,
+   111473,
+   116128,
+   117313,
+   119029,
+   120526,
+   129439,
+   131119,
+   130678,
+   131969,
+   133008,
+   109115,
+   109193,
+   109247,
+   109349,
+   109579,
+   109604,
+   109611,
+   109595,
+   109666,
+   109667,
+   109670,
+   110174,
+   110188,
+   111487,
+   139447
+  ],
+  "outcome": "Today gives people a personal home with pinned key numbers, impact-led reports and a desktop-style space sidebar on web.",
+  "reach": 3,
+  "significance": 3,
+  "difficulty": 3
+ },
+ {
+  "name": "Releases area grouping flags and experiments",
+  "prs": [
+   132990,
+   133356,
+   133439,
+   134490,
+   134492,
+   134493,
+   135654,
+   135891,
+   136272,
+   136367,
+   136623,
+   137310,
+   137899
+  ],
+  "outcome": "Teams manage rollouts as releases linking flags, experiments, surveys and metrics, with calendar, merging and MCP tools.",
+  "reach": 4,
+  "significance": 4,
+  "difficulty": 3
+ },
+ {
+  "name": "Use own Claude, Codex and ChatGPT plans",
+  "prs": [
+   90933,
+   95656,
+   97543,
+   108909
+  ],
+  "outcome": "Desktop and web users run local and cloud agent sessions on their own Claude or ChatGPT subscriptions.",
+  "reach": 3,
+  "significance": 4,
+  "difficulty": 3
+ },
+ {
+  "name": "Private spaces and unified Work column",
+  "prs": [
+   95752,
+   95792,
+   101021,
+   103476,
+   105079,
+   105416
+  ],
+  "outcome": "Teams get private-by-invitation spaces with agent-written context and one Work column for spaces, sessions and canvases.",
+  "reach": 3,
+  "significance": 3,
+  "difficulty": 3
+ },
+ {
+  "name": "Agent canvases with editing and comments",
+  "prs": [
+   105041,
+   105420,
+   106900,
+   106919,
+   112563
+  ],
+  "outcome": "Canvases get editable blocks, safer agent edits, comments without tasks and public or private sharing.",
+  "reach": 2,
+  "significance": 3,
+  "difficulty": 3
+ },
+ {
+  "name": "Relevance-ranked Cmd+K search",
+  "prs": [
+   119600,
+   127831,
+   128037,
+   128428
+  ],
+  "outcome": "Cmd+K ranks results by relevance across types with typo tolerance, is: filters and settings search.",
+  "reach": 4,
+  "significance": 3,
+  "difficulty": 3
+ }
+]

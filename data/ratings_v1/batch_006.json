@@ -1,0 +1,602 @@
+[
+{
+"number": 120041,
+"tier": 3,
+"reason": "Adds add-to-static-cohort workflow step, replacing webhook/AI-task workarounds"
+},
+{
+"number": 102367,
+"tier": 4,
+"reason": "New native iOS app for starting and reading cloud tasks, with offline support"
+},
+{
+"number": 115358,
+"tier": 2,
+"reason": "Refreshes global workflow templates and adds AI templates; mostly JSON content"
+},
+{
+"number": 93225,
+"tier": 3,
+"reason": "Flag-gated desktop loops now run on workflows engine, removing duplicate scheduler"
+},
+{
+"number": 90938,
+"tier": 3,
+"reason": "Adds flag-gated Run scout workflow action with scout dropdown and idempotency"
+},
+{
+"number": 91668,
+"tier": 3,
+"reason": "Adds purpose-scoped media library with presigned uploads for agents and email templates"
+},
+{
+"number": 136474,
+"tier": 2,
+"reason": "Removes dead Valkey idempotency code after Postgres dedupe became sole path"
+},
+{
+"number": 124696,
+"tier": 3,
+"reason": "Adds email_status ClickHouse table to track transactional email lifecycle"
+},
+{
+"number": 123064,
+"tier": 3,
+"reason": "Lets canvases run allowlisted PostHog MCP tools using viewer permissions"
+},
+{
+"number": 122109,
+"tier": 2,
+"reason": "Unifies email sender header UI across broadcast and workflow editors"
+},
+{
+"number": 94051,
+"tier": 4,
+"reason": "Workflow AI task and scout steps now wait for completion and pass results onward"
+},
+{
+"number": 131838,
+"tier": 3,
+"reason": "Lets slow rate-limited broadcasts exceed daily cap, reaching up to 7 days of sends"
+},
+{
+"number": 92281,
+"tier": 3,
+"reason": "Adds skills picker to Create AI task workflow node, injected into agent prompt"
+},
+{
+"number": 134219,
+"tier": 3,
+"reason": "Moves send API dedupe into Postgres, fixing 60-second retry 409s after stalls"
+},
+{
+"number": 101857,
+"tier": 3,
+"reason": "New email templates start from PostHog AI composer behind experiment flag"
+},
+{
+"number": 113268,
+"tier": 3,
+"reason": "Adds CSV people import creating or updating persons, helping Customer.io migrations"
+},
+{
+"number": 124426,
+"tier": 3,
+"reason": "Runs provider suppression imports in Temporal to avoid request timeouts"
+},
+{
+"number": 101217,
+"tier": 3,
+"reason": "New workflows start from PostHog AI composer behind experiment flag"
+},
+{
+"number": 114006,
+"tier": 3,
+"reason": "Adds Classify with AI workflow step so a model can choose branches"
+},
+{
+"number": 117704,
+"tier": 3,
+"reason": "Batch workflow runs wait for realtime cohort calculation then start automatically"
+},
+{
+"number": 94113,
+"tier": 2,
+"reason": "Redesigns workflow template picker cards for readability"
+},
+{
+"number": 98512,
+"tier": 3,
+"reason": "Desktop loop builder now creates loops on workflows backend with building skill"
+},
+{
+"number": 118664,
+"tier": 3,
+"reason": "Adds draft and publish flow for transactional email templates"
+},
+{
+"number": 109843,
+"tier": 3,
+"reason": "Adds project-wide frequency cap on marketing messages per person across workflows"
+},
+{
+"number": 124695,
+"tier": 2,
+"reason": "Moves Customer.io import UI to background run with progress display"
+},
+{
+"number": 116906,
+"tier": 3,
+"reason": "Destination page shows staged drafts with publish and discard, matching MCP edits"
+},
+{
+"number": 138887,
+"tier": 2,
+"reason": "Flag-gated preview of emails rendered as a person in closed editor"
+},
+{
+"number": 97307,
+"tier": 2,
+"reason": "Trigger panel shows 7-day event frequency and daily AI task limit warning"
+},
+{
+"number": 94050,
+"tier": 3,
+"reason": "Django emits resume event when AI task or scout run finishes, waking workflow step"
+},
+{
+"number": 124751,
+"tier": 3,
+"reason": "Records skipped, failed, bounced transactional emails so status reads are accurate"
+},
+{
+"number": 115952,
+"tier": 3,
+"reason": "Email editor uploads tab uses shared media library for reusable images"
+},
+{
+"number": 101477,
+"tier": 3,
+"reason": "Wakes awaited workflow steps via CDP API instead of fragile Kafka hop"
+},
+{
+"number": 117708,
+"tier": 2,
+"reason": "Modal lists workflows blocking cohort delete or edit instead of toast"
+},
+{
+"number": 121871,
+"tier": 3,
+"reason": "Transactional templates store validated sender and reply-to for Customer.io migration"
+},
+{
+"number": 134060,
+"tier": 2,
+"reason": "Dates keyed email status rows by trigger event for uuidv5 message ids"
+},
+{
+"number": 120429,
+"tier": 3,
+"reason": "Cohort-triggered workflow runs now exit when person stops matching cohort"
+},
+{
+"number": 121079,
+"tier": 2,
+"reason": "Editor UI for transactional template sender, name and reply-to"
+},
+{
+"number": 121238,
+"tier": 3,
+"reason": "Backend for opt-out-of-messages workflow step replacing fragile webhook workaround"
+},
+{
+"number": 134410,
+"tier": 3,
+"reason": "Intake async-mode answers on Kafka ack so slow queue DB no longer delays sends"
+},
+{
+"number": 120520,
+"tier": 4,
+"reason": "Protects secrets in transactional emails like reset links from storage and event capture"
+},
+{
+"number": 129417,
+"tier": 3,
+"reason": "Adds bulk suppression import endpoint and MCP tool replacing one-at-a-time adds"
+},
+{
+"number": 123932,
+"tier": 3,
+"reason": "Adds endpoint to read a transactional email's delivery status by message id"
+},
+{
+"number": 125066,
+"tier": 2,
+"reason": "Adds latency and SES send metrics for transactional email on-call visibility"
+},
+{
+"number": 138184,
+"tier": 3,
+"reason": "Routes intake runs to MSK cluster per team for comparison against WarpStream"
+},
+{
+"number": 117887,
+"tier": 2,
+"reason": "Today highlights surface workflow health and suggestions"
+},
+{
+"number": 142234,
+"tier": 2,
+"reason": "Adds agent returns section for clearer AI task step output variables"
+},
+{
+"number": 117663,
+"tier": 4,
+"reason": "Adds API trigger so transactional emails become real workflows with metrics and history"
+},
+{
+"number": 134409,
+"tier": 2,
+"reason": "Shadow-mode produce of accepted runs to intake topics, off by default"
+},
+{
+"number": 129075,
+"tier": 3,
+"reason": "Broadcast runs with errored sends now marked failed instead of falsely Sent"
+},
+{
+"number": 91581,
+"tier": 2,
+"reason": "Adds run-now action and task filter by workflow for loops replacement"
+},
+{
+"number": 118444,
+"tier": 3,
+"reason": "Batch resolver parks until Django callback signals realtime cohort is ready"
+},
+{
+"number": 119400,
+"tier": 2,
+"reason": "Broadcast wizard shows that send waits for calculating realtime cohort"
+},
+{
+"number": 117726,
+"tier": 2,
+"reason": "Transactional emails appear in template library with metrics and example call"
+},
+{
+"number": 117662,
+"tier": 3,
+"reason": "Broadcast and batch audiences can target realtime cohorts using Postgres membership"
+},
+{
+"number": 124736,
+"tier": 3,
+"reason": "Writes queued and sent status rows for each transactional email"
+},
+{
+"number": 98383,
+"tier": 2,
+"reason": "Project settings let admins configure daily AI task limits without support"
+},
+{
+"number": 133859,
+"tier": 2,
+"reason": "Defines intake message format and topic settings for upcoming Kafka consumer"
+},
+{
+"number": 141175,
+"tier": 2,
+"reason": "Removes two launch flags, always routing CDP intake through Kafka"
+},
+{
+"number": 123314,
+"tier": 2,
+"reason": "Message categories API accepts API keys and gets MCP tool"
+},
+{
+"number": 134583,
+"tier": 4,
+"reason": "Sends all PostHog transactional email only through Workflows, dropping Customer.io dependency"
+},
+{
+"number": 102212,
+"tier": 2,
+"reason": "Moves AI-first create page and handoff logic into shared location"
+},
+{
+"number": 124385,
+"tier": 2,
+"reason": "Adds API to start background provider imports of selected steps"
+},
+{
+"number": 122019,
+"tier": 3,
+"reason": "Per-template, per-recipient ramp sending PostHog account emails through Workflows"
+},
+{
+"number": 92674,
+"tier": 2,
+"reason": "Adds immutable origin_product field to tag workflows by owning product"
+},
+{
+"number": 133990,
+"tier": 3,
+"reason": "Intake consumer batch logic inserting each run exactly once, tested against Postgres"
+},
+{
+"number": 132891,
+"tier": 3,
+"reason": "Stores idempotency keys in cyclotron Postgres, fixing retry refusals and duplicate sends"
+},
+{
+"number": 117786,
+"tier": 3,
+"reason": "Adds API to send transactional email through Workflows"
+},
+{
+"number": 128089,
+"tier": 3,
+"reason": "Suppresses hard-bounced addresses across teams to protect shared SES reputation"
+},
+{
+"number": 117670,
+"tier": 2,
+"reason": "Lets a message template be marked transactional"
+},
+{
+"number": 138756,
+"tier": 3,
+"reason": "SMTP alert and digest emails can send through Workflows behind per-template flag"
+},
+{
+"number": 120446,
+"tier": 3,
+"reason": "Shared idempotency key store for retried workflow routes"
+},
+{
+"number": 123556,
+"tier": 2,
+"reason": "Adds single transactional email send endpoint matching cross-SDK contract"
+},
+{
+"number": 133456,
+"tier": 3,
+"reason": "Limits new connections per destination IP, preventing NAT port exhaustion across destinations"
+},
+{
+"number": 119415,
+"tier": 1,
+"reason": "Improves internal demo-video recording skill scripts"
+},
+{
+"number": 113288,
+"tier": 2,
+"reason": "Broadcast list upload now creates people via import behind flag"
+},
+{
+"number": 138888,
+"tier": 2,
+"reason": "Canvas email steps show subject as preview person, flag-gated"
+},
+{
+"number": 116922,
+"tier": 3,
+"reason": "Adds cohort membership workflow trigger type, firing in later PR"
+},
+{
+"number": 117870,
+"tier": 2,
+"reason": "Picker enforces realtime cohort as sole audience condition"
+},
+{
+"number": 134606,
+"tier": 2,
+"reason": "Adds bounded claim lookup and winner lookup to job queue for dedupe"
+},
+{
+"number": 97303,
+"tier": 3,
+"reason": "AI task steps request author-defined output fields usable as workflow variables"
+},
+{
+"number": 91719,
+"tier": 4,
+"reason": "Adds HogQL-to-Trino SQL compiler, new query capability"
+},
+{
+"number": 92080,
+"tier": 3,
+"reason": "Compiler consumes managed warehouse Trino table locators automatically"
+},
+{
+"number": 94202,
+"tier": 3,
+"reason": "Query Editor can run HogQL on Trino connections via opt-in switch"
+},
+{
+"number": 94456,
+"tier": 2,
+"reason": "Prepared compiler sessions avoid rebuilding catalog metadata for batch callers"
+},
+{
+"number": 93745,
+"tier": 3,
+"reason": "Trino compilation defaults to manifest mode, avoiding Django semantic expansion cost"
+},
+{
+"number": 102925,
+"tier": 2,
+"reason": "Audits managed warehouse onboarding calls made through the API"
+},
+{
+"number": 95427,
+"tier": 3,
+"reason": "Fixes Trino grouping and wrapper expression failures in compiled HogQL"
+},
+{
+"number": 97023,
+"tier": 2,
+"reason": "Fixes Trino CTE scoping and array membership SQL syntax"
+},
+{
+"number": 96231,
+"tier": 2,
+"reason": "Fixes Trino ORDER BY alias parameter duplication in grouped queries"
+},
+{
+"number": 93390,
+"tier": 2,
+"reason": "Makes Trino normalized HogQL diagnostics opt-in to save compilation work"
+},
+{
+"number": 93743,
+"tier": 1,
+"reason": "Fixes Trino connection label showing as Postgres in SQL editor"
+},
+{
+"number": 132300,
+"tier": 2,
+"reason": "Removes unused internal MCP registry product and its daily crawl"
+},
+{
+"number": 85710,
+"tier": 3,
+"reason": "Adds ranked MCP server registry backend built on MCP analytics signals"
+},
+{
+"number": 132964,
+"tier": 4,
+"reason": "Stops duplicate metrics writes to logs cluster, cutting disk, merge and CPU cost"
+},
+{
+"number": 134208,
+"tier": 3,
+"reason": "Drops legacy metrics tables freeing about 3.7 TB on logs cluster"
+},
+{
+"number": 122790,
+"tier": 3,
+"reason": "Adds metrics table dashboard widget with one row per label value"
+},
+{
+"number": 138497,
+"tier": 3,
+"reason": "Dashboard metrics tiles read precomputed metrics, speeding long-range queries"
+},
+{
+"number": 119975,
+"tier": 3,
+"reason": "Adds apm-service-health MCP tool and rejects malformed date ranges"
+},
+{
+"number": 112097,
+"tier": 3,
+"reason": "Adds canvas_app dashboard widget resolved as the viewer"
+},
+{
+"number": 119982,
+"tier": 3,
+"reason": "Adds logs-context for agents to read logs around a trace or run"
+},
+{
+"number": 119978,
+"tier": 3,
+"reason": "Adds logs group-by and service health compare tools for agents"
+},
+{
+"number": 139201,
+"tier": 3,
+"reason": "Adds streamed batch query endpoint for dashboard-v2 inline queries"
+},
+{
+"number": 133190,
+"tier": 3,
+"reason": "Drops unused metrics4 tables from disk-starved logs cluster"
+},
+{
+"number": 118842,
+"tier": 4,
+"reason": "New Application observability services list surface unifying traces, logs, metrics, errors"
+},
+{
+"number": 131313,
+"tier": 3,
+"reason": "Adds PromQL recording rules, unblocking Grafana alert migration"
+},
+{
+"number": 142503,
+"tier": 3,
+"reason": "Stores dashboard-v2 boards as saved JSON documents via API"
+},
+{
+"number": 138441,
+"tier": 3,
+"reason": "Dashboard-v2 refreshes whole board through one stream, painting cached tiles instantly"
+},
+{
+"number": 99323,
+"tier": 3,
+"reason": "Adds latency-over-time heatmap query node for histogram metrics"
+},
+{
+"number": 140882,
+"tier": 2,
+"reason": "Query batch returns chart-ready frames across query languages"
+},
+{
+"number": 138436,
+"tier": 3,
+"reason": "Reads all cached dashboard tiles in one batched Valkey call"
+},
+{
+"number": 123546,
+"tier": 3,
+"reason": "Adds services and endpoints tabs to Application observability"
+},
+{
+"number": 137841,
+"tier": 3,
+"reason": "Service page gains request, latency, endpoints and errors sections"
+},
+{
+"number": 133928,
+"tier": 3,
+"reason": "Adds compact summary mode to apm-trace-get, preventing agent context overflow"
+},
+{
+"number": 117380,
+"tier": 2,
+"reason": "Adds facet rail to metrics viewer behind flag"
+},
+{
+"number": 119972,
+"tier": 3,
+"reason": "Tracing MCP tools accept object date ranges; adds log pattern first-seen"
+},
+{
+"number": 118837,
+"tier": 2,
+"reason": "Adds Particle IoT warehouse source in alpha behind flag"
+},
+{
+"number": 126565,
+"tier": 3,
+"reason": "Adds usage tab showing ingestion volume per service across signals"
+},
+{
+"number": 137816,
+"tier": 3,
+"reason": "Shows endpoint time spent by downstream service, explaining latency causes"
+},
+{
+"number": 138496,
+"tier": 3,
+"reason": "Scheduled job fills precomputed hourly metric buckets"
+},
+{
+"number": 124458,
+"tier": 3,
+"reason": "Derives request, error, duration series from traces and logs for metrics-less teams"
+}
+]

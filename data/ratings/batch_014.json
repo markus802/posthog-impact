@@ -1,0 +1,722 @@
+[
+{
+"number": 105099,
+"tier": 2,
+"kind": "health",
+"reason": "Moves replay-vision thumbnail rendering onto main rasterizer, removing an always-on media worker pod"
+},
+{
+"number": 107428,
+"tier": 3,
+"kind": "feature",
+"reason": "Pre-generates search suggestions for every scanner and team so first Search tab view shows real phrases"
+},
+{
+"number": 103698,
+"tier": 3,
+"kind": "fix",
+"reason": "Adds backfill sweep so observations lacking a poster frame get thumbnails instead of fallback icon"
+},
+{
+"number": 110757,
+"tier": 3,
+"kind": "feature",
+"reason": "Adds root-cause and weekly-themes scout templates tailored to scanner types"
+},
+{
+"number": 107372,
+"tier": 3,
+"kind": "feature",
+"reason": "Reranks Replay Vision search results with a decision model so matches beat mere topical neighbors"
+},
+{
+"number": 123676,
+"tier": 3,
+"kind": "feature",
+"reason": "Highlights cards list up to five similar sessions in an expandable footer"
+},
+{
+"number": 132344,
+"tier": 2,
+"kind": "feature",
+"reason": "Player side bars show blurred recording edge colors instead of flat dark"
+},
+{
+"number": 125401,
+"tier": 3,
+"kind": "health",
+"reason": "Routes all Replay Vision Gemini calls through AI gateway for billing, rate limits, capture"
+},
+{
+"number": 102525,
+"tier": 2,
+"kind": "feature",
+"reason": "Observation card links to inbox reports raised by its emitted signals"
+},
+{
+"number": 140327,
+"tier": 3,
+"kind": "enablement",
+"reason": "Gives toolbox pods read-only per-team staff-token access to recording blocks for debugging"
+},
+{
+"number": 120179,
+"tier": 3,
+"kind": "feature",
+"reason": "New Temporal workflow copies recordings between teams with per-session encryption for seeding demos"
+},
+{
+"number": 115241,
+"tier": 3,
+"kind": "feature",
+"reason": "Adds AI section to workflow step picker and a Replay Vision step editor"
+},
+{
+"number": 123221,
+"tier": 2,
+"kind": "feature",
+"reason": "Tidies Highlights empty states and hides pointless scope tabs for viewers without scanners"
+},
+{
+"number": 138631,
+"tier": 2,
+"kind": "feature",
+"reason": "Persons modal player advances to next recording via button, N key, or auto-advance"
+},
+{
+"number": 116148,
+"tier": 3,
+"kind": "fix",
+"reason": "Makes org Replay Vision credit limit exact under concurrent scans, preventing overspend"
+},
+{
+"number": 123935,
+"tier": 2,
+"kind": "health",
+"reason": "Stores per-anchor similarities so feed can be scored per viewer later; no visible change"
+},
+{
+"number": 123233,
+"tier": 3,
+"kind": "fix",
+"reason": "Highlights feed picks rows across whole date window instead of only newest 1,000 observations"
+},
+{
+"number": 112900,
+"tier": 2,
+"kind": "feature",
+"reason": "Colors verdicts and scores green or red by whether the prompt's direction is good news"
+},
+{
+"number": 111174,
+"tier": 2,
+"kind": "feature",
+"reason": "Adds Summary and Timeline tabs to summary observation pages showing chapter rail"
+},
+{
+"number": 127876,
+"tier": 3,
+"kind": "health",
+"reason": "Adds per-user quota on snapshot blob fetches for browser sessions, starting log-only"
+},
+{
+"number": 128419,
+"tier": 3,
+"kind": "feature",
+"reason": "Player fetches recording blocks directly from recording-api so browsers can reuse downloaded blocks"
+},
+{
+"number": 125108,
+"tier": 2,
+"kind": "chore",
+"reason": "Renames watch feed to Highlights across copy, API, MCP and events, with migration"
+},
+{
+"number": 126997,
+"tier": 2,
+"kind": "health",
+"reason": "Moves scanner scout templates to backend with endpoint and MCP tool, first of a stack"
+},
+{
+"number": 126999,
+"tier": 3,
+"kind": "feature",
+"reason": "Counts themes and groups from rank table and adds observation filters for scouts and MCP"
+},
+{
+"number": 133749,
+"tier": 3,
+"kind": "health",
+"reason": "Resolves HogQL group filters to keys and caps volume estimate reads, cutting costly sweep queries"
+},
+{
+"number": 114532,
+"tier": 3,
+"kind": "feature",
+"reason": "Adds dashboard-level compare-to-previous-period filter applying to every tile"
+},
+{
+"number": 134304,
+"tier": 2,
+"kind": "feature",
+"reason": "Persons modal titles show weekday and year outside the current year, removing ambiguity"
+},
+{
+"number": 120112,
+"tier": 3,
+"kind": "health",
+"reason": "Shrinks dashboard widget batch tool schemas so MCP agents stop loading per-type config copies"
+},
+{
+"number": 93110,
+"tier": 4,
+"kind": "fix",
+"reason": "Ends legacy-filters exception: insight API writes now require a query; blank insights rejected"
+},
+{
+"number": 141865,
+"tier": 2,
+"kind": "feature",
+"reason": "Ports action page to quill under today-rail-nav flag; last of actions port"
+},
+{
+"number": 82610,
+"tier": 3,
+"kind": "feature",
+"reason": "Records 30-day query usage per property, including SQL insights, for taxonomy cleanup"
+},
+{
+"number": 142937,
+"tier": 2,
+"kind": "feature",
+"reason": "Ports SQL variable edit page to quill under today-rail-nav flag"
+},
+{
+"number": 113703,
+"tier": 3,
+"kind": "feature",
+"reason": "Turns dashboard templates menu into manage templates, carried over from community fork PR"
+},
+{
+"number": 126189,
+"tier": 3,
+"kind": "feature",
+"reason": "Property definition page shows 30-day query count and saved-insight usage tiles"
+},
+{
+"number": 143132,
+"tier": 2,
+"kind": "feature",
+"reason": "Ports materialized columns page and assign-slot modal to quill under flag"
+},
+{
+"number": 99493,
+"tier": 3,
+"kind": "feature",
+"reason": "Notifies owners of insights whose action selector matching changed, explaining lower historical counts"
+},
+{
+"number": 141859,
+"tier": 2,
+"kind": "feature",
+"reason": "Ports actions list to quill table under today-rail-nav flag"
+},
+{
+"number": 143125,
+"tier": 2,
+"kind": "feature",
+"reason": "Ports annotations page to quill under today-rail-nav flag"
+},
+{
+"number": 124809,
+"tier": 3,
+"kind": "feature",
+"reason": "Event definition delete dialog offers also dropping the event so it stops returning"
+},
+{
+"number": 104025,
+"tier": 2,
+"kind": "enablement",
+"reason": "Declares response schemas for five group and person endpoints so generated client is typed"
+},
+{
+"number": 128730,
+"tier": 2,
+"kind": "health",
+"reason": "Adds team-scoped definition metadata tables so HogQL can query owner, verified, hidden fields"
+},
+{
+"number": 124827,
+"tier": 3,
+"kind": "feature",
+"reason": "Adds system.event_definitions and system.property_definitions HogQL tables for governance alerting"
+},
+{
+"number": 124718,
+"tier": 3,
+"kind": "feature",
+"reason": "MCP can read and set event definition owners, which writes previously dropped silently"
+},
+{
+"number": 128933,
+"tier": 2,
+"kind": "feature",
+"reason": "Empty data tables show column-aware sample rows, from community contribution"
+},
+{
+"number": 124810,
+"tier": 3,
+"kind": "feature",
+"reason": "Deletes event definitions after ingestion stops, avoiding recreation races"
+},
+{
+"number": 142639,
+"tier": 2,
+"kind": "health",
+"reason": "Moves insight tile placement into dashboards logic layer for isolation, no behavior change"
+},
+{
+"number": 128984,
+"tier": 3,
+"kind": "enablement",
+"reason": "Isolates actions backend behind facade so changes no longer run full Django suite"
+},
+{
+"number": 128967,
+"tier": 3,
+"kind": "enablement",
+"reason": "Isolates annotations backend behind facade, cutting CI scope for annotation changes"
+},
+{
+"number": 124134,
+"tier": 2,
+"kind": "health",
+"reason": "Moves frontend and MCP readers off legacy results action field ahead of its removal"
+},
+{
+"number": 115906,
+"tier": 3,
+"kind": "fix",
+"reason": "Experiment metric edits no longer drop fields like math_property_type, which corrupted session-property metrics"
+},
+{
+"number": 141077,
+"tier": 2,
+"kind": "health",
+"reason": "Moves dashboard widget OpenAPI serializers into presentation layer; schema unchanged"
+},
+{
+"number": 141952,
+"tier": 2,
+"kind": "health",
+"reason": "Dashboard view imports enums and limits via facade for isolation; one extra query"
+},
+{
+"number": 138487,
+"tier": 3,
+"kind": "feature",
+"reason": "Exposes six group management tools to MCP agents: list, find, create, set, delete properties"
+},
+{
+"number": 128940,
+"tier": 3,
+"kind": "enablement",
+"reason": "Adds event-definitions facade and moves first callers, reducing full-suite CI runs"
+},
+{
+"number": 115946,
+"tier": 3,
+"kind": "fix",
+"reason": "Core events and conversion goal pickers no longer drop fields, preventing silent metric changes"
+},
+{
+"number": 128911,
+"tier": 2,
+"kind": "health",
+"reason": "Adds dashboards facade and contracts; no callers moved, groundwork for isolation"
+},
+{
+"number": 126284,
+"tier": 2,
+"kind": "health",
+"reason": "Web app adds insights to dashboards via new endpoint, retiring deprecated dashboards list write"
+},
+{
+"number": 116803,
+"tier": 2,
+"kind": "health",
+"reason": "Frontend reads an insight's dashboards from tiles, unblocking removal of deprecated field"
+},
+{
+"number": 115882,
+"tier": 3,
+"kind": "fix",
+"reason": "Insight series editing preserves node fields like math_multiplier; API-built insights no longer change after UI edit"
+},
+{
+"number": 126129,
+"tier": 3,
+"kind": "health",
+"reason": "Drops legacy action and filter fields from insight results; breaking for API callers"
+},
+{
+"number": 142643,
+"tier": 2,
+"kind": "health",
+"reason": "Moves widget run and create into logic behind facade for dashboards isolation"
+},
+{
+"number": 128731,
+"tier": 3,
+"kind": "feature",
+"reason": "System definition tables expose description, owner, verified, hidden fields in SQL"
+},
+{
+"number": 140384,
+"tier": 2,
+"kind": "health",
+"reason": "Builds product default dashboard templates from the contract rather than unsaved model rows"
+},
+{
+"number": 128915,
+"tier": 2,
+"kind": "enablement",
+"reason": "Moves dashboards frontend files into product so edits queue behind fewer merge targets"
+},
+{
+"number": 116839,
+"tier": 2,
+"kind": "health",
+"reason": "Trends charts and tooltips label series from the query instead of legacy action field"
+},
+{
+"number": 116814,
+"tier": 2,
+"kind": "health",
+"reason": "Adds helper resolving trends result rows to query series, blocking removal of legacy field"
+},
+{
+"number": 126281,
+"tier": 3,
+"kind": "feature",
+"reason": "New add_insight endpoint places an existing insight on a dashboard and returns the tile"
+},
+{
+"number": 140403,
+"tier": 2,
+"kind": "health",
+"reason": "Feature flag usage dashboard built through dashboards facade; no user change"
+},
+{
+"number": 120253,
+"tier": 2,
+"kind": "health",
+"reason": "PostHog AI labels insight results from query series instead of legacy action field"
+},
+{
+"number": 142683,
+"tier": 2,
+"kind": "feature",
+"reason": "Ports core events page to quill under today-rail-nav flag"
+},
+{
+"number": 142684,
+"tier": 2,
+"kind": "feature",
+"reason": "Ports SQL variables list to quill under today-rail-nav flag"
+},
+{
+"number": 143116,
+"tier": 2,
+"kind": "feature",
+"reason": "Ports managed viewsets page to quill under today-rail-nav flag"
+},
+{
+"number": 127441,
+"tier": 2,
+"kind": "feature",
+"reason": "Insight result rows return series custom_name so API consumers can label series"
+},
+{
+"number": 141855,
+"tier": 2,
+"kind": "feature",
+"reason": "Ports revenue analytics page sections to quill under today-rail-nav flag"
+},
+{
+"number": 125303,
+"tier": 2,
+"kind": "feature",
+"reason": "Scouts can be granted permission to change event definition tags"
+},
+{
+"number": 141052,
+"tier": 3,
+"kind": "fix",
+"reason": "MCP insight updates keep unknown schema_ref keys, stopping loss of in-app settings"
+},
+{
+"number": 102965,
+"tier": 2,
+"kind": "feature",
+"reason": "Activity scene attaches open query as PostHog AI context"
+},
+{
+"number": 120987,
+"tier": 2,
+"kind": "feature",
+"reason": "Filters widget catalog by type, cutting about 46k characters per agent call"
+},
+{
+"number": 102964,
+"tier": 2,
+"kind": "feature",
+"reason": "PostHog AI change notice gains a keep option beside reject"
+},
+{
+"number": 97498,
+"tier": 2,
+"kind": "feature",
+"reason": "Funnel trends show conversion counts alongside percentages"
+},
+{
+"number": 130958,
+"tier": 2,
+"kind": "feature",
+"reason": "Labels event definitions scheduled for deletion so delete does not look failed"
+},
+{
+"number": 124719,
+"tier": 2,
+"kind": "feature",
+"reason": "Event definition owner shown and editable on event page"
+},
+{
+"number": 126190,
+"tier": 1,
+"kind": "chore",
+"reason": "Event page reuses shared usage section layout matching property page"
+},
+{
+"number": 120252,
+"tier": 2,
+"kind": "health",
+"reason": "Stickiness, lifecycle and heatmap rows emit top-level order, replacing legacy action identification"
+},
+{
+"number": 142681,
+"tier": 2,
+"kind": "feature",
+"reason": "Ports warehouse properties page to quill under today-rail-nav flag"
+},
+{
+"number": 140785,
+"tier": 3,
+"kind": "fix",
+"reason": "Formula breakdowns rank values across series, fixing 0% shown for values with events"
+},
+{
+"number": 96310,
+"tier": 3,
+"kind": "fix",
+"reason": "Rejects invalid breakdown_colors that crashed dashboard scene on every load"
+},
+{
+"number": 117039,
+"tier": 2,
+"kind": "fix",
+"reason": "Rejects uncompilable action step regexes upfront instead of generic 500 in insights"
+},
+{
+"number": 118393,
+"tier": 3,
+"kind": "fix",
+"reason": "Retention cohort breakdowns now filter by membership in 24h windows, fixing wrong results"
+},
+{
+"number": 103592,
+"tier": 2,
+"kind": "fix",
+"reason": "Unsaved filter edits like compare-to-previous carry into edit mode instead of being lost"
+},
+{
+"number": 119572,
+"tier": 3,
+"kind": "fix",
+"reason": "Persons modal timeline shows key properties and seekbar, previously empty from Trends clicks"
+},
+{
+"number": 120099,
+"tier": 3,
+"kind": "fix",
+"reason": "Routes widget setting edits away from dashboard-update, shrinking its schema for all MCP agents"
+},
+{
+"number": 100796,
+"tier": 3,
+"kind": "fix",
+"reason": "Cohort filters on warehouse series match via distinct_id, fixing 'Cannot parse uuid' failures"
+},
+{
+"number": 128914,
+"tier": 2,
+"kind": "health",
+"reason": "Moves GroupUsageMetricViewSet into customer_analytics for correct product ownership"
+},
+{
+"number": 120255,
+"tier": 2,
+"kind": "health",
+"reason": "CSV export names series from the query rather than legacy action field"
+},
+{
+"number": 96074,
+"tier": 3,
+"kind": "fix",
+"reason": "Stops legacy filter conversion on read; one old insight no longer 500s the insights list"
+},
+{
+"number": 126109,
+"tier": 3,
+"kind": "fix",
+"reason": "Funnel step series read from query, fixing mislabeled consecutive warehouse steps"
+},
+{
+"number": 141084,
+"tier": 2,
+"kind": "health",
+"reason": "Adds dashboard template contracts and facade functions for isolation groundwork"
+},
+{
+"number": 141085,
+"tier": 2,
+"kind": "health",
+"reason": "Serves dashboard templates through facade for isolation; no user change"
+},
+{
+"number": 130969,
+"tier": 4,
+"kind": "fix",
+"reason": "Applies property access control to group properties API; previously exposed hidden properties"
+},
+{
+"number": 126213,
+"tier": 2,
+"kind": "health",
+"reason": "Retention editor and template variables use series editor, advancing legacy filter removal"
+},
+{
+"number": 131872,
+"tier": 3,
+"kind": "fix",
+"reason": "Group property access rules match by group type and dot path, fixing over-hiding in activity log"
+},
+{
+"number": 132030,
+"tier": 3,
+"kind": "fix",
+"reason": "Fixes dashboard subscription AI summaries saying metric fell while quoting rising numbers"
+},
+{
+"number": 140402,
+"tier": 2,
+"kind": "health",
+"reason": "Group overview dashboard built through dashboards facade; no user change"
+},
+{
+"number": 126230,
+"tier": 2,
+"kind": "health",
+"reason": "CDP filter matchers use series picker, advancing legacy ActionFilter removal"
+},
+{
+"number": 106227,
+"tier": 3,
+"kind": "feature",
+"reason": "PostHog AI accepts file attachments such as screenshots, CSVs and logs"
+},
+{
+"number": 109155,
+"tier": 3,
+"kind": "feature",
+"reason": "Personal morning briefing on Today home page, showing each person's own reports"
+},
+{
+"number": 70683,
+"tier": 4,
+"kind": "feature",
+"reason": "Team and user default models for task agent runs, applied across all launching surfaces"
+},
+{
+"number": 128128,
+"tier": 3,
+"kind": "feature",
+"reason": "Unifies Slack onboarding into one per-person flow behind flag"
+},
+{
+"number": 141348,
+"tier": 3,
+"kind": "feature",
+"reason": "Fork Slack threads to a DM or channel through the Slack MCP"
+},
+{
+"number": 124196,
+"tier": 3,
+"kind": "feature",
+"reason": "Adds web setup page after Slack install to unblock workspace settings"
+},
+{
+"number": 110214,
+"tier": 2,
+"kind": "feature",
+"reason": "Today shows resolved and dismissed items distinctly, with progress and hover card"
+},
+{
+"number": 108250,
+"tier": 3,
+"kind": "feature",
+"reason": "Streams live progress plan in Slack agent replies while sandbox starts and works"
+},
+{
+"number": 84110,
+"tier": 2,
+"kind": "feature",
+"reason": "Desktop task composer uses team and user model preference"
+},
+{
+"number": 140283,
+"tier": 3,
+"kind": "feature",
+"reason": "Base layer for Slack web settings: models and API, enabling reaction settings"
+},
+{
+"number": 122538,
+"tier": 2,
+"kind": "feature",
+"reason": "Shows one private feature tip under Slack answers"
+},
+{
+"number": 114598,
+"tier": 3,
+"kind": "feature",
+"reason": "Slack app offers answers to untagged channel data questions"
+},
+{
+"number": 138653,
+"tier": 2,
+"kind": "feature",
+"reason": "Daily work focus opens with what moved in shared channels"
+},
+{
+"number": 97496,
+"tier": 2,
+"kind": "feature",
+"reason": "Repo routing rules UI in code access settings"
+},
+{
+"number": 103003,
+"tier": 2,
+"kind": "feature",
+"reason": "Refreshes Slack welcome messages and sends one on install"
+}
+]

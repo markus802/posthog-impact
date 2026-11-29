@@ -1,0 +1,8 @@
+[
+{"name":"Today navigation shell redesign","prs":[110696,111796,111958,113057,114019,114327,116203,116204,116205,116206,116207,117022,119568,120293,121114,138764,140381,141048,143219,135380,137589,119070,119071,129032,131768,133458,141834,119436],"outcome":"The app gets a new rail, top bar, scene menus and panes behind flags, reshaping navigation for all products.","reach":4,"significance":4,"difficulty":3},
+{"name":"Today side panels rebuilt in Quill","prs":[119072,119074,119075,119076,119077,119078,125149,119010,119035,133512],"outcome":"AI, support, access control and activity panels are rebuilt on Quill and dock or float beside scenes.","reach":4,"significance":3,"difficulty":2},
+{"name":"Command K smart search","prs":[112700,114347,117565,131009,109000],"outcome":"Users search objects with chips, filters and ask-AI fallback from a new command palette.","reach":4,"significance":3,"difficulty":3},
+{"name":"Quill design system components","prs":[97022,101175,108289,119052,119635,119617,128617,128813,133218,139466,143613,127865],"outcome":"Engineers get reusable Quill primitives: tables with resizable columns, filter menus, credenza dialogs and toasts.","reach":4,"significance":3,"difficulty":3},
+{"name":"Desktop app onboarding and navigation","prs":[96423,96460,98441,99397,105267,105727,123077,99577],"outcome":"Desktop app gains guided GitHub setup, Quill onboarding, labeled nav rail and repo combobox.","reach":2,"significance":3,"difficulty":2},
+{"name":"PostHog AI chat in Quill","prs":[109084,122022,125170,130210,135356],"outcome":"The PostHog AI chat thread renders in Quill with linked context chips and usage tracking.","reach":3,"significance":3,"difficulty":2}
+]

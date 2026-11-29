@@ -1,0 +1,108 @@
+[
+ {
+  "name": "Replay vision highlights feed from embeddings",
+  "prs": [
+   122748,
+   122766,
+   122779,
+   123233,
+   123676,
+   123809,
+   123935,
+   123810,
+   123987,
+   125108,
+   125282,
+   125980,
+   125981,
+   126999,
+   126657
+  ],
+  "outcome": "Users get a ranked highlights feed and themes of sessions built from observation embeddings.",
+  "reach": 3,
+  "significance": 4,
+  "difficulty": 4
+ },
+ {
+  "name": "Replay vision scanners rebuilt and legacy actions retired",
+  "prs": [
+   90182,
+   92983,
+   105563,
+   105826,
+   106247,
+   119416,
+   111312,
+   113322,
+   113767,
+   94070,
+   107372
+  ],
+  "outcome": "Legacy vision actions migrated to scanners and scouts, with a reworked UI and MCP tools.",
+  "reach": 3,
+  "significance": 4,
+  "difficulty": 4
+ },
+ {
+  "name": "Replay vision credits, free scanners and sweep efficiency",
+  "prs": [
+   116148,
+   116150,
+   116154,
+   134663,
+   137845,
+   133749,
+   133750,
+   133751,
+   125401
+  ],
+  "outcome": "Scanner spending is exact against credit limits and sweeps prioritize yield.",
+  "reach": 3,
+  "significance": 3,
+  "difficulty": 3
+ },
+ {
+  "name": "Replay vision workflow steps and scan requests",
+  "prs": [
+   115239,
+   115240,
+   115241,
+   118382,
+   113768,
+   115063
+  ],
+  "outcome": "Workflows can scan a triggering session with replay vision and announce completed scans.",
+  "reach": 2,
+  "significance": 3,
+  "difficulty": 3
+ },
+ {
+  "name": "Customer S3 recording export and direct block fetching",
+  "prs": [
+   139397,
+   139598,
+   120179,
+   127876,
+   128265,
+   128419,
+   140327
+  ],
+  "outcome": "Customers can export recordings to their own S3 bucket and players fetch blocks directly.",
+  "reach": 3,
+  "significance": 4,
+  "difficulty": 4
+ },
+ {
+  "name": "Removed legacy replay relevance scoring",
+  "prs": [
+   135812,
+   135823,
+   135831,
+   135833
+  ],
+  "outcome": "Retired the relevance sort, scoring sweeps and session_replay_features tables from ingestion to ClickHouse.",
+  "reach": 2,
+  "significance": 2,
+  "difficulty": 3
+ }
+]

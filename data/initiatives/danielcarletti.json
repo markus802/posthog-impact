@@ -1,0 +1,128 @@
+[
+ {
+  "name": "Replaced legacy CDC with buffered CDC and history tables",
+  "prs": [
+   91006,
+   104738,
+   105139,
+   105912,
+   106952,
+   125126,
+   128450,
+   137233,
+   123551,
+   137270,
+   130435,
+   140692,
+   142235,
+   116583
+  ],
+  "outcome": "Postgres CDC runs on a buffered pipeline with SCD2 history tables, billing cutoffs and lag metrics.",
+  "reach": 3,
+  "significance": 4,
+  "difficulty": 5
+ },
+ {
+  "name": "Fivetran migration tooling for warehouse sources",
+  "prs": [
+   122876,
+   122877,
+   122880,
+   122883,
+   122884,
+   122887,
+   128586,
+   126033
+  ],
+  "outcome": "Customers can import Fivetran connections into PostHog sources, including agent-driven migration.",
+  "reach": 3,
+  "significance": 4,
+  "difficulty": 3
+ },
+ {
+  "name": "Sync reliability and incremental sync intelligence",
+  "prs": [
+   86729,
+   101691,
+   94510,
+   120595,
+   120420,
+   106146,
+   109171,
+   131172,
+   132731,
+   135527,
+   134008,
+   134584,
+   132917
+  ],
+  "outcome": "Syncs finish more reliably and incremental fields are suggested automatically, with scheduled full refreshes.",
+  "reach": 3,
+  "significance": 3,
+  "difficulty": 4
+ },
+ {
+  "name": "AWS IAM role connections for warehouse sources",
+  "prs": [
+   123666,
+   123667,
+   123716,
+   123717,
+   123729,
+   129471
+  ],
+  "outcome": "Over twenty AWS sources can connect through IAM roles instead of static keys.",
+  "reach": 3,
+  "significance": 3,
+  "difficulty": 2
+ },
+ {
+  "name": "Security and governance for warehouse data",
+  "prs": [
+   116589,
+   125078,
+   116576,
+   116593,
+   130448
+  ],
+  "outcome": "Warehouse columns can be masked, sensitive ones flagged, TLS verified and access changes audited.",
+  "reach": 3,
+  "significance": 3,
+  "difficulty": 3
+ },
+ {
+  "name": "Added many new warehouse source connectors",
+  "prs": [
+   118204,
+   118231,
+   118145,
+   118141,
+   118148,
+   118170,
+   118169,
+   118185,
+   118196,
+   118150,
+   118162,
+   118177,
+   118183,
+   118233,
+   118143,
+   118198,
+   118147,
+   118179,
+   118121,
+   118144,
+   118158,
+   118213,
+   109374,
+   113777,
+   113880,
+   110280
+  ],
+  "outcome": "Dozens of new data sources available for import into the warehouse.",
+  "reach": 3,
+  "significance": 2,
+  "difficulty": 2
+ }
+]

@@ -54,36 +54,75 @@ export interface Rating {
   reason: string;
 }
 
-export type Pillar = "shipped" | "enablement" | "breadth";
+// ---------- v2 ----------
+
+/** data/reviews_extra.json: review timing + inline comment counts per PR. */
+export type ReviewsExtra = Record<number, {
+  createdAt: string;
+  reviews: { author: string | null; state: string; at: string | null; comments: number }[];
+}>;
+
+export type Kind = "feature" | "fix" | "health" | "enablement" | "chore";
+
+/** Rating v2 adds a kind tag. */
+export interface RatingV2 extends Rating { kind: Kind }
+
+/** LLM-grouped delivered initiative (data/initiatives/<login>.json). */
+export interface Initiative {
+  name: string;
+  prs: number[];
+  outcome: string;
+  reach: number;        // 1-5: internal only ... all customers
+  significance: number; // 1-5: incremental ... new capability
+  difficulty: number;   // 1-5: routine ... hard/strategic
+}
+
+export type Lens = "outcomes" | "hard" | "multiplier" | "health";
 
 export interface TopPR {
-  n: number; t: string; u: string; tier: Tier; why: string; area: string; d: string; churn: number;
+  n: number; t: string; u: string; tier: Tier; kind: Kind | "unrated"; why: string; area: string; d: string; churn: number; sd: boolean;
 }
 
 export interface TopReview {
-  n: number; t: string; u: string; tier: Tier; author: string | null; subst: boolean;
+  n: number; t: string; u: string; tier: Tier; author: string | null; comments: number;
+}
+
+export interface ScoredInitiative extends Initiative {
+  value: number;            // reach x significance (x self-driving factor)
+  links: { n: number; t: string; u: string }[];
 }
 
 export interface Person {
   login: string;
   prs: number;
+  rated: number;
   tiers: Record<string, number>;
-  shipped: number;
-  major_pts: number;
-  small_pts: number;
-  enablement: number;
-  breadth: number;
+  kinds: Record<string, number>;
   areas: [string, number][];
-  reviews: number;
-  substantive_reviews: number;
-  bot_pr_reviews: number;
-  unrated: number;
+  initiatives: ScoredInitiative[];
+  // Multiplier evidence
+  reviews: number;              // distinct PRs reviewed (others')
+  review_comments: number;      // inline comments left on others' PRs
+  authors_helped: number;
+  agent_pr_reviews: number;
+  median_unblock_h: number | null;
+  top_author: string | null;     // whose PRs they review most
+  top_author_share: number;      // share of their reviews on that one author
+  enablement_prs: number;
+  // Health evidence
+  health_prs: number;
+  weeks_active: number;         // of WEEKS
+  reverted: number;
+  self_driving: number;
+  // Sub-scores and lenses (0-100)
+  sub: Record<string, number>;
+  lenses: Record<Lens, number>;
+  score: number;
+  value_rank: number;
+  count_rank: number;
+  overlooked: string | null;
   top_prs: TopPR[];
   top_reviews: TopReview[];
-  shipped_n: number;
-  enablement_n: number;
-  breadth_n: number;
-  score: number;
 }
 
 /** site/data.json */
@@ -92,9 +131,9 @@ export interface Dashboard {
   from: string;
   to: string;
   fetchedAt: string;
-  totals: { prs: number; human_prs: number; bot_prs: number; authors: number; rated: number; candidates: number };
-  weights: Record<Pillar, number>;
+  weeks: number;
+  totals: { prs: number; human_prs: number; bot_prs: number; authors: number; rated: number; candidates: number; initiatives: number };
+  weights: Record<Lens, number>;
   tier_points: Record<Tier, number>;
-  small_k: number;
   people: Person[];
 }

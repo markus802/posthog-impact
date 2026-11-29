@@ -1,602 +1,722 @@
 [
- {
-  "number": 106952,
-  "tier": 3,
-  "reason": "Stops CDC buffering after 14 days over billing limit, avoiding unrecoverable data loss"
- },
- {
-  "number": 116583,
-  "tier": 3,
-  "reason": "Hides internal CDC bookkeeping columns on history tables users query"
- },
- {
-  "number": 129471,
-  "tier": 2,
-  "reason": "Adds role-only AWS setup modal for warehouse sources with narrower permissions"
- },
- {
-  "number": 118147,
-  "tier": 3,
-  "reason": "New Amazon Selling Partner warehouse source for orders, payouts, stock"
- },
- {
-  "number": 118179,
-  "tier": 2,
-  "reason": "Adds Vendor Central report tables to existing Amazon Selling Partner source"
- },
- {
-  "number": 122877,
-  "tier": 3,
-  "reason": "Fivetran migration planner classifies each connection as as-is, caveats or unsupported"
- },
- {
-  "number": 110280,
-  "tier": 2,
-  "reason": "Singular warehouse source syncing four campaign cost and attribution tables"
- },
- {
-  "number": 118145,
-  "tier": 2,
-  "reason": "Azure Cosmos DB warehouse source following established connector pattern"
- },
- {
-  "number": 122829,
-  "tier": 3,
-  "reason": "MCP tools let agents set up warehouse destinations end to end"
- },
- {
-  "number": 118204,
-  "tier": 2,
-  "reason": "bol.com Retailer alpha warehouse source following connector pattern"
- },
- {
-  "number": 132917,
-  "tier": 2,
-  "reason": "Groups keyed sync methods in the sync method form UI"
- },
- {
-  "number": 92983,
-  "tier": 3,
-  "reason": "Removes legacy vision actions system after prod migration completed"
- },
- {
-  "number": 111311,
-  "tier": 3,
-  "reason": "Removes scanner calibration and prompt suggestions loop in Replay Vision"
- },
- {
-  "number": 135833,
-  "tier": 2,
-  "reason": "Migration dropping retired session_replay_features ClickHouse tables and Kafka consumers"
- },
- {
-  "number": 106247,
-  "tier": 3,
-  "reason": "Exposes 29 Replay Vision operations as MCP tools for agents"
- },
- {
-  "number": 135823,
-  "tier": 3,
-  "reason": "Deletes retired surfacing score sweeps and HogQL exposure"
- },
- {
-  "number": 123987,
-  "tier": 3,
-  "reason": "Highlights feed ranks on embeddings only, retiring two old rankers"
- },
- {
-  "number": 105563,
-  "tier": 3,
-  "reason": "Reworks Replay Vision scanner page with status strip and fewer tabs"
- },
- {
-  "number": 119416,
-  "tier": 3,
-  "reason": "Removes legacy scanner creation flow after goal-flow experiment won"
- },
- {
-  "number": 135831,
-  "tier": 3,
-  "reason": "Replay ingestion stops computing and writing per-session ML features"
- },
- {
-  "number": 94070,
-  "tier": 3,
-  "reason": "Single-turn summaries cut LLM cost; search embeds title and summary"
- },
- {
-  "number": 139397,
-  "tier": 4,
-  "reason": "New workflow exporting stored recordings to customer S3 with quoting for retention needs"
- },
- {
-  "number": 93145,
-  "tier": 3,
-  "reason": "Redesigns usage tab and fixes wrong cost projections shown to users"
- },
- {
-  "number": 90182,
-  "tier": 3,
-  "reason": "Migrates legacy vision alerts and digests onto alerts and scouts"
- },
- {
-  "number": 135812,
-  "tier": 3,
-  "reason": "Removes relevance sort and filter from recordings list as scoring retires"
- },
- {
-  "number": 107548,
-  "tier": 3,
-  "reason": "Builds frozen labeled benchmark to measure Replay Vision quality"
- },
- {
-  "number": 113767,
-  "tier": 3,
-  "reason": "Scan requests endpoint lets backend services trigger scans with idempotency"
- },
- {
-  "number": 110752,
-  "tier": 3,
-  "reason": "Shows summary chapters as breakdown rail in replay player sidebar"
- },
- {
-  "number": 102670,
-  "tier": 3,
-  "reason": "Stores and shows the frame each observation found as thumbnail"
- },
- {
-  "number": 105826,
-  "tier": 3,
-  "reason": "Reworks observation page to show recording evidence and verdict prominently"
- },
- {
-  "number": 126657,
-  "tier": 3,
-  "reason": "Exposes recurring themes and groups through API and MCP"
- },
- {
-  "number": 122748,
-  "tier": 3,
-  "reason": "Adds embedding-based ranker for the what-to-watch feed"
- },
- {
-  "number": 111312,
-  "tier": 3,
-  "reason": "Learns hidden scanner rules automatically from observation ratings"
- },
- {
-  "number": 123810,
-  "tier": 2,
-  "reason": "Search suggestions served from themes instead of scheduled LLM job"
- },
- {
-  "number": 109243,
-  "tier": 3,
-  "reason": "Backend chapters with frames break summaries into structured breakdown"
- },
- {
-  "number": 123809,
-  "tier": 3,
-  "reason": "Clusters observations into feed groups and search themes via embeddings"
- },
- {
-  "number": 108268,
-  "tier": 2,
-  "reason": "Leads observations with condensed prompt question instead of raw prompt"
- },
- {
-  "number": 115063,
-  "tier": 3,
-  "reason": "Offers one-click dashboard of scanner observation events"
- },
- {
-  "number": 115240,
-  "tier": 3,
-  "reason": "Backend endpoint for workflow step scanning the triggering session"
- },
- {
-  "number": 127077,
-  "tier": 3,
-  "reason": "Explains why scanners have nothing to scan with banners and statuses"
- },
- {
-  "number": 113322,
-  "tier": 3,
-  "reason": "Cuts scan cost with one lookup round instead of tool loop"
- },
- {
-  "number": 101920,
-  "tier": 3,
-  "reason": "Scanners can look up failed and slow network requests for diagnosis"
- },
- {
-  "number": 125981,
-  "tier": 3,
-  "reason": "Highlight feed served from stored builds, avoiding tens-of-seconds cold loads"
- },
- {
-  "number": 116154,
-  "tier": 2,
-  "reason": "Offers free-only scanners in goal flow and settings UI"
- },
- {
-  "number": 128265,
-  "tier": 3,
-  "reason": "recording-api serves encrypted blocks by opaque ref for browser caching"
- },
- {
-  "number": 133750,
-  "tier": 3,
-  "reason": "Sweeps scanners by yield and pauses unrunnable ones to cut cost"
- },
- {
-  "number": 125980,
-  "tier": 2,
-  "reason": "Stores narrow observation rank rows to speed highlights loading"
- },
- {
-  "number": 133751,
-  "tier": 2,
-  "reason": "Folds sweep and apply steps into fewer billed Temporal activities"
- },
- {
-  "number": 126988,
-  "tier": 2,
-  "reason": "Template-derived scouts follow later template text edits"
- },
- {
-  "number": 122766,
-  "tier": 2,
-  "reason": "Pages the what-to-watch feed and decays picks per impression"
- },
- {
-  "number": 134663,
-  "tier": 2,
-  "reason": "Free-only scanners stop when free credits run out"
- },
- {
-  "number": 135770,
-  "tier": 2,
-  "reason": "Removes scanner sampling modes as surfacing score is dropped"
- },
- {
-  "number": 137845,
-  "tier": 3,
-  "reason": "Credit limit and free tier read from billing per org"
- },
- {
-  "number": 115239,
-  "tier": 2,
-  "reason": "Workflow scan steps get daily limits and consistent result shape"
- },
- {
-  "number": 124602,
-  "tier": 2,
-  "reason": "Batches semantics assignment so backfill runs across all teams"
- },
- {
-  "number": 118064,
-  "tier": 2,
-  "reason": "Adds ranking telemetry and Not useful feedback on feed cards"
- },
- {
-  "number": 123247,
-  "tier": 2,
-  "reason": "Small WebP-ready thumbnail copies speed list views"
- },
- {
-  "number": 109781,
-  "tier": 2,
-  "reason": "Goal flow with one-click starting points for scanner creation"
- },
- {
-  "number": 122779,
-  "tier": 2,
-  "reason": "Lays out feed cards as posts with reason up front"
- },
- {
-  "number": 125282,
-  "tier": 2,
-  "reason": "Highlights grid layout and feed kind filter"
- },
- {
-  "number": 118552,
-  "tier": 2,
-  "reason": "Goal flow drafts experiment-type scanners instead of legacy ones"
- },
- {
-  "number": 116150,
-  "tier": 3,
-  "reason": "Free-only scanners guaranteed never to add to the bill"
- },
- {
-  "number": 139396,
-  "tier": 2,
-  "reason": "File playback opens raw .phrec recording exports"
- },
- {
-  "number": 113768,
-  "tier": 2,
-  "reason": "Completed scan requests announced to webhook and Slack destinations"
- },
- {
-  "number": 118382,
-  "tier": 2,
-  "reason": "Adds replay vision workflow templates and agent docs"
- },
- {
-  "number": 139598,
-  "tier": 2,
-  "reason": "Recording export can target sessions matched by a saved filter"
- },
- {
-  "number": 105099,
-  "tier": 2,
-  "reason": "Thumbnails render on main rasterizer, removing dedicated media worker"
- },
- {
-  "number": 107428,
-  "tier": 2,
-  "reason": "Generates search suggestions up front for every scanner and team"
- },
- {
-  "number": 103698,
-  "tier": 2,
-  "reason": "Backfill sweep fills missing observation posters"
- },
- {
-  "number": 110757,
-  "tier": 2,
-  "reason": "Adds root cause and weekly themes scout templates"
- },
- {
-  "number": 107372,
-  "tier": 3,
-  "reason": "Reranks observation search with decision model for more relevant results"
- },
- {
-  "number": 123676,
-  "tier": 2,
-  "reason": "Lists similar sessions under a highlight card"
- },
- {
-  "number": 132344,
-  "tier": 2,
-  "reason": "Player bars filled with blurred recording edge colors"
- },
- {
-  "number": 125401,
-  "tier": 3,
-  "reason": "Routes every Gemini call through AI gateway for billing and rate limits"
- },
- {
-  "number": 102525,
-  "tier": 2,
-  "reason": "Links observations to inbox reports their signals raised"
- },
- {
-  "number": 140327,
-  "tier": 2,
-  "reason": "Toolbox pods read recording blocks with read-only staff tokens"
- },
- {
-  "number": 120179,
-  "tier": 3,
-  "reason": "Temporal workflow copies recordings between teams with per-session encryption"
- },
- {
-  "number": 115241,
-  "tier": 2,
-  "reason": "Workflow editor gets AI section and Replay Vision step"
- },
- {
-  "number": 123221,
-  "tier": 1,
-  "reason": "Tidies what-to-watch empty states and scope tabs copy"
- },
- {
-  "number": 138631,
-  "tier": 2,
-  "reason": "Persons modal player advances to next recording"
- },
- {
-  "number": 116148,
-  "tier": 3,
-  "reason": "Org credit limit made exact under concurrent scans, preventing overspend"
- },
- {
-  "number": 123935,
-  "tier": 2,
-  "reason": "Stores anchor similarities for future per-viewer feed scoring"
- },
- {
-  "number": 123233,
-  "tier": 2,
-  "reason": "Feed picks rows over whole window instead of newest 1,000"
- },
- {
-  "number": 112900,
-  "tier": 2,
-  "reason": "Colors verdicts and scores by prompt valence"
- },
- {
-  "number": 111174,
-  "tier": 2,
-  "reason": "Adds Timeline tab to summary observation page"
- },
- {
-  "number": 127876,
-  "tier": 3,
-  "reason": "Per-user quota on snapshot blob fetches, log-only initially"
- },
- {
-  "number": 128419,
-  "tier": 3,
-  "reason": "Player fetches recording blocks directly with caching, avoiding repeated downloads"
- },
- {
-  "number": 125108,
-  "tier": 2,
-  "reason": "Renames watch feed to highlights across code and API"
- },
- {
-  "number": 126997,
-  "tier": 2,
-  "reason": "Moves scout templates to backend endpoint and MCP tool"
- },
- {
-  "number": 126999,
-  "tier": 2,
-  "reason": "Backend theme and group counts plus observation filters"
- },
- {
-  "number": 133749,
-  "tier": 3,
-  "reason": "Resolves HogQL group filters to keys, cutting costly sweep reads"
- },
- {
-  "number": 136633,
-  "tier": 3,
-  "reason": "Trends series can be assigned to shared left and right axes"
- },
- {
-  "number": 139615,
-  "tier": 3,
-  "reason": "SQL editor results can be saved as static cohort"
- },
- {
-  "number": 94104,
-  "tier": 3,
-  "reason": "Reusable notebook widget catalog with shared versions and demo data"
- },
- {
-  "number": 137289,
-  "tier": 4,
-  "reason": "New notebook app builder with draft/publish layouts, widgets, inputs and AI"
- },
- {
-  "number": 102878,
-  "tier": 4,
-  "reason": "Persistent in-page Linux terminal behind flag, new product surface"
- },
- {
-  "number": 91533,
-  "tier": 3,
-  "reason": "Durable generated-widget backend with versioning and automated security review"
- },
- {
-  "number": 108813,
-  "tier": 3,
-  "reason": "Jupyter-style mode for notebook Python and SQL cells behind flag"
- },
- {
-  "number": 91535,
-  "tier": 3,
-  "reason": "Notebook authors can generate, regenerate and run interactive widgets"
- },
- {
-  "number": 104852,
-  "tier": 3,
-  "reason": "Saved notebook widgets on dashboards with persisted results"
- },
- {
-  "number": 108850,
-  "tier": 3,
-  "reason": "BI mode reworked into worksheet layout with pill shelves and chart picker"
- },
- {
-  "number": 138801,
-  "tier": 2,
-  "reason": "Notebook app widgets refresh with runs; SQL widgets page cached results"
- },
- {
-  "number": 113191,
-  "tier": 3,
-  "reason": "BI worksheet library with history and result filters"
- },
- {
-  "number": 123411,
-  "tier": 3,
-  "reason": "Universal result context menu on dashboards for exploration actions"
- },
- {
-  "number": 124918,
-  "tier": 3,
-  "reason": "Dashboard insights can be filtered by clicked chart result"
- },
- {
-  "number": 108065,
-  "tier": 2,
-  "reason": "Experiment using Jev to autodetect SQL chart configuration"
- },
- {
-  "number": 112172,
-  "tier": 3,
-  "reason": "BI table calculations, totals and Top N breakdowns"
- },
- {
-  "number": 106730,
-  "tier": 2,
-  "reason": "Starred apps save without blocking; Jev app suggestions"
- },
- {
-  "number": 123561,
-  "tier": 2,
-  "reason": "BI worksheets filter dashboard by selected results"
- },
- {
-  "number": 113377,
-  "tier": 3,
-  "reason": "BI hierarchical pivots and time-series comparisons"
- },
- {
-  "number": 113476,
-  "tier": 1,
-  "reason": "Doom deathmatch over WebRTC in the in-app terminal"
- },
- {
-  "number": 118626,
-  "tier": 2,
-  "reason": "BI worksheet editing and chart customization polish"
- },
- {
-  "number": 104714,
-  "tier": 2,
-  "reason": "Gates new Apps/Files navigation behind simple-sidepanel flag"
- },
- {
-  "number": 111994,
-  "tier": 3,
-  "reason": "Splits Business Intelligence into own product scene at /bi"
- },
- {
-  "number": 91534,
-  "tier": 3,
-  "reason": "Browser runtime with trust gate for generated notebook widgets"
- },
- {
-  "number": 113455,
-  "tier": 2,
-  "reason": "Extends BI comparisons with local groups, bins, searchable filters"
- },
- {
-  "number": 117112,
-  "tier": 2,
-  "reason": "Persists BI worksheet aliases, labels and hierarchy paths"
- },
- {
-  "number": 112174,
-  "tier": 3,
-  "reason": "Drill-down from BI results with quick period comparison"
- },
- {
-  "number": 115588,
-  "tier": 2,
-  "reason": "Reusable BI hierarchies with next-level drill-down"
- },
- {
-  "number": 105315,
-  "tier": 2,
-  "reason": "Connects browser terminal Pi harness to PostHog AI"
- }
+{
+"number": 110638,
+"tier": 2,
+"kind": "feature",
+"reason": "Lineage graph nodes can be dragged behind a flag to untangle overlapping tables"
+},
+{
+"number": 121724,
+"tier": 3,
+"kind": "feature",
+"reason": "Daily materialized-view failure email grouped into new, ongoing and action sections"
+},
+{
+"number": 124534,
+"tier": 3,
+"kind": "feature",
+"reason": "SQL table insights get per-column descriptions shown via header tooltip button"
+},
+{
+"number": 131319,
+"tier": 2,
+"kind": "enablement",
+"reason": "Staff management command checks Trino compile status of all models at once"
+},
+{
+"number": 133413,
+"tier": 2,
+"kind": "enablement",
+"reason": "Trino compile check can be started from admin console instead of pod shell"
+},
+{
+"number": 96688,
+"tier": 3,
+"kind": "feature",
+"reason": "Agents can ship helper modules and data files to Streamlit apps via MCP"
+},
+{
+"number": 132408,
+"tier": 3,
+"kind": "feature",
+"reason": "NodeSubscription table records watchers of DAG nodes for failure notifications"
+},
+{
+"number": 129114,
+"tier": 2,
+"kind": "feature",
+"reason": "Endpoint system table auto-joins current version fields, removing explicit join"
+},
+{
+"number": 124837,
+"tier": 3,
+"kind": "health",
+"reason": "Lineage graph loads on 1,500-node projects; layout moved off main thread"
+},
+{
+"number": 109316,
+"tier": 2,
+"kind": "feature",
+"reason": "HogQL promptJev renamed to jev(), default decision model changed"
+},
+{
+"number": 126362,
+"tier": 3,
+"kind": "feature",
+"reason": "Raw hosted Trino queries can now be saved as views in SQL editor"
+},
+{
+"number": 110759,
+"tier": 3,
+"kind": "feature",
+"reason": "Compare-mode Trends endpoints can be materialized behind a flag"
+},
+{
+"number": 121112,
+"tier": 2,
+"kind": "enablement",
+"reason": "Staff command clears node suspensions earned by infra failures"
+},
+{
+"number": 109416,
+"tier": 3,
+"kind": "feature",
+"reason": "New HogQL decide() lets SQL users pick the LLM classifier model"
+},
+{
+"number": 111722,
+"tier": 3,
+"kind": "feature",
+"reason": "Models calling jev() can now be materialized via the query executor"
+},
+{
+"number": 126202,
+"tier": 3,
+"kind": "feature",
+"reason": "MCP view-resume tool resumes suspended views per engine"
+},
+{
+"number": 132838,
+"tier": 2,
+"kind": "feature",
+"reason": "Watch and unwatch endpoints for data modeling nodes, second PR of stack"
+},
+{
+"number": 126456,
+"tier": 2,
+"kind": "feature",
+"reason": "Sidebar lists raw Trino views only under hosted Trino"
+},
+{
+"number": 129119,
+"tier": 2,
+"kind": "feature",
+"reason": "SQL editor sidebar caps table categories at 15 with Show all"
+},
+{
+"number": 101785,
+"tier": 2,
+"kind": "health",
+"reason": "Endpoint version stamped on model node, replacing regex name parsing in UI"
+},
+{
+"number": 115957,
+"tier": 2,
+"kind": "feature",
+"reason": "See lineage added to SQL editor sidebar row menu"
+},
+{
+"number": 121173,
+"tier": 3,
+"kind": "health",
+"reason": "Trino materialization jobs record bytes read, making per-model cost visible"
+},
+{
+"number": 137906,
+"tier": 2,
+"kind": "feature",
+"reason": "SQL editor sidebar shows loading skeletons instead of bare spinner"
+},
+{
+"number": 131627,
+"tier": 2,
+"kind": "enablement",
+"reason": "Trino compile check streams results per model and supports resume"
+},
+{
+"number": 121229,
+"tier": 3,
+"kind": "health",
+"reason": "Endpoint 429 refusals counted by reason with per-team event for visibility"
+},
+{
+"number": 121172,
+"tier": 2,
+"kind": "feature",
+"reason": "SQL editor separates total query time from database time"
+},
+{
+"number": 114400,
+"tier": 3,
+"kind": "feature",
+"reason": "Global search now finds saved views and endpoints"
+},
+{
+"number": 122016,
+"tier": 3,
+"kind": "feature",
+"reason": "Teams get in-app and email notice when a materialized view is suspended"
+},
+{
+"number": 130307,
+"tier": 2,
+"kind": "feature",
+"reason": "Trino printer maps JSONExtractKeysAndValues to native fork functions"
+},
+{
+"number": 121148,
+"tier": 2,
+"kind": "health",
+"reason": "Data modeling run metrics labelled by tier, run mode, error class"
+},
+{
+"number": 101024,
+"tier": 3,
+"kind": "health",
+"reason": "Queries tagged with saved queries they read to detect unused view chains"
+},
+{
+"number": 91622,
+"tier": 2,
+"kind": "feature",
+"reason": "Desktop Cmd+K gains a New space action"
+},
+{
+"number": 139519,
+"tier": 2,
+"kind": "health",
+"reason": "Endpoint queries tagged with execution id; run logs enriched"
+},
+{
+"number": 118491,
+"tier": 2,
+"kind": "health",
+"reason": "Node metrics labelled by engine; Trino shadow starts counted for alerting"
+},
+{
+"number": 113194,
+"tier": 2,
+"kind": "health",
+"reason": "Counts saved views shadowed by same-named warehouse tables"
+},
+{
+"number": 138950,
+"tier": 1,
+"kind": "chore",
+"reason": "Easter-egg cheat code now works when typed into text fields"
+},
+{
+"number": 131754,
+"tier": 2,
+"kind": "feature",
+"reason": "HogQL suggests today() for bare names; adds CASE WHEN snippet"
+},
+{
+"number": 119531,
+"tier": 2,
+"kind": "feature",
+"reason": "Node detail query tab collapses columns by default, query box larger"
+},
+{
+"number": 97292,
+"tier": 2,
+"kind": "fix",
+"reason": "Failed manual Sync now runs always send in-app notification"
+},
+{
+"number": 114714,
+"tier": 2,
+"kind": "feature",
+"reason": "Lineage node dragging enabled for everyone; flag removed"
+},
+{
+"number": 102889,
+"tier": 2,
+"kind": "feature",
+"reason": "Node detail columns table paginated at 10 per page"
+},
+{
+"number": 109877,
+"tier": 1,
+"kind": "chore",
+"reason": "jev row and decision limits moved into settings"
+},
+{
+"number": 109341,
+"tier": 2,
+"kind": "fix",
+"reason": "jev fails with clear message when team is out of AI credits"
+},
+{
+"number": 129127,
+"tier": 2,
+"kind": "feature",
+"reason": "cityHash64 compiles to Trino fork function, unblocking models on Trino"
+},
+{
+"number": 98276,
+"tier": 2,
+"kind": "health",
+"reason": "Jobs record why an incremental run rebuilt the whole table"
+},
+{
+"number": 104690,
+"tier": 3,
+"kind": "feature",
+"reason": "Wizard run tasks stream into the global sync widget"
+},
+{
+"number": 99479,
+"tier": 3,
+"kind": "enablement",
+"reason": "GitHub webhook PR attribution made shared so other products reuse it"
+},
+{
+"number": 123627,
+"tier": 3,
+"kind": "health",
+"reason": "Removes legacy wizard sync widgets and session frontend code"
+},
+{
+"number": 91822,
+"tier": 3,
+"kind": "feature",
+"reason": "Registers cloud Wizard run APIs with project scoping and reconciliation"
+},
+{
+"number": 91821,
+"tier": 4,
+"kind": "feature",
+"reason": "Isolated sandbox worker executes Wizard cloud runs and publishes signed PRs"
+},
+{
+"number": 89523,
+"tier": 4,
+"kind": "feature",
+"reason": "New Wizard runs interface to start cloud setup runs and inspect diffs"
+},
+{
+"number": 126499,
+"tier": 3,
+"kind": "feature",
+"reason": "Setup runs persist and display inside onboarding across reloads"
+},
+{
+"number": 91820,
+"tier": 3,
+"kind": "feature",
+"reason": "Durable run records and diff storage let cloud Wizard recover from failures"
+},
+{
+"number": 98678,
+"tier": 2,
+"kind": "feature",
+"reason": "Wizard runs UI rebuilt with Quill components, clickable accessible rows"
+},
+{
+"number": 126579,
+"tier": 2,
+"kind": "feature",
+"reason": "Persistent sidebar run state with dismissals for Wizard runs"
+},
+{
+"number": 85921,
+"tier": 3,
+"kind": "feature",
+"reason": "Run registry foundation: program snapshots stored per Wizard run"
+},
+{
+"number": 126677,
+"tier": 3,
+"kind": "feature",
+"reason": "Onboarding restores cloud run option 'Open a pull request'"
+},
+{
+"number": 125726,
+"tier": 3,
+"kind": "feature",
+"reason": "Keyboard shortcuts merged into search palettes as searchable category"
+},
+{
+"number": 132892,
+"tier": 2,
+"kind": "feature",
+"reason": "Wizard PR merged/closed events tracked from GitHub webhooks"
+},
+{
+"number": 102978,
+"tier": 2,
+"kind": "health",
+"reason": "Wizard cloud worker lifecycle gets replay-safe Temporal tracing"
+},
+{
+"number": 104068,
+"tier": 2,
+"kind": "feature",
+"reason": "Legacy onboarding adopts the shared visual frame"
+},
+{
+"number": 91819,
+"tier": 2,
+"kind": "health",
+"reason": "Wizard session infrastructure packaged separately from run records"
+},
+{
+"number": 124231,
+"tier": 2,
+"kind": "health",
+"reason": "Navigation layout modes extracted into readable modules"
+},
+{
+"number": 126498,
+"tier": 2,
+"kind": "health",
+"reason": "Wizard frontend reorganized into scenes, views, components, logics"
+},
+{
+"number": 99542,
+"tier": 2,
+"kind": "feature",
+"reason": "Toolbar launch scene redesigned with Quill components"
+},
+{
+"number": 137380,
+"tier": 2,
+"kind": "feature",
+"reason": "Signup shows password crack time in hedgehog lifetimes"
+},
+{
+"number": 97063,
+"tier": 2,
+"kind": "health",
+"reason": "Wizard CLI, cloud and UI analytics linked via shared run id"
+},
+{
+"number": 129132,
+"tier": 2,
+"kind": "feature",
+"reason": "Wizard runs shown in today-rail More menu"
+},
+{
+"number": 94447,
+"tier": 2,
+"kind": "feature",
+"reason": "Clicking a JSON cell in SQL editor opens prettified viewer"
+},
+{
+"number": 98481,
+"tier": 4,
+"kind": "fix",
+"reason": "Wizard PRs no longer include private env files, credentials or agent config"
+},
+{
+"number": 98295,
+"tier": 2,
+"kind": "fix",
+"reason": "Wizard sandbox CPU usage persisted before cleanup; billing sampler started"
+},
+{
+"number": 89159,
+"tier": 2,
+"kind": "fix",
+"reason": "Product empty states stay readable on narrow scenes"
+},
+{
+"number": 129095,
+"tier": 3,
+"kind": "fix",
+"reason": "Wizard publishing retries transient GitHub 5xx/429 instead of failing runs"
+},
+{
+"number": 97741,
+"tier": 2,
+"kind": "fix",
+"reason": "Wizard repository picker becomes searchable paginated dropdown"
+},
+{
+"number": 130252,
+"tier": 3,
+"kind": "health",
+"reason": "Wizard run polling slowed with backoff; was busiest Django view with 429s"
+},
+{
+"number": 129219,
+"tier": 1,
+"kind": "chore",
+"reason": "Onboarding backdrop made consistently blue"
+},
+{
+"number": 141407,
+"tier": 2,
+"kind": "fix",
+"reason": "Authorized URL controls disabled for non-admins instead of failing with 403"
+},
+{
+"number": 107784,
+"tier": 2,
+"kind": "fix",
+"reason": "Wizard sync widget shows recent runs of every status"
+},
+{
+"number": 141404,
+"tier": 2,
+"kind": "fix",
+"reason": "Signup explains network failures and safe retry"
+},
+{
+"number": 122699,
+"tier": 2,
+"kind": "fix",
+"reason": "Skipping final invitations now records onboarding completion"
+},
+{
+"number": 97062,
+"tier": 3,
+"kind": "fix",
+"reason": "Wizard cloud run admission serialized so concurrent requests cannot exceed limits"
+},
+{
+"number": 122685,
+"tier": 2,
+"kind": "fix",
+"reason": "MCP validation errors now shown before no-data notice"
+},
+{
+"number": 129190,
+"tier": 2,
+"kind": "fix",
+"reason": "Users land on project home after onboarding, not product pages"
+},
+{
+"number": 130923,
+"tier": 2,
+"kind": "fix",
+"reason": "Admin-only setup controls disabled for non-admins"
+},
+{
+"number": 129038,
+"tier": 2,
+"kind": "fix",
+"reason": "Restores Wizard worker environment metrics and billed CPU usage"
+},
+{
+"number": 141422,
+"tier": 2,
+"kind": "fix",
+"reason": "Signed-out users opening a used invite link are pointed to login"
+},
+{
+"number": 136358,
+"tier": 2,
+"kind": "fix",
+"reason": "Local Wizard runs that stop reporting now expire"
+},
+{
+"number": 131217,
+"tier": 2,
+"kind": "fix",
+"reason": "Signed-in users past a used invite link are redirected sensibly"
+},
+{
+"number": 98026,
+"tier": 2,
+"kind": "fix",
+"reason": "Cloud runs start from empty-state button; idempotency key independent of click"
+},
+{
+"number": 131733,
+"tier": 1,
+"kind": "fix",
+"reason": "Non-admins no longer shown failing Turn on Support button in inbox setup"
+},
+{
+"number": 138192,
+"tier": 1,
+"kind": "fix",
+"reason": "Replay authorized domain buttons disabled for non-admins"
+},
+{
+"number": 141406,
+"tier": 2,
+"kind": "fix",
+"reason": "Project admins via access control can change admin-only onboarding settings"
+},
+{
+"number": 138172,
+"tier": 2,
+"kind": "fix",
+"reason": "Wizard setup load retries all failures; error copy corrected"
+},
+{
+"number": 130343,
+"tier": 2,
+"kind": "fix",
+"reason": "Wizard stream endpoints return 204 under WSGI instead of 500"
+},
+{
+"number": 130338,
+"tier": 2,
+"kind": "fix",
+"reason": "Quill DataTable rows re-render when selection changes"
+},
+{
+"number": 138170,
+"tier": 2,
+"kind": "fix",
+"reason": "Browser back no longer reopens create-organization dialog"
+},
+{
+"number": 133664,
+"tier": 2,
+"kind": "fix",
+"reason": "Credential redaction covers tokens written against word characters"
+},
+{
+"number": 132932,
+"tier": 2,
+"kind": "fix",
+"reason": "SSO invite account-creation failure redirects instead of 500"
+},
+{
+"number": 132856,
+"tier": 1,
+"kind": "chore",
+"reason": "Adds xsmall icon size for HogFunctionIcon"
+},
+{
+"number": 130604,
+"tier": 1,
+"kind": "fix",
+"reason": "Invite signup form shows password rules upfront"
+},
+{
+"number": 129152,
+"tier": 2,
+"kind": "fix",
+"reason": "Onboarding data warehouse step skippable while sources load"
+},
+{
+"number": 122800,
+"tier": 1,
+"kind": "enablement",
+"reason": "Local wizard source runs pack current build files"
+},
+{
+"number": 129168,
+"tier": 1,
+"kind": "fix",
+"reason": "Launch toolbar button hidden in web analytics onboarding step"
+},
+{
+"number": 129252,
+"tier": 1,
+"kind": "fix",
+"reason": "Onboarding use case cards no longer clip on hover"
+},
+{
+"number": 107030,
+"tier": 1,
+"kind": "chore",
+"reason": "New Wizard runs pinned to version 2.78.0"
+},
+{
+"number": 136839,
+"tier": 3,
+"kind": "feature",
+"reason": "Workflow branch conditions support AND/OR filter groups"
+},
+{
+"number": 114369,
+"tier": 3,
+"kind": "feature",
+"reason": "Workflows empty state suggests onboarding workflows built from project events"
+},
+{
+"number": 120421,
+"tier": 2,
+"kind": "feature",
+"reason": "State logics for email sending domain wizard, layer of stack"
+},
+{
+"number": 120402,
+"tier": 2,
+"kind": "feature",
+"reason": "Read-only email domain status endpoint without SES writes"
+},
+{
+"number": 113834,
+"tier": 3,
+"kind": "feature",
+"reason": "Workflows tabs regrouped behind flag separating messaging from automation"
+},
+{
+"number": 118437,
+"tier": 3,
+"kind": "feature",
+"reason": "Send calendar to view and move scheduled emails across broadcasts and workflows"
+},
+{
+"number": 120423,
+"tier": 3,
+"kind": "feature",
+"reason": "Email sending domain wizard page guides DNS setup with progress"
+},
+{
+"number": 89879,
+"tier": 4,
+"kind": "health",
+"reason": "Detects and pauses workflows breaching complaint/bounce rates to protect shared SES reputation"
+},
+{
+"number": 89924,
+"tier": 3,
+"kind": "feature",
+"reason": "Teams move between email sending tiers based on behaviour"
+},
+{
+"number": 137014,
+"tier": 3,
+"kind": "health",
+"reason": "Shadow-mode abuse scoring of saved hog functions to catch malicious code"
+},
+{
+"number": 119388,
+"tier": 2,
+"kind": "feature",
+"reason": "AI-built workflows offered when saving an email destination"
+},
+{
+"number": 116974,
+"tier": 3,
+"kind": "feature",
+"reason": "Agents can create workflows from data suggestions through MCP"
+},
+{
+"number": 100830,
+"tier": 3,
+"kind": "health",
+"reason": "Dead-letter replay consumer resends events parked after destination failures"
+},
+{
+"number": 113836,
+"tier": 3,
+"kind": "feature",
+"reason": "Step-by-step onboarding wizards for messaging and automation setup"
+},
+{
+"number": 100792,
+"tier": 3,
+"kind": "health",
+"reason": "Events that build no invocation are dead-lettered for later replay"
+}
 ]
