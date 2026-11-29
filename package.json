@@ -1,0 +1,24 @@
+{
+  "name": "posthog-impact",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fetch": "tsx pipeline/fetch.ts",
+    "shortlist": "tsx pipeline/analyze.ts shortlist",
+    "score": "tsx pipeline/score.ts",
+    "build:data": "tsx pipeline/analyze.ts build",
+    "build:site": "esbuild site/src/app.ts --bundle --minify --target=es2020 --outfile=site/app.js",
+    "build": "npm run build:data && npm run build:site",
+    "typecheck": "tsc --noEmit",
+    "serve": "npx --yes serve site"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0"
+  }
+}

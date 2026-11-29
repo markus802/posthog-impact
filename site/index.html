@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PostHog — Engineering Impact (last 90 days)</title>
+<style>
+  :root {
+    --bg: #f6f5f1; --panel: #fff; --ink: #1d1f24; --muted: #6b6f78; --line: #e3e1da;
+    --ship: #2f6fdf; --enable: #e0892b; --breadth: #3a9d6a; --accent: #1d1f24;
+    --t1: #d8d6cf; --t2: #b9c7e3; --t3: #7da0e0; --t4: #2f6fdf; --t5: #17378a;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body { font: 13px/1.4 -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif; color: var(--ink); background: var(--bg);
+         display: flex; flex-direction: column; height: 100vh; overflow: hidden; }
+  a { color: inherit; }
+  header { padding: 12px 20px 10px; display: flex; align-items: flex-end; gap: 24px; border-bottom: 1px solid var(--line); }
+  header h1 { font-size: 18px; margin: 0; letter-spacing: -0.01em; }
+  header .sub { color: var(--muted); font-size: 12px; margin-top: 2px; }
+  header .def { flex: 1; font-size: 12px; color: #3b3e45; max-width: 620px; }
+  header .def b { font-weight: 600; }
+  button.link { background: none; border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; font: inherit; cursor: pointer; background: #fff; white-space: nowrap; }
+  button.link:hover { border-color: var(--ink); }
+  main { flex: 1; display: grid; grid-template-columns: minmax(420px, 1fr) minmax(440px, 1.15fr); gap: 14px; padding: 14px 20px; min-height: 0; }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; min-height: 0; display: flex; flex-direction: column; }
+  .panel > h2 { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 0; padding: 10px 14px 6px; font-weight: 600; display: flex; justify-content: space-between; align-items: center; }
+  .scroll { overflow: auto; min-height: 0; flex: 1; }
+  .legend { display: flex; gap: 10px; font-size: 11px; color: var(--muted); text-transform: none; letter-spacing: 0; font-weight: 400; }
+  .legend i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 4px; vertical-align: -1px; }
+  .row { display: grid; grid-template-columns: 22px 34px 1fr 54px; gap: 10px; align-items: center; padding: 9px 14px; border-top: 1px solid var(--line); cursor: pointer; }
+  .row:hover { background: #faf9f6; }
+  .row.sel { background: #f1f4fb; box-shadow: inset 3px 0 0 var(--ship); }
+  .rank { font-weight: 700; color: var(--muted); font-size: 15px; text-align: center; }
+  .row img { width: 34px; height: 34px; border-radius: 50%; background: #eee; }
+  .name { font-weight: 600; font-size: 14px; }
+  .why { color: var(--muted); font-size: 12px; margin-top: 1px; }
+  .bar { display: flex; height: 8px; border-radius: 4px; overflow: hidden; background: #eeece6; margin-top: 5px; }
+  .bar span { display: block; height: 100%; }
+  .score { font-size: 20px; font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; }
+  .score small { display: block; font-size: 10px; font-weight: 400; color: var(--muted); }
+  .runners { padding: 6px 14px 10px; border-top: 1px solid var(--line); font-size: 12px; color: var(--muted); }
+  .runners span { cursor: pointer; text-decoration: underline dotted; margin-right: 8px; white-space: nowrap; }
+  .weights { padding: 8px 14px 10px; border-top: 1px solid var(--line); display: flex; gap: 14px; align-items: center; font-size: 12px; flex-wrap: wrap; }
+  .weights label { display: flex; align-items: center; gap: 6px; }
+  .weights input { width: 80px; }
+  .weights .note { color: var(--muted); font-size: 11px; flex-basis: 100%; }
+  /* detail */
+  .dhead { padding: 4px 14px 10px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+  .stat { background: #faf9f6; border: 1px solid var(--line); border-radius: 8px; padding: 7px 9px; }
+  .stat .k { font-size: 10.5px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+  .stat .v { font-size: 17px; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .stat .e { font-size: 11px; color: var(--muted); }
+  .sec { padding: 6px 14px 2px; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); font-weight: 600; }
+  .tiers { display: flex; height: 18px; margin: 4px 14px 2px; border-radius: 4px; overflow: hidden; font-size: 10px; }
+  .tiers span { display: flex; align-items: center; justify-content: center; color: #fff; min-width: 0; overflow: hidden; }
+  .chips { padding: 4px 14px 6px; display: flex; flex-wrap: wrap; gap: 5px; }
+  .chip { font-size: 11px; background: #eef3ec; color: #2c5e43; border-radius: 10px; padding: 2px 8px; }
+  table { width: 100%; border-collapse: collapse; }
+  td { padding: 5px 6px; border-top: 1px solid var(--line); vertical-align: top; font-size: 12px; }
+  td:first-child { padding-left: 14px; width: 34px; }
+  td:last-child { padding-right: 14px; }
+  .tb { display: inline-block; width: 22px; text-align: center; border-radius: 4px; color: #fff; font-weight: 700; font-size: 11px; padding: 1px 0; }
+  .prt a { font-weight: 500; text-decoration: none; }
+  .prt a:hover { text-decoration: underline; }
+  .prt .r { color: var(--muted); font-size: 11.5px; }
+  .meta { color: var(--muted); font-size: 11px; white-space: nowrap; text-align: right; }
+  /* modal */
+  .modal { position: fixed; inset: 0; background: rgba(20,20,25,.35); display: none; align-items: center; justify-content: center; z-index: 10; }
+  .modal.open { display: flex; }
+  .card { background: #fff; border-radius: 12px; max-width: 760px; width: 92vw; max-height: 88vh; overflow: auto; padding: 18px 22px; font-size: 13px; }
+  .card h3 { margin: 14px 0 4px; font-size: 14px; }
+  .card h3:first-child { margin-top: 0; }
+  .card code { background: #f3f2ee; padding: 1px 4px; border-radius: 3px; font-size: 12px; }
+  .card table td { font-size: 12.5px; }
+  .card ul { margin: 4px 0; padding-left: 18px; }
+  .x { float: right; }
+  .cmp { width: 100%; border-collapse: collapse; }
+  .cmp th { font-size: 10.5px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); font-weight: 600; text-align: right; padding: 6px 8px 4px; position: sticky; top: 0; background: #fff; }
+  .cmp th:nth-child(2), .cmp td:nth-child(2) { text-align: left; }
+  .cmp td { text-align: right; font-variant-numeric: tabular-nums; padding: 3px 8px; font-size: 12px; cursor: pointer; }
+  .cmp td:first-child, .cmp th:first-child { padding-left: 14px; width: 28px; color: var(--muted); }
+  .cmp tr:hover td { background: #faf9f6; }
+  .cmp tr.top5 td { font-weight: 600; }
+  .cmp tr.sel td { background: #f1f4fb; }
+  .cmp .cut td { border-top: 2px dashed var(--line); }
+  footer { padding: 0 20px 8px; color: var(--muted); font-size: 11px; display: flex; justify-content: space-between; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Who drove impact at PostHog?</h1>
+    <div class="sub" id="sub">Loading…</div>
+  </div>
+  <div class="def"><b>Impact</b> = shipping work that matters (LLM-rated against a fixed rubric, <i>not</i> lines or PR count)
+    + unblocking teammates through reviews of important work + owning more than one product area.</div>
+  <button class="link" id="openM">How scores work ↗</button>
+</header>
+<main>
+  <section class="panel">
+    <h2>Top 5 engineers <span class="legend"><span><i style="background:var(--ship)"></i>Shipped</span><span><i style="background:var(--enable)"></i>Enablement</span><span><i style="background:var(--breadth)"></i>Breadth</span></span></h2>
+    <div id="list"></div>
+    <div class="scroll" id="table"></div>
+    <div class="weights">
+      <b>Weights</b>
+      <label>Shipped <input type="range" min="0" max="100" id="w_shipped"><span id="v_shipped"></span></label>
+      <label>Enablement <input type="range" min="0" max="100" id="w_enablement"><span id="v_enablement"></span></label>
+      <label>Breadth <input type="range" min="0" max="100" id="w_breadth"><span id="v_breadth"></span></label>
+      <div class="note" id="wnote">Drag to test how robust the ranking is to the weighting.</div>
+    </div>
+  </section>
+  <section class="panel" id="detail"></section>
+</main>
+<footer><span id="foot"></span><span>Source: GitHub GraphQL API · <a href="https://github.com/markus802/posthog-impact" target="_blank" rel="noopener">pipeline, rubric &amp; every LLM rating</a></span></footer>
+
+<div class="modal" id="m"><div class="card" id="mcard"></div></div>
+
+<script src="app.js" defer></script>
+</body>
+</html>

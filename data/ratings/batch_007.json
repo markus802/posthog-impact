@@ -1,0 +1,602 @@
+[
+{
+"number": 112103,
+"tier": 3,
+"reason": "Canvas apps render as dashboard tiles with per-viewer permissions"
+},
+{
+"number": 137786,
+"tier": 3,
+"reason": "APM Deployments tab compares service.version error and latency effects"
+},
+{
+"number": 139283,
+"tier": 3,
+"reason": "Dashboard v2 query batch runs PromQL and LogQL panels beside insights"
+},
+{
+"number": 99312,
+"tier": 3,
+"reason": "Adds stat, gauge, bar gauge and table panels to metrics dashboards"
+},
+{
+"number": 133929,
+"tier": 3,
+"reason": "Instant and summary PromQL responses shrink agent payloads from 62KB to 1KB"
+},
+{
+"number": 95309,
+"tier": 3,
+"reason": "MCP registry discovery tool and UI make the index reachable to agents"
+},
+{
+"number": 123559,
+"tier": 3,
+"reason": "New Service Map tab shows caller/callee relationships in application observability"
+},
+{
+"number": 137800,
+"tier": 3,
+"reason": "Service page with health summary consolidates triage into one view"
+},
+{
+"number": 99302,
+"tier": 3,
+"reason": "Shared schema, reduce, units and thresholds foundation for metrics panels"
+},
+{
+"number": 122465,
+"tier": 3,
+"reason": "More accurate histogram percentiles across differing bucket layouts"
+},
+{
+"number": 138426,
+"tier": 3,
+"reason": "Dashboard v2 serves cached tiles as compact chart-ready frames"
+},
+{
+"number": 94626,
+"tier": 3,
+"reason": "Explore catalog makes collected metrics browsable instead of a flat dropdown"
+},
+{
+"number": 137779,
+"tier": 3,
+"reason": "APM dependencies endpoint infers databases, queues and third-party callees"
+},
+{
+"number": 114233,
+"tier": 2,
+"reason": "Canvas picker and settings modal for canvas app tiles"
+},
+{
+"number": 138431,
+"tier": 2,
+"reason": "Adds chart legends, groups unlabelled errors, adds service page sections"
+},
+{
+"number": 115689,
+"tier": 3,
+"reason": "Change feed answers what changed before an incident in one call"
+},
+{
+"number": 97528,
+"tier": 3,
+"reason": "Metrics agent pulls Google Cloud Monitoring metrics via container or Helm"
+},
+{
+"number": 94331,
+"tier": 3,
+"reason": "Span-based metrics reuse the log metric-rules pipeline"
+},
+{
+"number": 137785,
+"tier": 3,
+"reason": "Dependencies tab draws node-link diagram of service callers and callees"
+},
+{
+"number": 133249,
+"tier": 3,
+"reason": "Splits Rust tracing JSON logs into meaningful patterns by message field"
+},
+{
+"number": 142434,
+"tier": 3,
+"reason": "Fixes trace tiles failing for tracing viewers in dashboards v2"
+},
+{
+"number": 134112,
+"tier": 3,
+"reason": "Sums metric-rule points per window so busy rules stop silently dropping points"
+},
+{
+"number": 138433,
+"tier": 3,
+"reason": "Service latency chart uses real percentiles, matching the summary"
+},
+{
+"number": 142090,
+"tier": 3,
+"reason": "V2 charts can plot several targets on one chart with legend"
+},
+{
+"number": 135724,
+"tier": 2,
+"reason": "Moves recurring automated intents out of MCP analytics clusters"
+},
+{
+"number": 133237,
+"tier": 2,
+"reason": "Adds prefix/regex search and histogram folding to metric-names-list for agents"
+},
+{
+"number": 124936,
+"tier": 3,
+"reason": "Connect Grafana modal with scoped key and usage tracking for Prometheus API"
+},
+{
+"number": 142505,
+"tier": 3,
+"reason": "Dashboard v2 boards keep numbered version history with restore"
+},
+{
+"number": 137767,
+"tier": 3,
+"reason": "Metrics table shows unit, tags and series count per metric"
+},
+{
+"number": 100280,
+"tier": 3,
+"reason": "Cuts per-record logs transformation latency, benchmarked on ingestion path"
+},
+{
+"number": 126558,
+"tier": 3,
+"reason": "Built-in default span and log metrics for allowlisted teams"
+},
+{
+"number": 136677,
+"tier": 3,
+"reason": "Mobile logs exploration with compact cards behind a flag"
+},
+{
+"number": 125021,
+"tier": 3,
+"reason": "query-metrics accepts raw PromQL so alert-triage agents can use it"
+},
+{
+"number": 137778,
+"tier": 3,
+"reason": "count_rate and count_increase enable request and error rate from histograms"
+},
+{
+"number": 129619,
+"tier": 2,
+"reason": "Counts queries per metric to find unused metrics"
+},
+{
+"number": 137804,
+"tier": 2,
+"reason": "Alert on this row menu for APM services and endpoints"
+},
+{
+"number": 132899,
+"tier": 2,
+"reason": "Metrics table widget groups by up to three labels with units"
+},
+{
+"number": 135741,
+"tier": 2,
+"reason": "UI ranks MCP intent clusters and shows recurring automations"
+},
+{
+"number": 137781,
+"tier": 3,
+"reason": "Create tracing alerts from operation rows with prefilled presets"
+},
+{
+"number": 114207,
+"tier": 2,
+"reason": "Scalar metric panels can show average or other summaries"
+},
+{
+"number": 138429,
+"tier": 3,
+"reason": "Refreshes only newest slice of metrics tiles, cutting recompute"
+},
+{
+"number": 138219,
+"tier": 3,
+"reason": "Reads a dashboard's cached tiles in one request to speed painting"
+},
+{
+"number": 137783,
+"tier": 3,
+"reason": "Save a derived span query as a lasting metric"
+},
+{
+"number": 142437,
+"tier": 2,
+"reason": "Frames more trends and funnel insight kinds in v2 batches"
+},
+{
+"number": 135084,
+"tier": 2,
+"reason": "Shadow mode for unknown tokens in capture-logs ahead of 401s"
+},
+{
+"number": 126595,
+"tier": 3,
+"reason": "Span drop rules added to sampling API behind flag"
+},
+{
+"number": 138169,
+"tier": 3,
+"reason": "Dashboards load and refresh only on-screen tiles, saving queries"
+},
+{
+"number": 138495,
+"tier": 2,
+"reason": "Storage and definitions for precomputed metric aggregates, layer one"
+},
+{
+"number": 142439,
+"tier": 2,
+"reason": "Adds tracing and metering spans per dashboard v2 batch target"
+},
+{
+"number": 102390,
+"tier": 3,
+"reason": "Exposes metric series labels to HogQL via lazy join"
+},
+{
+"number": 136762,
+"tier": 2,
+"reason": "Slack metric alerts lead with value and trend chart"
+},
+{
+"number": 94510,
+"tier": 2,
+"reason": "Metronome usage syncs per day and hour"
+},
+{
+"number": 105912,
+"tier": 4,
+"reason": "Removes legacy CDC lane, consolidating Postgres CDC on buffered ingress"
+},
+{
+"number": 91006,
+"tier": 3,
+"reason": "Buffered CDC ingress now serves cdc_only and both table modes"
+},
+{
+"number": 128450,
+"tier": 3,
+"reason": "Deltalite history_upsert writes SCD2 history in one commit"
+},
+{
+"number": 118213,
+"tier": 3,
+"reason": "AWS DocumentDB source with Amazon CA bundle for TLS"
+},
+{
+"number": 125126,
+"tier": 4,
+"reason": "History tables for incremental syncs, a team goal capability"
+},
+{
+"number": 137233,
+"tier": 3,
+"reason": "Deltalite late-row insertion and order guard for webhook history"
+},
+{
+"number": 113880,
+"tier": 2,
+"reason": "New Chess.com warehouse source"
+},
+{
+"number": 116589,
+"tier": 4,
+"reason": "Deterministic column masking lets sensitive columns sync joinable but unreadable"
+},
+{
+"number": 123667,
+"tier": 2,
+"reason": "Thirteen more AWS sources gain IAM role auth"
+},
+{
+"number": 122887,
+"tier": 3,
+"reason": "Fivetran migration page and agent exposure with key kept from agent"
+},
+{
+"number": 118121,
+"tier": 2,
+"reason": "New Amazon CloudWatch warehouse source"
+},
+{
+"number": 122883,
+"tier": 3,
+"reason": "Warehouse migrations API with secret handling for Fivetran key"
+},
+{
+"number": 130448,
+"tier": 2,
+"reason": "Offer copying table access rules to history tables"
+},
+{
+"number": 122884,
+"tier": 3,
+"reason": "Create PostHog source from a Fivetran migration plan item"
+},
+{
+"number": 118143,
+"tier": 2,
+"reason": "New AWS Cost and Usage Report source"
+},
+{
+"number": 118158,
+"tier": 2,
+"reason": "New Azure Log Analytics source"
+},
+{
+"number": 123551,
+"tier": 2,
+"reason": "Renames history tables _history with _ph_valid columns"
+},
+{
+"number": 106146,
+"tier": 3,
+"reason": "Scheduled full refresh removes source-deleted rows from incremental tables"
+},
+{
+"number": 118198,
+"tier": 2,
+"reason": "New AWS Athena source"
+},
+{
+"number": 123666,
+"tier": 3,
+"reason": "IAM role auth for AWS warehouse sources, avoiding long-lived keys"
+},
+{
+"number": 105139,
+"tier": 3,
+"reason": "CDC snapshots run through buffer, enabling legacy lane removal"
+},
+{
+"number": 109374,
+"tier": 2,
+"reason": "New Grafana IRM source"
+},
+{
+"number": 101691,
+"tier": 2,
+"reason": "Makes large Metronome usage syncs finish by reducing request count"
+},
+{
+"number": 118183,
+"tier": 2,
+"reason": "New LiteLLM source"
+},
+{
+"number": 118170,
+"tier": 2,
+"reason": "New Channel.io source"
+},
+{
+"number": 134008,
+"tier": 2,
+"reason": "Table picker shows rule defaults immediately, model picks arrive later"
+},
+{
+"number": 126033,
+"tier": 2,
+"reason": "Prefills destination connect page from migration item"
+},
+{
+"number": 88745,
+"tier": 3,
+"reason": "Stripe balance-transaction sync reads parent from warehouse, avoiding 45k requests"
+},
+{
+"number": 118148,
+"tier": 2,
+"reason": "New Naver Ads source"
+},
+{
+"number": 128586,
+"tier": 2,
+"reason": "Accepts Fivetran reads uploaded by agent so key stays local"
+},
+{
+"number": 122876,
+"tier": 2,
+"reason": "Read-only Fivetran client builds secret-free snapshot"
+},
+{
+"number": 130435,
+"tier": 2,
+"reason": "Lets users delete CDC history tables"
+},
+{
+"number": 118196,
+"tier": 2,
+"reason": "New Everflow source"
+},
+{
+"number": 118144,
+"tier": 2,
+"reason": "New Cloudflare D1 source"
+},
+{
+"number": 118141,
+"tier": 2,
+"reason": "New Blueshift source"
+},
+{
+"number": 132731,
+"tier": 3,
+"reason": "Decision model picks incremental fields when column names are ambiguous"
+},
+{
+"number": 118185,
+"tier": 2,
+"reason": "New Scarf source"
+},
+{
+"number": 86729,
+"tier": 3,
+"reason": "Zero-row syncs complete early, skipping extraction on most runs"
+},
+{
+"number": 120595,
+"tier": 3,
+"reason": "Workers ride out shutdown so long syncs stop failing from restarts"
+},
+{
+"number": 118169,
+"tier": 2,
+"reason": "New Plane source"
+},
+{
+"number": 123716,
+"tier": 2,
+"reason": "AWS cost and organization sources gain IAM role auth"
+},
+{
+"number": 123717,
+"tier": 2,
+"reason": "CloudWatch, Athena, CloudTrail, SES, DynamoDB gain IAM role auth"
+},
+{
+"number": 137270,
+"tier": 2,
+"reason": "Shared webhook event columns prepare webhook table history"
+},
+{
+"number": 118177,
+"tier": 2,
+"reason": "New Listmonk source"
+},
+{
+"number": 122880,
+"tier": 2,
+"reason": "Stores Fivetran migrations and crawls them in Temporal"
+},
+{
+"number": 138750,
+"tier": 3,
+"reason": "Records egress bytes per destination for billing"
+},
+{
+"number": 118233,
+"tier": 2,
+"reason": "New TrafficStars source"
+},
+{
+"number": 118231,
+"tier": 2,
+"reason": "New Unity Ads source"
+},
+{
+"number": 116576,
+"tier": 3,
+"reason": "Database sources can verify TLS certificates, closing wrong-server risk"
+},
+{
+"number": 118162,
+"tier": 2,
+"reason": "New Megaphone source"
+},
+{
+"number": 123729,
+"tier": 2,
+"reason": "Amazon S3 source gains IAM role auth"
+},
+{
+"number": 118150,
+"tier": 2,
+"reason": "New Livestorm source"
+},
+{
+"number": 134584,
+"tier": 3,
+"reason": "Unsynced tables on synced SQL sources queryable live"
+},
+{
+"number": 140692,
+"tier": 2,
+"reason": "Emits CDC lag and buffer backlog metrics every run"
+},
+{
+"number": 120420,
+"tier": 3,
+"reason": "Parallel updated_at windows speed large Shopify order first syncs"
+},
+{
+"number": 99509,
+"tier": 2,
+"reason": "Bulk-set sync method across many tables"
+},
+{
+"number": 114010,
+"tier": 3,
+"reason": "Created_at filter limits Shopify first syncs to recent data"
+},
+{
+"number": 116593,
+"tier": 2,
+"reason": "Activity log entries for access rules, tables and joins"
+},
+{
+"number": 142235,
+"tier": 3,
+"reason": "Skips empty CDC consumer ticks, cutting per-table load cost"
+},
+{
+"number": 113777,
+"tier": 2,
+"reason": "New Steam source"
+},
+{
+"number": 104738,
+"tier": 2,
+"reason": "New Postgres CDC sources start on buffered ingress"
+},
+{
+"number": 135527,
+"tier": 2,
+"reason": "Smaller packed model calls give large databases more field picks"
+},
+{
+"number": 108746,
+"tier": 3,
+"reason": "Dashboard insights warn when reading stale warehouse tables"
+},
+{
+"number": 125078,
+"tier": 2,
+"reason": "Flags sensitive warehouse columns by name and type"
+},
+{
+"number": 140710,
+"tier": 2,
+"reason": "Records last_checked_at so quiet tables don't look stale"
+},
+{
+"number": 100594,
+"tier": 1,
+"reason": "Records MongoDB server version for source"
+},
+{
+"number": 109171,
+"tier": 2,
+"reason": "Choose time of day for scheduled full refreshes"
+},
+{
+"number": 131172,
+"tier": 2,
+"reason": "Ranks incremental field candidates for database sources"
+}
+]

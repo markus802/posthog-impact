@@ -1,0 +1,602 @@
+[
+ {
+  "number": 106952,
+  "tier": 3,
+  "reason": "Stops CDC buffering after 14 days over billing limit, avoiding unrecoverable data loss"
+ },
+ {
+  "number": 116583,
+  "tier": 3,
+  "reason": "Hides internal CDC bookkeeping columns on history tables users query"
+ },
+ {
+  "number": 129471,
+  "tier": 2,
+  "reason": "Adds role-only AWS setup modal for warehouse sources with narrower permissions"
+ },
+ {
+  "number": 118147,
+  "tier": 3,
+  "reason": "New Amazon Selling Partner warehouse source for orders, payouts, stock"
+ },
+ {
+  "number": 118179,
+  "tier": 2,
+  "reason": "Adds Vendor Central report tables to existing Amazon Selling Partner source"
+ },
+ {
+  "number": 122877,
+  "tier": 3,
+  "reason": "Fivetran migration planner classifies each connection as as-is, caveats or unsupported"
+ },
+ {
+  "number": 110280,
+  "tier": 2,
+  "reason": "Singular warehouse source syncing four campaign cost and attribution tables"
+ },
+ {
+  "number": 118145,
+  "tier": 2,
+  "reason": "Azure Cosmos DB warehouse source following established connector pattern"
+ },
+ {
+  "number": 122829,
+  "tier": 3,
+  "reason": "MCP tools let agents set up warehouse destinations end to end"
+ },
+ {
+  "number": 118204,
+  "tier": 2,
+  "reason": "bol.com Retailer alpha warehouse source following connector pattern"
+ },
+ {
+  "number": 132917,
+  "tier": 2,
+  "reason": "Groups keyed sync methods in the sync method form UI"
+ },
+ {
+  "number": 92983,
+  "tier": 3,
+  "reason": "Removes legacy vision actions system after prod migration completed"
+ },
+ {
+  "number": 111311,
+  "tier": 3,
+  "reason": "Removes scanner calibration and prompt suggestions loop in Replay Vision"
+ },
+ {
+  "number": 135833,
+  "tier": 2,
+  "reason": "Migration dropping retired session_replay_features ClickHouse tables and Kafka consumers"
+ },
+ {
+  "number": 106247,
+  "tier": 3,
+  "reason": "Exposes 29 Replay Vision operations as MCP tools for agents"
+ },
+ {
+  "number": 135823,
+  "tier": 3,
+  "reason": "Deletes retired surfacing score sweeps and HogQL exposure"
+ },
+ {
+  "number": 123987,
+  "tier": 3,
+  "reason": "Highlights feed ranks on embeddings only, retiring two old rankers"
+ },
+ {
+  "number": 105563,
+  "tier": 3,
+  "reason": "Reworks Replay Vision scanner page with status strip and fewer tabs"
+ },
+ {
+  "number": 119416,
+  "tier": 3,
+  "reason": "Removes legacy scanner creation flow after goal-flow experiment won"
+ },
+ {
+  "number": 135831,
+  "tier": 3,
+  "reason": "Replay ingestion stops computing and writing per-session ML features"
+ },
+ {
+  "number": 94070,
+  "tier": 3,
+  "reason": "Single-turn summaries cut LLM cost; search embeds title and summary"
+ },
+ {
+  "number": 139397,
+  "tier": 4,
+  "reason": "New workflow exporting stored recordings to customer S3 with quoting for retention needs"
+ },
+ {
+  "number": 93145,
+  "tier": 3,
+  "reason": "Redesigns usage tab and fixes wrong cost projections shown to users"
+ },
+ {
+  "number": 90182,
+  "tier": 3,
+  "reason": "Migrates legacy vision alerts and digests onto alerts and scouts"
+ },
+ {
+  "number": 135812,
+  "tier": 3,
+  "reason": "Removes relevance sort and filter from recordings list as scoring retires"
+ },
+ {
+  "number": 107548,
+  "tier": 3,
+  "reason": "Builds frozen labeled benchmark to measure Replay Vision quality"
+ },
+ {
+  "number": 113767,
+  "tier": 3,
+  "reason": "Scan requests endpoint lets backend services trigger scans with idempotency"
+ },
+ {
+  "number": 110752,
+  "tier": 3,
+  "reason": "Shows summary chapters as breakdown rail in replay player sidebar"
+ },
+ {
+  "number": 102670,
+  "tier": 3,
+  "reason": "Stores and shows the frame each observation found as thumbnail"
+ },
+ {
+  "number": 105826,
+  "tier": 3,
+  "reason": "Reworks observation page to show recording evidence and verdict prominently"
+ },
+ {
+  "number": 126657,
+  "tier": 3,
+  "reason": "Exposes recurring themes and groups through API and MCP"
+ },
+ {
+  "number": 122748,
+  "tier": 3,
+  "reason": "Adds embedding-based ranker for the what-to-watch feed"
+ },
+ {
+  "number": 111312,
+  "tier": 3,
+  "reason": "Learns hidden scanner rules automatically from observation ratings"
+ },
+ {
+  "number": 123810,
+  "tier": 2,
+  "reason": "Search suggestions served from themes instead of scheduled LLM job"
+ },
+ {
+  "number": 109243,
+  "tier": 3,
+  "reason": "Backend chapters with frames break summaries into structured breakdown"
+ },
+ {
+  "number": 123809,
+  "tier": 3,
+  "reason": "Clusters observations into feed groups and search themes via embeddings"
+ },
+ {
+  "number": 108268,
+  "tier": 2,
+  "reason": "Leads observations with condensed prompt question instead of raw prompt"
+ },
+ {
+  "number": 115063,
+  "tier": 3,
+  "reason": "Offers one-click dashboard of scanner observation events"
+ },
+ {
+  "number": 115240,
+  "tier": 3,
+  "reason": "Backend endpoint for workflow step scanning the triggering session"
+ },
+ {
+  "number": 127077,
+  "tier": 3,
+  "reason": "Explains why scanners have nothing to scan with banners and statuses"
+ },
+ {
+  "number": 113322,
+  "tier": 3,
+  "reason": "Cuts scan cost with one lookup round instead of tool loop"
+ },
+ {
+  "number": 101920,
+  "tier": 3,
+  "reason": "Scanners can look up failed and slow network requests for diagnosis"
+ },
+ {
+  "number": 125981,
+  "tier": 3,
+  "reason": "Highlight feed served from stored builds, avoiding tens-of-seconds cold loads"
+ },
+ {
+  "number": 116154,
+  "tier": 2,
+  "reason": "Offers free-only scanners in goal flow and settings UI"
+ },
+ {
+  "number": 128265,
+  "tier": 3,
+  "reason": "recording-api serves encrypted blocks by opaque ref for browser caching"
+ },
+ {
+  "number": 133750,
+  "tier": 3,
+  "reason": "Sweeps scanners by yield and pauses unrunnable ones to cut cost"
+ },
+ {
+  "number": 125980,
+  "tier": 2,
+  "reason": "Stores narrow observation rank rows to speed highlights loading"
+ },
+ {
+  "number": 133751,
+  "tier": 2,
+  "reason": "Folds sweep and apply steps into fewer billed Temporal activities"
+ },
+ {
+  "number": 126988,
+  "tier": 2,
+  "reason": "Template-derived scouts follow later template text edits"
+ },
+ {
+  "number": 122766,
+  "tier": 2,
+  "reason": "Pages the what-to-watch feed and decays picks per impression"
+ },
+ {
+  "number": 134663,
+  "tier": 2,
+  "reason": "Free-only scanners stop when free credits run out"
+ },
+ {
+  "number": 135770,
+  "tier": 2,
+  "reason": "Removes scanner sampling modes as surfacing score is dropped"
+ },
+ {
+  "number": 137845,
+  "tier": 3,
+  "reason": "Credit limit and free tier read from billing per org"
+ },
+ {
+  "number": 115239,
+  "tier": 2,
+  "reason": "Workflow scan steps get daily limits and consistent result shape"
+ },
+ {
+  "number": 124602,
+  "tier": 2,
+  "reason": "Batches semantics assignment so backfill runs across all teams"
+ },
+ {
+  "number": 118064,
+  "tier": 2,
+  "reason": "Adds ranking telemetry and Not useful feedback on feed cards"
+ },
+ {
+  "number": 123247,
+  "tier": 2,
+  "reason": "Small WebP-ready thumbnail copies speed list views"
+ },
+ {
+  "number": 109781,
+  "tier": 2,
+  "reason": "Goal flow with one-click starting points for scanner creation"
+ },
+ {
+  "number": 122779,
+  "tier": 2,
+  "reason": "Lays out feed cards as posts with reason up front"
+ },
+ {
+  "number": 125282,
+  "tier": 2,
+  "reason": "Highlights grid layout and feed kind filter"
+ },
+ {
+  "number": 118552,
+  "tier": 2,
+  "reason": "Goal flow drafts experiment-type scanners instead of legacy ones"
+ },
+ {
+  "number": 116150,
+  "tier": 3,
+  "reason": "Free-only scanners guaranteed never to add to the bill"
+ },
+ {
+  "number": 139396,
+  "tier": 2,
+  "reason": "File playback opens raw .phrec recording exports"
+ },
+ {
+  "number": 113768,
+  "tier": 2,
+  "reason": "Completed scan requests announced to webhook and Slack destinations"
+ },
+ {
+  "number": 118382,
+  "tier": 2,
+  "reason": "Adds replay vision workflow templates and agent docs"
+ },
+ {
+  "number": 139598,
+  "tier": 2,
+  "reason": "Recording export can target sessions matched by a saved filter"
+ },
+ {
+  "number": 105099,
+  "tier": 2,
+  "reason": "Thumbnails render on main rasterizer, removing dedicated media worker"
+ },
+ {
+  "number": 107428,
+  "tier": 2,
+  "reason": "Generates search suggestions up front for every scanner and team"
+ },
+ {
+  "number": 103698,
+  "tier": 2,
+  "reason": "Backfill sweep fills missing observation posters"
+ },
+ {
+  "number": 110757,
+  "tier": 2,
+  "reason": "Adds root cause and weekly themes scout templates"
+ },
+ {
+  "number": 107372,
+  "tier": 3,
+  "reason": "Reranks observation search with decision model for more relevant results"
+ },
+ {
+  "number": 123676,
+  "tier": 2,
+  "reason": "Lists similar sessions under a highlight card"
+ },
+ {
+  "number": 132344,
+  "tier": 2,
+  "reason": "Player bars filled with blurred recording edge colors"
+ },
+ {
+  "number": 125401,
+  "tier": 3,
+  "reason": "Routes every Gemini call through AI gateway for billing and rate limits"
+ },
+ {
+  "number": 102525,
+  "tier": 2,
+  "reason": "Links observations to inbox reports their signals raised"
+ },
+ {
+  "number": 140327,
+  "tier": 2,
+  "reason": "Toolbox pods read recording blocks with read-only staff tokens"
+ },
+ {
+  "number": 120179,
+  "tier": 3,
+  "reason": "Temporal workflow copies recordings between teams with per-session encryption"
+ },
+ {
+  "number": 115241,
+  "tier": 2,
+  "reason": "Workflow editor gets AI section and Replay Vision step"
+ },
+ {
+  "number": 123221,
+  "tier": 1,
+  "reason": "Tidies what-to-watch empty states and scope tabs copy"
+ },
+ {
+  "number": 138631,
+  "tier": 2,
+  "reason": "Persons modal player advances to next recording"
+ },
+ {
+  "number": 116148,
+  "tier": 3,
+  "reason": "Org credit limit made exact under concurrent scans, preventing overspend"
+ },
+ {
+  "number": 123935,
+  "tier": 2,
+  "reason": "Stores anchor similarities for future per-viewer feed scoring"
+ },
+ {
+  "number": 123233,
+  "tier": 2,
+  "reason": "Feed picks rows over whole window instead of newest 1,000"
+ },
+ {
+  "number": 112900,
+  "tier": 2,
+  "reason": "Colors verdicts and scores by prompt valence"
+ },
+ {
+  "number": 111174,
+  "tier": 2,
+  "reason": "Adds Timeline tab to summary observation page"
+ },
+ {
+  "number": 127876,
+  "tier": 3,
+  "reason": "Per-user quota on snapshot blob fetches, log-only initially"
+ },
+ {
+  "number": 128419,
+  "tier": 3,
+  "reason": "Player fetches recording blocks directly with caching, avoiding repeated downloads"
+ },
+ {
+  "number": 125108,
+  "tier": 2,
+  "reason": "Renames watch feed to highlights across code and API"
+ },
+ {
+  "number": 126997,
+  "tier": 2,
+  "reason": "Moves scout templates to backend endpoint and MCP tool"
+ },
+ {
+  "number": 126999,
+  "tier": 2,
+  "reason": "Backend theme and group counts plus observation filters"
+ },
+ {
+  "number": 133749,
+  "tier": 3,
+  "reason": "Resolves HogQL group filters to keys, cutting costly sweep reads"
+ },
+ {
+  "number": 136633,
+  "tier": 3,
+  "reason": "Trends series can be assigned to shared left and right axes"
+ },
+ {
+  "number": 139615,
+  "tier": 3,
+  "reason": "SQL editor results can be saved as static cohort"
+ },
+ {
+  "number": 94104,
+  "tier": 3,
+  "reason": "Reusable notebook widget catalog with shared versions and demo data"
+ },
+ {
+  "number": 137289,
+  "tier": 4,
+  "reason": "New notebook app builder with draft/publish layouts, widgets, inputs and AI"
+ },
+ {
+  "number": 102878,
+  "tier": 4,
+  "reason": "Persistent in-page Linux terminal behind flag, new product surface"
+ },
+ {
+  "number": 91533,
+  "tier": 3,
+  "reason": "Durable generated-widget backend with versioning and automated security review"
+ },
+ {
+  "number": 108813,
+  "tier": 3,
+  "reason": "Jupyter-style mode for notebook Python and SQL cells behind flag"
+ },
+ {
+  "number": 91535,
+  "tier": 3,
+  "reason": "Notebook authors can generate, regenerate and run interactive widgets"
+ },
+ {
+  "number": 104852,
+  "tier": 3,
+  "reason": "Saved notebook widgets on dashboards with persisted results"
+ },
+ {
+  "number": 108850,
+  "tier": 3,
+  "reason": "BI mode reworked into worksheet layout with pill shelves and chart picker"
+ },
+ {
+  "number": 138801,
+  "tier": 2,
+  "reason": "Notebook app widgets refresh with runs; SQL widgets page cached results"
+ },
+ {
+  "number": 113191,
+  "tier": 3,
+  "reason": "BI worksheet library with history and result filters"
+ },
+ {
+  "number": 123411,
+  "tier": 3,
+  "reason": "Universal result context menu on dashboards for exploration actions"
+ },
+ {
+  "number": 124918,
+  "tier": 3,
+  "reason": "Dashboard insights can be filtered by clicked chart result"
+ },
+ {
+  "number": 108065,
+  "tier": 2,
+  "reason": "Experiment using Jev to autodetect SQL chart configuration"
+ },
+ {
+  "number": 112172,
+  "tier": 3,
+  "reason": "BI table calculations, totals and Top N breakdowns"
+ },
+ {
+  "number": 106730,
+  "tier": 2,
+  "reason": "Starred apps save without blocking; Jev app suggestions"
+ },
+ {
+  "number": 123561,
+  "tier": 2,
+  "reason": "BI worksheets filter dashboard by selected results"
+ },
+ {
+  "number": 113377,
+  "tier": 3,
+  "reason": "BI hierarchical pivots and time-series comparisons"
+ },
+ {
+  "number": 113476,
+  "tier": 1,
+  "reason": "Doom deathmatch over WebRTC in the in-app terminal"
+ },
+ {
+  "number": 118626,
+  "tier": 2,
+  "reason": "BI worksheet editing and chart customization polish"
+ },
+ {
+  "number": 104714,
+  "tier": 2,
+  "reason": "Gates new Apps/Files navigation behind simple-sidepanel flag"
+ },
+ {
+  "number": 111994,
+  "tier": 3,
+  "reason": "Splits Business Intelligence into own product scene at /bi"
+ },
+ {
+  "number": 91534,
+  "tier": 3,
+  "reason": "Browser runtime with trust gate for generated notebook widgets"
+ },
+ {
+  "number": 113455,
+  "tier": 2,
+  "reason": "Extends BI comparisons with local groups, bins, searchable filters"
+ },
+ {
+  "number": 117112,
+  "tier": 2,
+  "reason": "Persists BI worksheet aliases, labels and hierarchy paths"
+ },
+ {
+  "number": 112174,
+  "tier": 3,
+  "reason": "Drill-down from BI results with quick period comparison"
+ },
+ {
+  "number": 115588,
+  "tier": 2,
+  "reason": "Reusable BI hierarchies with next-level drill-down"
+ },
+ {
+  "number": 105315,
+  "tier": 2,
+  "reason": "Connects browser terminal Pi harness to PostHog AI"
+ }
+]

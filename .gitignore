@@ -1,0 +1,7 @@
+node_modules/
+.env
+data/raw_prs.json
+data/cache/
+data_fetch.log
+.timer_start
+.DS_Store
